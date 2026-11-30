@@ -1,8 +1,8 @@
 ---
 Assignment: Business Canvas Project — Assignment 2.7 (Unit 2 Task 8 - Marketing Campaign)
 AP Topic: 2.7 Promotion and Marketing Communications · CED Unit 2 Task 8 + LO 2.7.A / 2.7.B
-Graded: 2026-11-30（#1 当日；#6 于 11-30 补收）
-Submissions: 6（#6 郑歆妮/朱稼棋 11-30 收卷——⚠️ 错交 2.6 第二版，真 2.7 待收）（待收：Jolie/Cindy、叶晨文、傅铭暄、张皓诚/徐镜舟、王梓镛/曹正/张懿、王钰嘉/王和廷、吴凌轩组）
+Graded: 2026-11-30（#1 当日；#6–#8 于 11-30 收卷）
+Submissions: 8（#6 郑歆妮/朱稼棋 11-30 收卷——⚠️ 错交 2.6 第二版，真 2.7 待收；#7 叶晨文/刘怡辰、#8 傅铭暄 11-30 收卷）（待收：Jolie/Cindy、张皓诚/徐镜舟、王梓镛/曹正/张懿、王钰嘉/王和廷、吴凌轩组、郑歆妮/朱稼棋真 2.7）
 Rubric: Assignment 2.7 Grading Rubric — 4 sections × 25（§1–§4 = 作业评分表四行；§5 Drill 按 2.2 口径：可选、交了就计）+ presentation/completeness adjustment
 ---
 
@@ -23,6 +23,8 @@ Rubric: Assignment 2.7 Grading Rubric — 4 sections × 25（§1–§4 = 作业�
 | 4 | **李言蹊 / 刘泽霖 / 黄芷萱**（11-29 收卷 · `Cybercab_Assignment_2.7_李言蹊.pdf`） | Cybercab 无人网约车（¥35/10km · proposed，未运营） | 23 | 24 | **18** 🕓 | **19** 🕓 | **20** | −2 | **85 (B+)** |
 | 5 | **王子轩 / 袁翌宸（Sean / Ethan）**（11-30 收卷 · `Sean Ethan 2.7.docx`） | PTCG 散卡转售（代表卡 ¥50/张） | **21** ⚠️ | 23 | **16** ⚠️ | **17** ⚠️ | —（三连缺） | −2 | **75 (B−)** |
 | 6 | **郑歆妮 / 朱稼棋**（11-30 收卷 · `Brand social media direct sales.docx`） | ECOECHO（⚠️ 错交 2.6 第二版） | 8 | 6 | 5 | 5 | —（未交） | −2 | **22 (F)** |
+| 7 | **叶晨文 / 刘怡辰**（11-30 收卷 · `Assignment 2.7 Marketing Campaign-2.docx`） | StarWhisper 玄学情绪陪伴（¥35/次） | **25** | 24 | 19 ⚠️ | 20 ⚠️ | —（未交） | −2 | **86 (B+)** |
+| 8 | **傅铭暄**（11-30 收卷 · `商业计划2.7.docx`） | Delta Action Run-Knife Club 代练（$18/单） | **25** | 22 | 22 ⚠️ | 20 | **20** | −2 | **89 (B+)** |
 
 > **折算**：(24+22+15+20+20) = 101 / 120 = 84.2 ⇒ 84，完成度 −2 ⇒ **82**。
 > **#2 折算**：(24+23+19+22+20) = 108 / 120 = 90.0 ⇒ 90，完成度 −2 ⇒ **88**。**§1/§2/§4 是本批目前最好的一档**（四件真实物料、两段式购买判断、行为口径 A/B），扣分集中在 §3 的口径：漏斗是战役目标的复读（窗口 11-30 开、卷 11-30 上午进），且同一个 ¥180 在 2.1 是 ÷40 = ¥4.50、本份是 ÷9 = ¥20——全班最干净的结转链在这一跳没有声明。
@@ -31,6 +33,8 @@ Rubric: Assignment 2.7 Grading Rubric — 4 sections × 25（§1–§4 = 作业�
 > **#5 折算**：(21+23+16+17) = 77 / 100（drill 三连可选未交，按 2.2 口径不计）⇒ 77，完成度 −2 ⇒ **75**。诚实挂牌的纪律延续（planning/PENDING 处处标注、`Do not report planned targets as real evidence`），2.5 §5 的三处设计病全部修掉（分母自洽、指标定义、库存悖论避开）；但 **§1 的购买类型裁决整行空白 + primary 自相矛盾**，且「2.1 LTV was not provided」是错的——他们自己的 2.1 卷上写的是 LTV $62，$/¥ 断链拖到第三份，还和自家 checklist 的「insert the exact LTV from 2.1」在同一份卷子里打架。
 > **项目线**：1.8 #13 = **92** · 2.1 #1 = **94** · 2.2 #15 = **93** · 2.3 #1 = **80** · 2.5 #1 = **91** · 2.6 #1 = **93** · 本份 **82**。价格口径 **¥9.9 / ¥18 / ¥98 六份一致 ✓**（Before-you-submit 第 2 条过检）；2.1 的 **CAC ¥57 / LTV ¥68.6 / 1.20** 逐字接入且自评「偏脆弱」✓。
 > **#6 折算**：(8+6+5+5) = 24 / 100（drill 未交，不计）⇒ 24，完成度 −2 ⇒ **22**。**错交：交来的是 2.6 第二版**（与 2.6 #13 逐字同源，收笔 40 分钟后生成）——§1–§4 按 rubric `Not addressed` 档 5/25 起步，§1/§2 的错交内容（渠道分类推理 + 边际算式）按 2.1「答了另一张卷子」先例各补 3 分。2.7 的战役/物料/漏斗/CAC/假设检验零出现——这是内容分能给的全部。
+> **#7 折算**：(25+24+19+20) = 88 / 100（drill 未交）⇒ 88，完成度 −2 ⇒ **86**。设计最高水位（§1 五工具 verdict 全、§2 七件物料一个 CTA、§4 双判据带失败分支 + 全批最好的局限段）——扣分全在数字出身：**12 月 1–7 日的未来数据写成 tracked/ran**（未跑先报第四形态，漏斗与 A/B 零挂牌）、**幽灵 LTV ¥70**（2.1 从未算过、2.5 `early and unproven`、在册 ¥41.65）；日拆（前四天 30.0% 应为 28.8%）、¥70 CPM × 1,500 = ¥105 ≠ ¥113、tap→chat 噪声底座错——三处内部裂纹佐证这批数没跑过。
+> **#8 折算**：(25+22+22+20+20) = 109 / 120 = 90.8 ⇒ 91，完成度 −2 ⇒ **89**。**#7 的镜像卷**：漏斗挂牌 `planned targets, not results yet`、§4 全 PENDING、2.3 旧数据隔离成 prior（全批唯一）——证据卫生第二轴的标杆（PENDING 挂牌轴在李言蹊）；$18/$14.30/$3.70/$17.40 四份真结转零漂移 ✓。扣分全在「交代」：物料是 brief 不是成品（§2 −3）、2.6 预注册 `CPA <$3.70` 被 $10.00 打破但无判词（§3 −1）、目标 4 单/12 询价 vs 漏斗 3 单/9 询价不接（§3 −1）。排位：章妍 88 之上、叶晨文 86 之上 ✓（她的 §3 带 ~5 分实错，本份零实错只有缺交代）。
 
 ---
 
@@ -228,3 +232,76 @@ Rubric: Assignment 2.7 Grading Rubric — 4 sections × 25（§1–§4 = 作业�
 
 **关联**：1A/1.3 = **ECOECHO** · 1.8 = **84** · 2.1 = **70** · 2.2 = **87** · 2.3 = **86** · 2.4 未评定 · 2.5 **未见** · 2.6 = **94**（本日 `Candidate channel.docx`）· 本份 **22（错交 ⚠️）**。「答了另一张卷子」第二例（2.1 §5 → 本份）；两份 2.6 渲染稿同账户一小时内先后生成。
 **重评条件**：① 交真 2.7（购买类型裁决 + 五工具 verdict + 3 件以上真实物料 + 漏斗 + CAC + 假设检验 + drill）→ 按正常口径重评（设计分上 85 不难——#4 PENDING 设计都拿了 85）；② 若本份改记 2.6 修订版：内容与 2.6 #13 逐字同源、不另计分，2.7 记未交；③ 署名 + Due（完成度 0）。
+
+---
+
+## 7. 叶晨文 / 刘怡辰 — StarWhisper 玄学情绪陪伴 · **86 (B+)**（11-30 收卷 · `Assignment 2.7 Marketing Campaign-2.docx`）
+
+**§1 25 · §2 24 · §3 19 ⚠️ · §4 20 ⚠️ · §5 —（未交）· 完成度 −2**
+
+> **一句话定位：设计是本批最高水位（五工具全 verdict、七件物料一个 CTA、双判据带失败分支的 A/B、全批最好的局限段），但 §3/§4 的数字是给 12 月 1–7 日那一周预先写好的「实测」——未来事件用过去式、零一处 projected/planned 挂牌；外加幽灵 LTV ¥70。同一份卷子在 fix #3 上亲手写过 `so it is a plan, not a result`——会给 plan 挂牌，只是没给测量数字挂。** 项目线：1.8 #5 = **89** · 2.1 #9 = **54（归属存疑）** · 2.2 #1 = **92** · 2.3 #3 = **79** · 2.5 #2 = **87** · 2.6 #5 = **96** · 本份 **86**。¥35/¥31 口径四份一致 ✓（2.5 的 `¥35 − ¥4 = ¥31` 毛利接进 §3 的 direct-channel margin ✓）。
+> **交件形态**：docProps creator = `Apache POI`、lastModifiedBy = `emily`，created 11-29 22:53Z → modified 22:54:50Z（两分钟成卷）；0 张图；**无署名、无 Due（第四次）**；drill 空。经对抗核查确认的三处内部裂纹见失分 3–5（日拆对不上账、CPM×曝光≠¥113、噪声底座错）——它们同时是「这批数没跑过」的佐证。
+
+**做对了什么**
+- **§1 五工具全 verdict + 机制 + 成本（25/25，本批唯一）**：每行都有「谁付费决定工具」的 money-flow tell（`The money flow is the tell: we pay the platform for the slot` / `No placement is bought, which is why it is not advertising` / KOL 按成交 25% 抽成 → livestream selling = personal selling ✓）；routine 裁决理由链完整（¥35 小额、分钟级决策、无合同/押金/锁定、坏选择 = 一小时、可复购）；**规则 4 陷阱正面处理**——促销只做非价格的 After-Talk Card（`The gift is time, not a discount`），并写明「2.5 和 2.6 都锁死 ¥35 同价，折扣会砸掉信任溢价」——全批唯一把「永久低价 ≠ 促销」反着用成设计约束的。
+- **§2 的协调性是模板级（24/25）**：2.4 价值主张逐字引入且 `no new slogan is invented`；一个 CTA 七处逐字同款；每件物料印截止日 `ends 7 December, 24:00`；**「故意例外」点名**——Material 7（earned coverage）不在开头报价，用的正是模板给的补救句（`earned coverage that reads like an ad is not earned coverage`，陈昭宇 §2 扣的那 1 分这里没丢）；伦理自查到位（订阅消息 #3 `quotes the real nightly capacity, not invented scarcity`）；成本对账到 §3（¥845 工具级 + ¥100 设计 = ¥945）。
+- **§4 的设计是本批最强**：假设带数字 + 时钟（1,500 人、≥90 taps、48 小时）；**双判据各自带失败分支**（`If the first condition is missed, the creative is rebuilt… if the second is missed, B's explainer framing is kept`）；单变量真干净（只改创意，CTA/落地页/¥35/听单池/响应时间全锁）；裁决不向自己取整（28.7% < 32.3%，条件二如实判不通过，`Judged against the criterion set in advance`）；改版不弃版（B 转 retargeting）；**局限段全批最好**（±1.3pp 抽样噪声、平台定向非随机、单周、KOL/PR 流量外置、`taps ≠ trust`）。
+- 全卷算术自洽：945 = 700+100+40+105 ✓、CAC ¥17.5 = 945÷54 ✓、A/B 各级转化 ✓、`The denominator is the 54 people who paid — never the 12,000 views or the 720 taps`（规则 6 逐字执行）✓。
+
+**失分与改法**
+1. **§3 未跑先报（−3）**：窗口 `1–7 December 2026`、A/B `1–2 December`，文件 11-29 生成——`What I tracked`、`Two fixes were tried in the last three days… On 5–7 December, inquiry → sale ran at 37.5% (9 sales from 24 inquiries)`、`before the test ran`、`after the numbers arrived`、`Verdict: Partially supported`、30 场对话 11/7/4、`6 of 11 sampled viewers misread`——全是未来事件的过去式。**漏斗与 A/B 数字零挂牌**（全文 projected/planned/simulated/forecast 标签搜索 0 命中；唯一一处 `so it is a plan, not a result` 只挂在 fix #3 上——会给 plan 挂牌，只是没给测量数字挂）。对照 2.3 朱稼棋裁定（同内容：标注 = 19、不标 = 4，挂牌值 11 分）：这不是能力问题，是挂牌纪律问题。改：全数挂牌 `projected — not measured`（含 30 场对话的性质），或 12-07 窗口关后换真数据。
+2. **§3 幽灵 LTV ¥70（−2）**：`Against the 2.1 LTV of ¥70`——2.1（54 分、归属存疑）**从未算过 LTV**，2.5 整格写 `early and unproven`，**在册最后值是你们自己 2.2 的 ¥41.65（CAC ¥40、LTV−CAC = ¥1.65）**。¥70 撑起的 `LTV/CAC = 4.0`、`the week therefore repeats without losing money`、天花板 `¥21 = 30%×70` 全部继承幻影（按在册数 LTV/CAC ≈ 2.4）。这是「2.2 LTV 出处」家族第四遍（2.2 把 ¥40/¥41.65 标成 2.1 值 → 2.3 的 ¥12 不进 CAC → 2.5 的 ¥12 不进价 → 本份的 ¥70）。
+3. **日拆对不上账（−1，佐证）**：全周 54/180 = 30.0%，「前四天 30.0%」是全周率误置——若 5–7 日 = 9/24 = 37.5%，前四天应为 45/156 = **28.8%**（否则全周 ≈57 单不是 54）。
+4. **投放算术（−1，佐证）**：¥70 CPM × 1,500 曝光 = **¥105 ≠ ¥113**（每臂差 ¥8、合计 ¥16 无交代）；¥10.3/¥18.8 的除法对，错在花费/CPM/曝光三元组。
+5. **§4 同源（−3）+ 噪声底座错（−1）**：A/B 计数 108/31/11 vs 62/20/6、`on 3 December the ¥200 second flight was moved to A` 同属未挂牌未来数据；tap→chat 的噪声底座是 tappers（108/62），不是 1,500 曝光——A ±8.5pp、B ±11.6pp、**差值 MOE ≈ ±14.4pp**，行文还自相矛盾（gap 3.6 > 所谓 ±2.4）。结论（tie）在正确区间下反而更成立——错的是那行统计。A 的 ±1.3（7% 率、n=1,500）是对的。
+6. **§2 −1**：M1/M2 海报只有文案 + 版式指令（0 图），M7 PR 文是提纲不是成文——七件里三件没到 CED 的 `authentic promotional materials, not descriptions`。
+7. **完成度（−2）**：无署名、无 Due（第四次）；drill 空。
+
+**卷面短评**：*The best-designed campaign in the batch — five tools each with its money-flow tell and a cost, one value proposition quoted verbatim across seven materials, a named deliberate exception done by the book, and an A/B design with two pre-set criteria, each with its own failure branch and a limits paragraph the rest of the class should copy. But the results describe a week that has not happened: "What I tracked", "On 5-7 December... ran at 37.5%", "Verdict: Partially supported", thirty sampled conversations — written on 29 November, with no projected/planned label on any number, while one adjacent sentence ("so it is a plan, not a result") proves you know exactly how that label works. And the ¥70 LTV that carries the happy conclusion has no home: 2.1 never computed one, 2.5 called it "early and unproven", and the last number on file is your own ¥41.65. Label the numbers or run the week — this design earns its score only when the evidence does.*
+
+**口头追问题**：
+1. **【¥12 式】**你们 2.7 的结论句是 `The week therefore repeats without losing money`——靠的是 `the 2.1 LTV of ¥70`；可 2.1 白纸黑字没有 LTV，2.5 你们自己写 `early and unproven`，在册的只有 2.2 那张表：**LTV ¥41.65、CAC ¥40、LTV−CAC = ¥1.65**——「这生意在基线几乎不成立」这句欠了两份作业没说。**¥1.65 是哪一天变成 ¥70 的？哪份作业、哪一天、哪个测试判的？判决书在哪一份上——2.1、2.5，还是你们 2.7 里那行不敢署名的算术？**
+2. **12 月 5–7 日的 9/24 是哪天跑出来的？** 30 场对话的逐字记录在哪（2.3 的 `raw data attached` 空头支票家族）？今天 11 月 30 日——`on 3 December… was moved to A` 的那 ¥200 现在在哪？
+3. **日拆**：全周 30.0%、前四天 30.0%、后三天 37.5%——三个数放不进同一张表（45+9 = 54 是凑的还是算的）？12 月 1–4 日到底几单？
+4. ¥70 CPM × 1,500 = ¥105，**¥113 里多出的 ¥8/臂 哪来的**？
+5. **¥12 试体验课的判决书第三份了还没写**：2.3 你们自己加的药方，2.5 静默砍掉（我们问过「哪次 checkpoint」），2.7 又拿「2.5/2.6 同价 ¥35」立规矩当依据——**杀它的规矩引的正是它消失的那份作业**。
+6. drill 为什么整段空着（2.5/2.6/2.7 三连缺）？
+
+**关联**：1.8 = **89** · 2.1 = **54（归属存疑）** · 2.2 = **92** · 2.3 = **79** · 2.5 = **87** · 2.6 = **96** · 本份 **86**。¥35/¥31 四份零漂移 ✓；**「价格/账不接上」家族第四遍 ⚠️**（¥70 幽灵 LTV）；**未跑先报第四形态 ⚠️**（2.3【示例】→ 2.5 冒充实测 → 陈昭宇 tracked 漏斗 → 本份整周事件叙事）；drill 三连缺 ⚠️。
+**重评条件**：① 漏斗/A/B/对话样本全数挂牌 `projected` 或 12-07 后换真数据（§3 → 22、§4 → 23）；② ¥70 补出处（哪份作业哪一格）或改用在册 ¥41.65 重算 LTV/CAC（§3 → 21）；③ 日拆改 28.8%、¥113/CPM 三元组修正、噪声换 tappers 底座（并入）；④ M1/M2 海报出成品图、M7 PR 文写成文（§2 → 25）；⑤ 署名 + Due + drill 8/8（完成度 0、§5 → 20）→ 全补 = **(25+25+24+23+20)/120 = 117 ⇒ 98**；实测达标且出处齐 = **120/120 → 100/100**。
+
+---
+
+## 8. 傅铭暄 — Delta Action Run-Knife Club（代练中介）· **89 (B+)**（11-30 收卷 · `商业计划2.7.docx`）
+
+**§1 25 · §2 22 · §3 22 ⚠️ · §4 20 · §5 20 · 完成度 −2**
+
+> **一句话定位：#7 叶晨文那份的镜像卷——漏斗明文挂牌 `planned targets, not results yet`、星号测试全 PENDING、2.3 旧数据隔离成 prior，$18/$14.30/$3.70/$17.40 四份真结转零漂移；扣分全在三处「交代」：物料是 brief 不是成品、2.6 预注册的 CPA<$3.70 被 $10.00 打破却没有判词、目标 4 单/12 询价与漏斗 3 单/9 询价不接。** 项目线：1.8 #1 = **94** · 2.1 #5 = **91** · 2.2 #9 = **94** · 2.3 #4 = **90** · 2.5 #5 = **96** · 2.6 #7 = **98** · 本份 **89**——六份 90+ 后第一次回落，但**证据卫生是这条线的签名**（2.1 如实报负 → 2.3 先判后跑争议 → 本份 prior 隔离），落点在章妍 88 之上。
+> **交件形态**：python-docx、lastModifiedBy `frank`、modified 11-30 13:28Z；0 张图；**标题行混入来路不明的碎字 `违法 2 玩 121 钱 24`**（交件卫生：碎字未清——卖「风险可验证」的卷子，标题先漏了一行不明来路）；**无署名、无 Due（第六份）**；drill 交了 8/8 ✓。
+
+**做对了什么**
+- **§1 五工具全 verdict + 机制 + 成本（25/25）**：consequential 裁决是应用不是背诵——`ban risk the buyer cannot undo` 才是卷入度的来源，不是 $18 的价格（低价 ≠ routine，LO 2.7.A.8 的加分判别）；主工具 personal selling 配机制（语音通话逐条过风险披露）；两个 skip 各带数字理由（媒体投放 `$200+ for a week` vs `the $3.70 margin per order`；促销 skip 为保一价承诺——规则 4 用成设计约束）；PR 的「谁付费」句正确（`nobody pays for the placement, which is what makes it credible to a scam-wary buyer`）。
+- **§3 的挂牌是全批证据卫生的第二根轴（22/25）**：`What I tracked (planned targets, not results yet)` + §4 全表 PENDING + `Verdict: PENDING — no verdict until the numbers exist` + 记录计划（`two matched groups of 40… count START messages within three days`）+ 改版双分支预写——**窗口 7–13 日还没开，PENDING 是正确姿势**（对照 #7 把同一类未来周写成已测）；规则 6 逐字执行（`CAC divides by customers acquired, never by views or taps`，$30 ÷ 3 = $10.00 ✓）；**$17.40 LTV 是全班唯一能从 2.1 一路复算到 2.7 的**（2.1 `LTV/CAC = 2.9` × CAC $6 = $17.40 ✓ → 2.5 `LTV−CAC $11.40 = $17.40 − $6.00` ✓ → 本份 `$17.40 − $10 = $7.40` ✓，且 2.5 的假设口径 `assumes 1.5 repeat + 40% referral` 在卷）。
+- **§4 的 prior 隔离是全批唯一**：`One earlier result is worth keeping separate: the 2.3 probe found 2 of 16 pre-orders after disclosure… That supports the long post as a prior, not as evidence for this test.`——2.3 的 2/16 与 `plain warning beats protect-first` 逐字引对，**主动防止两个实验混读**（2.5 日志已记此习惯「全批唯一」）；假设带数字+时钟（8/40、三天）、双侧判据（B 追平也算输）、失败分支预写、局限句诚实（`cannot claim a general response rate… outside the Discord`）。
+- **§5 drill 8/8 + tell 全对**，#4 双层答案是全批最佳形式（`Sales promotion (delivered by direct marketing)`——激励是促销、送达是直销）；卷末 **Unit 3 交接段**（$18/$14.30/$3.70/$10 CAC/$17.40 LTV/$30 spend）与 2.5→2.6→2.7 链对齐 ✓。
+
+**失分与改法**
+1. **§2 物料是 brief 不是成品（−3）**：三件物料全是「标题 + 内容清单」——置顶帖给的是 `lists the ban risk, the refund rule, and the two things we refuse to claim`，DM 简报给的是 `what $18 covers, what it does not…`，语音通话给的是流程（`walk through the disclosure line by line`）——**成品文案一句没写**（全文唯一逐字可发的句子是 2.4 价值主张与 CTA，都不是物料本身）。CED 要的是 `authentic promotional materials, not descriptions of them`。改：置顶帖、一页简报、通话话术三件写成可直接发的成品——**这不需要等窗口，现在就能写**。
+2. **§3 2.6 预注册判据缺判词（−1）**：2.5 立规 `渠道抽成超过 $3.70 就把盈利单变亏损单`、2.6 卷尾交棒 `任何活动的获客成本必须压在 $3.70 以下才值得在 $18 上跑`——本份 CAC = $10.00（门槛 2.7 倍），同一段里既写 `the first order alone does not repay it`（实质写了失败）又写 `the campaign clears its cost, but only just`（判词换到 LTV 口径）——**全文没有一句对 2.6 那条判据的裁决**（`CPA` 两字母全文 0 次）。改：补一句 `2.6 test: CPA $10.00 vs $3.70 — not met; repaid only if the 1.5-repeat assumption holds`。
+3. **§3 目标与漏斗不接（−1）**：战役目标 `four paid orders and twelve qualified inquiries`，漏斗目标 3 单/9 询价——差 1 单 3 询价无桥接；且漏斗的 CAC 分子已是全战役现金（$30 = $20 简报 + $10 link/graphics），漏斗就是全战役的测量口径，不能当「digital half」。改：目标改 3 单/9 询价，或补一格桥接（差额靠复购/口碑，注明假设）。
+4. **`Fix tried` 的时态（−0，口头）**：挂牌区里写 `Fix tried: move the brief link into the first line`——战役 7 日才开，改了什么？改 `fix planned`，或补一行「11 月已在社群旧帖试过，数据 __」。
+5. **§2 成本列漏 $10（−0，口头）**：§3 的 spend = $30（$20 brief + $10 link and graphics），§2 表只有 $20/$0/3 小时——$10 的 link & graphics 是哪行？（口径行传统别在 2.7 断。）
+6. **完成度（−2）**：无署名无 Due（第六份）；标题碎字 `违法 2 玩 121 钱 24` 未清。
+
+**卷面短评**：*This is the paper the evidence-hygiene line was supposed to produce: the funnel is labelled "planned targets, not results yet", the A/B is PENDING with its recording plan and both failure branches written before the run, the 2.3 probe is held back as a prior and not borrowed as evidence, and the $18 / $14.30 / $3.70 / $17.40 chain recomputes all the way back to your 2.1. Your window opens on 7 December — submitting PENDING now is the correct call, and it is what your own transparency positioning demands. What costs the third 25 is what the paper does not write: the three materials are briefs rather than the posts and scripts themselves (that gap needs no calendar), the CPA bar your own 2.6 handed to this assignment — "under $3.70" — is beaten 2.7 times over by a $10.00 CAC and never gets its verdict sentence, and the campaign goal (4 orders / 12 inquiries) does not connect to the funnel target (3 / 9). Write the materials, rule on your own inherited test, bridge the goal — and the chain 2.5 and 2.6 built gets its closing link.*
+
+**口头追问题**：
+1. **【¥12 式 · 换秤案】**你们 2.5 立规「渠道抽成超过 $3.70 就把盈利单变亏损单」，2.6 卷尾交棒「任何活动的获客成本必须压在 $3.70 以下才值得在 $18 上跑」——2.7 的 CAC = $10.00，是门槛的 2.7 倍，同一段里既写 `the first order alone does not repay it` 又写 `the campaign clears its cost, but only just`。**同一次战役两种判决——2.6 立的那条到底判了什么？换秤的那行字在哪份作业上？判决书在哪一份上——2.5 的交接段、2.6 的卷尾，还是你们 2.7 那句「clears」？**
+2. **【¥12 式 · 复购押注案】**2.1 你们自己算过：没有复购 LTV 只剩 $2.8、获客亏 $3.2；$17.40 的底牌是 2.5 自己标注的 `assumes 1.5 repeat + 40% referral`，2.3 实测全披露后只有 2 of 16 成交。**1.5 次复购是哪份作业、哪一天测出来的？** 若复购不达，「clears」还成立吗？
+3. 目标 4 单/12 询价 vs 漏斗 3 单/9 询价——差的那 1 单 3 询价在哪一格？
+4. 三件物料的成品文案什么时候交？（不等窗口——置顶帖、一页简报、通话话术现在就能写。）
+5. `Fix tried` 改的那行字试在哪一天？§2 成本列漏掉的 $10 link & graphics 是哪行？
+6. 标题里那串 `违法 2 玩 121 钱 24` 是什么？（ToS 悬案第八次带问：游戏服务条款哪一条允许代练？）
+
+**关联**：1.8 = **94** · 2.1 = **91** · 2.2 = **94** · 2.3 = **90** · 2.5 = **96** · 2.6 = **98** · 本份 **89**。$18/$14.30/$3.70/$17.40 四份零漂移 ✓（全班唯一 2.1→2.7 可复算的 LTV 线）；2.6 预注册 `CPA <$3.70` = **FAIL（$10.00），判词缺位 ⚠️**；prior 隔离 = 全批唯一 ✓；ToS 悬案第八次 ⚠️；drill 8/8 ✓（#7 drill 三连缺的对照组）。
+**重评条件**：① 三件物料写成成品（§2 → 25）；② 补 2.6 判据裁决句（`CPA $10 vs $3.70 — not met` + 复购假设依赖）（§3 → 23）；③ 目标与漏斗桥接（§3 → 24）；④ `Fix tried` 与 $10 对账两处口供补上；⑤ 署名 + Due（完成度 0）→ 全补 = **(25+25+24+20+20)/120 = 114 ⇒ 95**；7–13 日窗口跑完、A/B 实测进表且挂牌齐全 → **(25+25+25+24+20)/120 = 119 ⇒ 99**。
