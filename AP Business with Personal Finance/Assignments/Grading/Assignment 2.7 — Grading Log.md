@@ -1,8 +1,8 @@
 ---
 Assignment: Business Canvas Project — Assignment 2.7 (Unit 2 Task 8 - Marketing Campaign)
 AP Topic: 2.7 Promotion and Marketing Communications · CED Unit 2 Task 8 + LO 2.7.A / 2.7.B
-Graded: 2026-11-30（#1 当日；#6–#8 于 11-30 收卷）
-Submissions: 8（#6 郑歆妮/朱稼棋 11-30 收卷——⚠️ 错交 2.6 第二版，真 2.7 待收；#7 叶晨文/刘怡辰、#8 傅铭暄 11-30 收卷）（待收：Jolie/Cindy、张皓诚/徐镜舟、王梓镛/曹正/张懿、王钰嘉/王和廷、吴凌轩组、郑歆妮/朱稼棋真 2.7）
+Graded: 2026-11-30（#1 当日；#6–#10 于 11-30 收卷）
+Submissions: 10（#6 郑歆妮/朱稼棋 11-30 收卷——⚠️ 错交 2.6 第二版，真 2.7 待收；#7 叶晨文/刘怡辰、#8 傅铭暄、#9 张皓诚/徐镜舟、#10 王钰嘉/王和廷 11-30 收卷）（待收：Jolie/Cindy、王梓镛/曹正/张懿、吴凌轩组、郑歆妮/朱稼棋真 2.7）
 Rubric: Assignment 2.7 Grading Rubric — 4 sections × 25（§1–§4 = 作业评分表四行；§5 Drill 按 2.2 口径：可选、交了就计）+ presentation/completeness adjustment
 ---
 
@@ -25,6 +25,8 @@ Rubric: Assignment 2.7 Grading Rubric — 4 sections × 25（§1–§4 = 作业�
 | 6 | **郑歆妮 / 朱稼棋**（11-30 收卷 · `Brand social media direct sales.docx`） | ECOECHO（⚠️ 错交 2.6 第二版） | 8 | 6 | 5 | 5 | —（未交） | −2 | **22 (F)** |
 | 7 | **叶晨文 / 刘怡辰**（11-30 收卷 · `Assignment 2.7 Marketing Campaign-2.docx`） | StarWhisper 玄学情绪陪伴（¥35/次） | **25** | 24 | 19 ⚠️ | 20 ⚠️ | —（未交） | −2 | **86 (B+)** |
 | 8 | **傅铭暄**（11-30 收卷 · `商业计划2.7.docx`） | Delta Action Run-Knife Club 代练（$18/单） | **25** | 22 | 22 ⚠️ | 20 | **20** | −2 | **89 (B+)** |
+| 9 | **张皓诚 / 徐镜舟**（11-30 收卷 · `张皓诚徐镜舟商科.pdf`） | 便携电动意式咖啡机（$79–$99 ⚠️ 价格族谱第六形态） | 20 ⚠️ | **14** ⚠️ | **14** ⚠️ | **16** ⚠️ | **15** ⚠️ | −2 | **64 (C)** |
+| 10 | **王钰嘉（Chloe）/ 王和廷（Heting）**（11-30 收卷 · `Business_Canvas_Assignment_2.7_Rewritten (1).docx`） | VerifyCard K-pop 签名小卡（¥68/¥32） | **25** | 23 | 20 ⚠️ | 20 ⚠️ | **20** | −1 | **89 (B+)** |
 
 > **折算**：(24+22+15+20+20) = 101 / 120 = 84.2 ⇒ 84，完成度 −2 ⇒ **82**。
 > **#2 折算**：(24+23+19+22+20) = 108 / 120 = 90.0 ⇒ 90，完成度 −2 ⇒ **88**。**§1/§2/§4 是本批目前最好的一档**（四件真实物料、两段式购买判断、行为口径 A/B），扣分集中在 §3 的口径：漏斗是战役目标的复读（窗口 11-30 开、卷 11-30 上午进），且同一个 ¥180 在 2.1 是 ÷40 = ¥4.50、本份是 ÷9 = ¥20——全班最干净的结转链在这一跳没有声明。
@@ -35,6 +37,8 @@ Rubric: Assignment 2.7 Grading Rubric — 4 sections × 25（§1–§4 = 作业�
 > **#6 折算**：(8+6+5+5) = 24 / 100（drill 未交，不计）⇒ 24，完成度 −2 ⇒ **22**。**错交：交来的是 2.6 第二版**（与 2.6 #13 逐字同源，收笔 40 分钟后生成）——§1–§4 按 rubric `Not addressed` 档 5/25 起步，§1/§2 的错交内容（渠道分类推理 + 边际算式）按 2.1「答了另一张卷子」先例各补 3 分。2.7 的战役/物料/漏斗/CAC/假设检验零出现——这是内容分能给的全部。
 > **#7 折算**：(25+24+19+20) = 88 / 100（drill 未交）⇒ 88，完成度 −2 ⇒ **86**。设计最高水位（§1 五工具 verdict 全、§2 七件物料一个 CTA、§4 双判据带失败分支 + 全批最好的局限段）——扣分全在数字出身：**12 月 1–7 日的未来数据写成 tracked/ran**（未跑先报第四形态，漏斗与 A/B 零挂牌）、**幽灵 LTV ¥70**（2.1 从未算过、2.5 `early and unproven`、在册 ¥41.65）；日拆（前四天 30.0% 应为 28.8%）、¥70 CPM × 1,500 = ¥105 ≠ ¥113、tap→chat 噪声底座错——三处内部裂纹佐证这批数没跑过。
 > **#8 折算**：(25+22+22+20+20) = 109 / 120 = 90.8 ⇒ 91，完成度 −2 ⇒ **89**。**#7 的镜像卷**：漏斗挂牌 `planned targets, not results yet`、§4 全 PENDING、2.3 旧数据隔离成 prior（全批唯一）——证据卫生第二轴的标杆（PENDING 挂牌轴在李言蹊）；$18/$14.30/$3.70/$17.40 四份真结转零漂移 ✓。扣分全在「交代」：物料是 brief 不是成品（§2 −3）、2.6 预注册 `CPA <$3.70` 被 $10.00 打破但无判词（§3 −1）、目标 4 单/12 询价 vs 漏斗 3 单/9 询价不接（§3 −1）。排位：章妍 88 之上、叶晨文 86 之上 ✓（她的 §3 带 ~5 分实错，本份零实错只有缺交代）。
+> **#9 折算**：(20+14+14+16+15) = 79 / 120 = 65.8 ⇒ 66，完成度 −2 ⇒ **64**。**设计骨架好、数字出身全断**：五工具全 verdict + 全批最干净的单变量 A/B（把 2.4 的 VP 两半当 opening 测）+ 三档判据先立；但**裁决 `supported` 推翻自家判据**（合并 30/1,500 = 2.0%、A 单独 2.4%，都落在自己划的「2.0–2.5% = partial」带——全批第一例「判据与裁决打架」）、**幽灵 LTV $250 引用从未交过的 2.1 且与自家 2.2 的 `Original LTV $145` 打架**（全批第一例「幽灵文档内数字变形」）、窗口 `March 2–8` 而全卷过去式 tracked（2.3「有数无日期」第三份）、物料一行 brief、weakest stage 整格空。规则 6 分母 ✓（÷6 customers，本批少见）；drill 8 答但 Tell 列全空。
+> **#10 折算**：(25+23+20+20+20) = 108 / 120 = 90.0 ⇒ 90，完成度 −1 ⇒ **89**。**执行完成度是本批最高的一档**（成品物料逐字写全、drill 8/8、¥29.30/¥25.30 链从 2.6 逐字复算），且**毛利五口径病六份以来第一次治愈**（¥68/¥32/¥36 零换代续 2.6）；但两个判决都压在不存在的数上——**Dec 1–7 整周剧本写成 `Tracked` 实测**（未跑先报第五形态：整卷剧本化，漏斗+Day-3 假实验+A/B 判决+立即执行五层全是未来，PENDING/planned/projected 全文 0 命中），**LTV 基线是 2.2 那张「交前请替换」占位符修圆成的 ¥40–50/¥150–190**（¥190 全库无此数，真值 2.1 的 $8/$46.60 无人认领）。排位：与傅铭暄 89 网格并列、纸面立位在傅之后（傅 = 证据卫生标杆零实错，本份 = 完成度标杆但 ~5 分实错）、章妍 88 之上、叶晨文 86 之上 ✓。
 
 ---
 
@@ -305,3 +309,81 @@ Rubric: Assignment 2.7 Grading Rubric — 4 sections × 25（§1–§4 = 作业�
 
 **关联**：1.8 = **94** · 2.1 = **91** · 2.2 = **94** · 2.3 = **90** · 2.5 = **96** · 2.6 = **98** · 本份 **89**。$18/$14.30/$3.70/$17.40 四份零漂移 ✓（全班唯一 2.1→2.7 可复算的 LTV 线）；2.6 预注册 `CPA <$3.70` = **FAIL（$10.00），判词缺位 ⚠️**；prior 隔离 = 全批唯一 ✓；ToS 悬案第八次 ⚠️；drill 8/8 ✓（#7 drill 三连缺的对照组）。
 **重评条件**：① 三件物料写成成品（§2 → 25）；② 补 2.6 判据裁决句（`CPA $10 vs $3.70 — not met` + 复购假设依赖）（§3 → 23）；③ 目标与漏斗桥接（§3 → 24）；④ `Fix tried` 与 $10 对账两处口供补上；⑤ 署名 + Due（完成度 0）→ 全补 = **(25+25+24+20+20)/120 = 114 ⇒ 95**；7–13 日窗口跑完、A/B 实测进表且挂牌齐全 → **(25+25+25+24+20)/120 = 119 ⇒ 99**。
+
+---
+
+## 9. 张皓诚 / 徐镜舟 — 便携电动意式咖啡机（$79–$99 ⚠️ 价格族谱第六形态）· **64 (C)**（11-30 收卷 · `张皓诚徐镜舟商科.pdf`）
+
+**§1 20 ⚠️ · §2 14 ⚠️ · §3 14 ⚠️ · §4 16 ⚠️ · §5 15 ⚠️ · 完成度 −2**
+
+> **一句话定位：设计骨架是好的——五工具全 verdict、全批最干净的单变量 A/B（把 2.4 价值主张的两半当 opening 测）、三档判据先立且可失败——但三样数字的「出身」全断了：裁决写 `supported` 而自家判据只到 partial、LTV $250 引用一份从未交过的 2.1（且 2.2 里的幽灵数是 $145——幽灵文档里的数字还会变形）、窗口写 `March 2–8` 而全卷数据用过去式 tracked；再加物料只有一行 brief、weakest stage 整格没答。** 这是本条线「有数无据」的第三份（2.3 日期三行空 → 2.6 全卷无 P 无 C → 本份窗口穿越），也是全批第一份**判据与裁决打架**的卷子。项目线：1.8 #12 = **72** · 2.1 **未交（至今）** · 2.2 #5 = **66** · 2.3 #11 = **71** · 2.5 **未见** · 2.6 #8 = **78** · 本份 **64**。
+> **交件形态**：5 页 PDF 模板直填；`pdfimages` 查过——全卷只有模板装饰图（11 个 13×12 图标 + 每页同一张 421×223 背景），**零真实物料**；Due 空白（模板字 `Due: ____` 未清，Before-you-submit 第 3 条点名禁止）；卷内零署名（只有文件名）；self-check 五项全未勾；drill 8 题答案全交但 Tell 列整列空。
+
+**做对了什么**
+- **§1 五工具全 verdict + 机制 + 成本（20/25）**：机制点名到位——`Short paid videos reach many commuters`（覆盖面）、`Not a high-risk purchase, so no one-to-one demo is needed`（购买类型论证 skip）、`A 15% first-order discount lowers the trial barrier`（让利机制）、`Retarget landing-page visitors…by email or SMS`（再营销）、`builds credibility`（PR 机制）；primary = media advertising 与 routine 判定匹配；促销带截止日 `ends Sunday`（规则 4 合格：带截止日的让利才是 sales promotion）；三工具共用一个 15% code（协调性证据在）。
+- **§4 的测试设计是全批最好的一档（16/25）**：假设带数字 + 时钟（1,500 人 / ≥2.0%（30 taps）/ 7 days）；**三档判据先立且可失败**（`below 2.0% = not supported, 2.0–2.5% = partial, 2.5%+ = supported`——全批唯一把「partial」独立成档的判据）；A/B 只动一个变量，而且切的是价值主张自己的两半（A = `5-second brewing` vs B = `Near-café taste`，把 2.4 的 VP 拆成两个 opening 测——这是有想法的实验设计）；结果算术全对（18/750 = 2.4%、12/750 = 1.6%）；改动有下文（`Shift the main message to speed-first and give 70% of budget to Version A`）；局限段诚实（n、窗口、paid + organic 受众、`cannot claim statistical significance`）。
+- **§3 规则 6 执行到位**：CAC = $500 ÷ **6 customers**（分母是成交客数，不是 3,000 views 也不是 60 taps）——本批好几份栽在分母上，这份没栽；$83.3 算术对。
+- **§5 drill 8 题全答**：#6 `Pricing, not sales promotion`（永久低价归 2.5 定价 ✓）、#7 `CAC = 5`（300 views 排除在分母外 ✓）、#5/#8 带了购买类型半边（`+ consequential` / `+ routine`）。
+
+**失分与改法**
+1. **§4 裁决推翻自家判据（−4）**：合并 30/1,500 = **2.0%**、A 单独 **2.4%**——两个数都落在你们自己划的「2.0–2.5% = partial」带里；`supported` 按你们自己的判据要 2.5%+。裁决句写的是 `Verdict: supported — against the criterion set above`——against 的恰恰**不是** criterion set above。这是 §4 的核心动作（裁决必须逐档对照预立判据），判据立得越漂亮，绕过它就越显眼。改：`Partially supported — combined 2.0% (30/1,500) sits at the bottom of my partial band; version A alone 2.4%, still below the 2.5% supported threshold`，改动句保留（那正是 partial 的正确反应）。
+2. **幽灵 LTV $250（§3 −3）**：`(compare with your 2.1 LTV $250)`——**2.1 至今从未收到**（2.1/2.2/2.3 日志都在待收），而你们 2.2 卷上的幽灵数是 `Original LTV $145`。同一台机器、同一份不存在的 2.1，$145 → $250，数字在幽灵文档里变形。且比较只写了 `compare with` 没有判词——250 ÷ 83.3 = 3.0 从未算出，CAC 能否被 LTV 覆盖没有结论。改：二选一——补交 2.1 从底稿算出 LTV 并逐字接入；或删掉 `your 2.1`，挂牌 `LTV $250 — assumption, unverified` 并写明假设（一次成交毛利 × 复购次数）。
+3. **窗口穿越（§2 −3，§3/§4 溯及 −2 各）**：窗口写 `March 2–8`，而漏斗与 A/B 全用过去式（`What I tracked` / `Verdict` / `What I changed`）——卷子 11-30 交。**March 2–8 是哪一年的 3 月？** 2026 年 3 月这门课还没开；2027 年 3 月数据还没发生。2.3 的「4A Date 三行全空」（14/20）是同一个病：**有数无日期、无底稿**。改：窗口改真实日期，漏斗与 A/B 逐行补日期 + 来源（后台导出/截图附件，2.3 的 4A 补件要求原样适用）。
+4. **物料是 brief 不是成品（§2 −3）**：三行都是「标题 + 媒介 + 钱」——`15-sec speed video on TikTok/Reels/Xiaohongshu; brand-paid; $350` 是投放简报；CED 明文要 `authentic promotional materials, not descriptions of them`，模板里那句提醒就在你们的表下面。改：15 秒视频脚本逐句、email/SMS 逐字、促销图文写出来——不需要等窗口，现在就能写（#8 傅铭暄同病同方）。
+5. **weakest stage 整格没答（§3 −3）**：漏斗 3,000→60→12→6 的最弱环节是 **views→taps（60/3,000 = 2%）**；格子里写的 `Inquiry rate rose to about 28% in the small sample` 没有 base、没有 before/after、指向的还不是最弱环节。规则 6 原文要求 `Compute each stage's conversion rate and fix the weakest stage first`——三档转化率（2% / 20% / 50%）一个都没算。改：三档各算一遍，点名 views→taps，写清楚改动前后的 taps 数。
+6. **目标与漏斗差 8 倍（§2 −2）**：战役目标 `50 first orders in 7 days`，漏斗 sales = **6**——差 44 单零评论；`≥8% landing-page conversion` 的分母没定义（60 taps？3,000 views？）。改：目标改 6 单，或写明 50 是 stretch goal 及其与 6 的关系。
+7. **花费两处对不上（§2 −2 / §3 −1）**：§2 三行成本 = $350 + $120 + $50 = **$520**（PR 另有 0–50），§3 spend = **$500**。$20 从哪行漏了？（2.2 的 $0.75 社群成本、2.6 的分账都守住过，这行别断。）
+8. **§1 三处小口子（摊在 20 里）**：`consequential / routine` 斜杠没裁决（因为句判的是 routine、表也按 routine 配，意思算到了，但裁决词该划掉一个）；支持工具句只写了 `sales promotion, public relations`，表里第三个 support（direct marketing）没进句，PR 又没进 §2 战役表——**句子、§1 表、§2 战役三处三个版本**；价格 `$79–$99` 是**价格族谱第六形态**（2.1 缺交 → 2.2 $120 → 2.3 全文无价 → 2.5 未见 → 2.6 全卷无 P 无 C → 本份区间价），Before-you-submit 第 2 条「use the price from 2.5」结构性无法过检；PR 成本 `0-50` 是区间不是数。
+9. **§5 Tell 列整列空（−5）**：8 个答案全填在 Answer 列，**Tell 列（考的就是「凭什么判」）全空**；#4 只答 `Sales promotion`，漏了 flyers to 500 households 的 direct marketing 半边（#3 应与睿的双层答案 `Sales promotion, … with direct marketing through the targeted flyers` 是标准形）。改：补 Tell 列；#4 写 `Sales promotion (delivered by direct marketing)`。
+10. **完成度（−2）**：Due 空白；Team 行未填、卷内零署名；self-check 五项全未勾。
+
+**卷面短评**：*The bones of this paper are good: all five tools get a verdict with a mechanism and a cost, the A/B is the cleanest single-variable split in this batch — testing the two halves of your own value proposition as two openings — and the three-band success criterion is written before the run, with "partial" as its own band, which is exactly what the asterisk asks for. What breaks it is the paperwork around the numbers. The verdict says "supported" while your own criterion grades both the combined 2.0% and version A's 2.4% as partial — you cannot overrule your own scale on the one section that decides this paper's ceiling. The LTV you compare against is "$250 from 2.1", but 2.1 has never been submitted and the ghost number on your 2.2 was $145. The window is "March 2–8" while the funnel and the test are written in the past tense, with no dates and no raw records — the same undated-numbers habit your 2.3 was docked for. The materials are one-line briefs where the CED asks for the posts and scripts themselves, and the weakest stage of your own funnel goes unnamed. Rule on your own criterion, source or label the $250, date the numbers, write the materials — and this is an 80s paper.*
+
+**口头追问题**：
+1. **【¥12 式 · 自家的秤】** §4 里你们自己立的判据是「below 2.0% = not supported, 2.0–2.5% = partial, 2.5%+ = supported」；实测合并 2.0%、A 单独 2.4%，两个读数都落在 partial 带；裁决却写 `supported — against the criterion set above`。**「supported」是照哪一杆秤称出来的？** ¥12 那道题问的是「标价 ¥12.00 到底是 12 还是 12.00」——刻度是你们自己画的，读数时却换了秤。**如果预立判据可以被事后裁决推翻，「Success criterion — could it fail?」这一格存在的意义是什么？**
+2. **【¥12 式 · 幽灵变形记】** 2.1 至今从未交过；2.2 卷上写着 `Original LTV $145`，本份写着 `your 2.1 LTV $250`。**$145 和 $250 是同一台机器的同一个 LTV 吗？** 两个数各是哪一天、拿哪份底稿算的？一份不存在的作业里的数字为什么会变形？（叶晨文的幽灵 ¥70 是凭空一个数；你们是凭空两个数。）
+3. **March 2–8 是哪一年的 3 月？** 全卷数据用过去式 tracked / ran / changed，卷子 11-30 交——2026 年 3 月课还没开，2027 年 3 月数据还没发生。这批数跑在哪个日历里？（2.3 的 `4A Date 三行全空` 是同一个人的手笔吗？）
+4. §2 成本 $520 vs §3 spend $500，$20 从哪行漏了？目标 50 单 vs 漏斗 6 单，差的 44 单在哪一格？
+5. weakest stage 格里为什么写 inquiry rate（28% 是从多少涨到多少？）？最弱的是 3,000→60 那一档（2%），为什么避开？
+6. $79–$99 是哪份作业定的价？（价格族谱第六形态；2.5 从未收到，Before-you-submit 第 2 条怎么过？）
+
+**关联**：Quiz 1 徐镜舟 75 / 张皓诚 83 · 1.8 #12 = **72** · 2.1 **未交（至今）** · 2.2 #5 = **66**（幽灵 `Original LTV $145`）· 2.3 #11 = **71**（4A 日期三行全空、零附件）· 2.5 **未见** · 2.6 #8 = **78**（价格族谱五形态）· 本份 **64**。价格族谱 = **第六形态 $79–$99（区间价）** ⚠️；幽灵 2.1 的 LTV $145 → $250 = **全批第一例「幽灵文档内数字变形」** ⚠️；判据与裁决打架 = **全批第一例** ⚠️；「有数无日期」2.3 → 本份第三份 ⚠️；规则 6 分母 ✓（÷6 customers，本批少见）；drill 8 答 ✓ 但 Tell 列全空 ⚠️。
+**重评条件**：① 裁决改判 `Partially supported` 并逐档对照三档判据读数（§4 → 20）；② LTV 二选一：2.1 底稿重算逐字接入，或挂牌 `assumption, unverified` + 假设说明（§3 → 18）；③ 窗口改真实日期 + 漏斗/A/B 逐行日期与原始导出（§2/§3/§4 溯及各 +2）；④ 三件物料写成成品（§2 → 20）；⑤ 三档转化率 + weakest stage 点名 views→taps + before/after（§3 → 21）；⑥ 目标与漏斗桥接 + $20 对账 + 价格族谱定音（§2 → 22）；⑦ Tell 列补 8 格 + #4 双层答案（§5 → 19）；⑧ Due + 署名 + self-check（完成度 0）。全补 = **(24+23+22+22+19)/120 = 110 ⇒ 92**；2.1 仍不补交则 LTV/价格两格只能挂牌，上限约 **85**。
+
+---
+
+## 10. 王钰嘉（Chloe）/ 王和廷（Heting）— VerifyCard K-pop 签名小卡 · **89 (B+)**（11-30 收卷 · `Business_Canvas_Assignment_2.7_Rewritten (1).docx`）
+
+**§1 25 · §2 23 · §3 20 ⚠️ · §4 20 ⚠️ · §5 20 · 完成度 −1**
+
+> **一句话定位：执行完成度是本批最高的一档（成品物料、drill 8/8、价格口径六份以来第一次治愈），但两个判决都压在不存在的数上——12 月 1–7 日的整周跑成 `Tracked` 实测，LTV 基线引的是 2.2 那张「交前请替换」的草稿占位符修圆成的区间。这是 #7 叶晨文的同病升级卷（同样的未来剧本，多了 Day-3 假实验叙事与 `SUPPORTED` 假判决书），也是 #8 傅铭暄的反面镜像——傅把 PENDING 留在原地是对的姿势，本份把 PENDING 该在的位置全部写成了「已完成」。** 项目线：1.8 #10 = **59** · 2.1 #7 = **81** · 2.2 #10 = **89** · 2.3 #8 = **81** · 2.5 #7 = **87** · 2.6 #10 = **97** · 本份 **89**。
+> **交件形态**：python-docx、默认 2013-12-23 时间戳（无有效元数据）、word/media 空 0 张图 0 OLE；`Team: Chloe & Heting` ✓（全批唯一持续正文署名的组，连续第四份）；无 Due（−1）；drill 交了 8/8 ✓；文件名 `Rewritten (1)` 无版本交代（口头一问）。
+
+**做对了什么**
+- **§1 五工具全 verdict + 机制 + 成本（25/25）**：consequential 裁决是应用不是背诵——`high emotional attachment and sharp counterfeit/scalper risk` 才是卷入度的来源（不是 ¥68 的价格），主工具 personal selling 配的机制正是消除它（`scan this QR on your phone right now… before you pay` 的双向验真演示）——LO 2.7.A.8 判别线踩得准，且接的是自家 2.2 §1D 的 `search cost ¥20` 结论；Media Advertising = Skip 带理由（付费单向、触非藏家、给不了双向验真）；sales promotion 带截止日（Ends Dec 7）且明确「不破 2.6 的 ¥68 价盘纪律」——规则 4 用成设计约束；PR 的「谁付费」句正确（`Unpaid / Earned by buyers`）。
+- **§2 的协调是真的，物料是成品（23/25，扣两处见下）**：四工具、一句 2.4 价值主张、一个窗口（Dec 1–7）、一个 CTA；**两件物料逐字写全**——Material 1 的小红书帖/DM flyer（HEADER / BODY / What You Get / Launch-Week Bonus / CTA 五段全）、Material 2 的三步 DM/摊位话术（认痛 → 当场演示 QR → 关单+促销收口），比 #8 傅铭暄的 brief 档高一级；Who Paid 列与成本列对得上（¥0 自家劳动 / ¥45 材料 / ¥0 earned）。
+- **数字纪律是本卷最强的一轴**：漏斗率 9.0% / 22.2% / 41.7% / 0.83% 全部可复算；CAC = ¥60 ÷ **15 customers acquired** = ¥4.00（规则 6 逐字执行，分子 ¥45+¥15 = ¥60 全进）；**¥29.30 = ¥36 − ¥6 人工 − ¥0.70 支付费、¥25.30 = ¥29.30 − ¥4.00 是 2.6 的逐字续算**（2.6 `6h×¥25/h ÷ 25 单 = ¥6.0/单` 在册可复算）；A/B 率 75% / 35% / 68.2% / 31.8% 与判据过线全对。
+- **价格口径六份以来第一次止血 ✓**：卷首 `Committed Inputs: ¥68 / ¥32 / ¥36` 逐字续 2.6——毛利口径病（$17 / $22 / $15 / $8 / ¥36 五换代，findings #4）**第一次没有在下一份复发**。病轴从「换毛利口径」转到了「换 LTV 基线」（见失分 2）。
+- **§4 的设计五件套全（20/25）**：假设带数字+时钟（≥65%、40 人、4-day window）、判据可失败且失败分支预写（`If Version A scores <65%, we will drop the QR preview graphic and lead with aesthetic packaging visuals`）、verdict 对判据（68.2% > 65%）、改版落字（`retired Version B immediately and standardized all Comeback Launch Week cover slides`）、局限段（n=40、单校本地、4 天、`cannot be generalized to cold national marketplace audiences`）——设计本身站得住，扣分全在数字出身与单变量声称。
+- **§5 drill 8/8 + tell 全对**（#4 双机制齐 `Direct Marketing + Sales Promotion`、#6 永久低价 = `Pricing Strategy (NOT Sales Promotion)`、#7 `CAC = $5.00 (ignore views)`、#8 media + routine）——#9 张皓诚 Tell 列全空的对照组。
+
+**失分与改法**
+1. **§3 未跑先报第五形态：整卷剧本化（−3，主失分）**：窗口明写 `December 1 -- December 7, 2026`、今天 11-30——而 §3 是 `Tracked Digital Funnel: 1,800 Post Views → 162 Taps → 36 Direct DMs → 15 Paying Customers`，还写了 `The weakest stage was… On Days 1--2… Fix Tried: On Day 3, we changed the cover image… lifting daily tap-through from 6.2% to 11.8%`（整周事件叙事 + 假实验因果）；§4 是 `Verdict: SUPPORTED… We retired Version B immediately and standardized all Comeback Launch Week 小红书 cover slides`。python3 扫描：PENDING / planned / projected / simulated / forecast **全文 0 命中**，`Tracked` 唯一一次就是在自称实测——比 #7 叶晨文（还有一处 `plan, not a result` 挂牌）更彻底。家族谱系：2.3【示例】→ 2.5 冒充实测 → #1 陈昭宇 tracked 漏斗 → #7 叶晨文整周事件叙事 → **本份整卷剧本化**（漏斗 + 日事件 + 假实验 + A/B 判决 + 立即执行，五层全是未来）。改：全数挂牌 `projected — not measured`（含 Day 3 修复的性质），或 12-07 窗口关后换真数据。
+2. **§3 幽灵基线第五家族：占位符修圆成判决基线（−2）**：`keeping campaign CAC well below our ¥150--190 LTV (Assignment 2.2)` / `Assignment 2.2 baseline CAC of ¥40--50 and LTV of ¥150--190`——可 2.2 那格白纸黑字是 **`¥50 / ¥150 / ¥100` 的草稿占位符，「交前请替换」原印还在卷上**（2.2 评 89 的主失分 −3 就是没换，当卷口头追问 #1 直接问过 ¥50/¥150 vs 真值），2.1 真值是 **CAC $8 / LTV $46.60 / LTV−CAC $38.60**；¥40 与 ¥190（**¥190 全库零命中**）是修圆占位区间造出来的端点，占位第三值 ¥100 被抹掉。拿自家被批过的草稿表当判决基线 = 「2.2 LTV 出处」家族第五遍（2.2 假出处 → 2.3 ¥12 不进 CAC → 2.5 ¥12 不进价 → #7 ¥70 → **本份修圆占位符**）。结论方向虽不翻转（真值下 CAC ¥4 « LTV 依然成立），但判决书没有家。改：换用在册 2.1 真值重算 LTV/CAC，或补一份重做的 2.2 Step 4。
+3. **§2 主 CTA 指向不存在的物料（−1）**：两件物料的转化机制全是 `Scan this QR on your phone right now` / `Scan the sample QR code on slide 2`——docx 里 **0 张图、无 QR、无 slide 2**（unzip 复核 word/media 空）；QR 验真是整套差异化的核心，物料按现状不可部署；PR 行是「买家会发开箱」的行为描述不是物料（#7 叶晨文 0 图海报同级）。改：QR 成品图进附件（slide 2 = 小红书轮播第二图，也要出图）。
+4. **§2 scarcity 复发（−1）**：`before the signed batch closes` / `before the batch sells out`，全文无批量数——与 2.2 被自家 §4 拒绝的 `invented last-chance window` 同族（`Order now and your set stays complete`），**第二次写自己拒绝过的把戏**。改：写明批量（签名批 = __ 张）或删紧迫句。
+5. **§4 单变量声称不实（−1）**：Version A = `QR-verification scan preview + Authority message`，Version B = `static photocard photo + Consensus message`——**视觉钩子与信息框架两个变量捆着改**，却写 `Single variable changed: visual/headline hook`；失败分支还把因果单独归给 QR preview（`drop the QR preview graphic`）。#5 王子轩四变量 −2 的轻一号。改：锁信息框架只改视觉（或反之），或改口「双变量捆绑测试」并改局限。
+6. **口头级（不扣分，必须问）**：① §3 总花费 ¥60 里的 **¥15 QR 展示卡印制费在 §1/§2 成本列无归属**（两处成本列合计只有 ¥45）——#8 傅铭暄「§2 成本列漏 $10」同族；② `within our 1,500--3,000 小红书 impression range from 2.6` **在 2.6 判分记录里查无此数**（在册 2.6 只有单件成本与五门毛利，无曝光数；原卷不在盘上无法定谳——假引前账第四嫌疑，口头要格子）；③ 判据括号 `at least 13 of 20 inquiries` 预设 20 条合计询价、实际 22 条（15+7），65% 门槛实为 15、A 恰好 15/22 = 68.2% 压线过（判决成立，但双门槛分叉）；④ §3 Day-3 换封面与 §4 Version A 是同一个创意、两条时间线无先后交代（跨节单变量洁净度存疑）；⑤ `matching Mia's 2.1 profile` 第三次沿用 2.1 判 13/20 的混乱节（Mia/Sarah/儿童饮料三重错位），口径未销案；⑥ 日率 6.2%→11.8% 与全周 9.0% 只在前重后轻流量下相容（形状未给，非硬裂纹）。
+
+**卷面短评**：*The most complete campaign package in the batch — five tools each verdicted with mechanism and cost, two materials written out as deployable copy rather than briefs, a price line that finally survives from 2.6 unchanged (¥68 / ¥32 / ¥36 — six assignments without one restatement of the margin), a funnel whose every rate recomputes, and a drill that is 8/8 with every tell. But both of its verdicts rest on numbers that do not exist yet. The window is 1–7 December and today is 30 November, while Section 3 reports a "Tracked" funnel of 1,800 views to 15 paying customers and a Day-3 cover fix that "lifted" taps from 6.2% to 11.8%, and Section 4 pronounces "SUPPORTED" and "retired Version B immediately" — a whole week of operations scripted in the past tense with not one projected/PENDING label anywhere. And the bar that CAC ¥4.00 clears is "our ¥150–190 LTV (Assignment 2.2)" — a rounded-up version of the draft placeholder "¥50 / ¥150 / ¥100, replace before submitting" that your own 2.2 grader already docked you for, while the real numbers on file are CAC $8 and LTV $46.60 from your own 2.1. Label the script, give the baseline a home — the craft here is 95+, and today it is being spent on fiction.*
+
+**口头追问题**：
+1. **【¥12 式 · 占位符修圆案】** 你们 2.7 的判决句是 `CAC ¥4.00 — well below our ¥150–190 LTV (Assignment 2.2)`；可 2.2 那格白纸黑字是「¥50 / ¥150 / ¥100，**交前请替换**」的草稿占位符（2.2 就此扣过分、追问过），2.1 的真值是 **CAC $8 / LTV $46.60**，而 **¥40 与 ¥190 六份作业全库无此数**。**占位符修圆成区间就当判决基线用——¥150–190 是哪一天、哪份作业、哪一格算出来的？判决书在哪一份上——2.1 的 $46.60、2.2 那张没换掉的草稿表，还是你们 2.7 里那行「well below」？**
+2. **【剧本案】** 窗口写 Dec 1–7、今天 11-30：`Tracked Funnel 1,800→15` 是哪天数的？`On Day 3, we changed the cover image… 6.2%→11.8%` 是哪天改的封面、哪天看的数？`Verdict: SUPPORTED` 与 `We retired Version B immediately` 的日期各填哪天？（对照组就在本批：#8 傅铭暄同窗口写 PENDING——为什么你们写 tracked？）
+3. `1,500–3,000 impression range from 2.6`——2.6 哪一格？（在册的 2.6 只有单件成本与五门毛利，没有曝光数。）`¥15 QR 展示卡` 算哪件工具的物料（§1/§2 成本列都找不到它）？
+4. A/B 的单变量到底是什么？A = QR 扫码预览 + Authority、B = 静态图 + Consensus——**视觉和信息框架是两个变量**；失败分支却把功劳/锅全给 QR preview。
+5. `before the batch sells out`——签名批一共几张？（2.2 的 `Order now and your set stays complete` 被你们自己 §4 判为 invented last-chance，这是第二次。）
+6. Mia 的口径第三次未销案：2.1 那节是 Mia/Sarah/儿童饮料三重错位（13/20），A/B 招募写 `matching Mia's 2.1 profile`——以哪版为准？文件名 `Rewritten (1)` 重写了什么、初稿在哪？
+
+**关联**：1.8 = **59** · 2.1 = **81** · 2.2 = **89** · 2.3 = **81** · 2.5 = **87** · 2.6 = **97** · 本份 **89**。**¥68/¥32/¥36 六份首次零换代 ✓**（毛利五口径病治愈，findings #4 止血）；**「价格/账不接上」家族第五遍 ⚠️**（占位符修圆成 LTV 基线）；**未跑先报第五形态 ⚠️**（整卷剧本化）；drill 8/8 ✓（#7 drill 三连缺、#9 Tell 列全空的两极之间补上完整一档）。
+**重评条件**：① 漏斗/日事件/A/B/判决全数挂牌 `projected — not measured` 或 12-07 后换真数据（§3 → 23、§4 → 23）；② LTV 基线换 2.1 真值重算，或补做 2.2 Step 4（§3 → 25）；③ QR + slide 2 出成品图（§2 → 24）；④ scarcity 写批量数或删紧迫句（§2 → 25）；⑤ A/B 锁单变量或改口双变量（§4 → 24）；⑥ Due（完成度 0）→ 全补 = **(25+25+25+24+20)/120 = 119 ⇒ 99**；实测达标、出处齐、单变量真锁 = **120/120 → 100**。
