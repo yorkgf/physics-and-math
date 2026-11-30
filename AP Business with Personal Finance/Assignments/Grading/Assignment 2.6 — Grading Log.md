@@ -1,8 +1,8 @@
 ---
 Assignment: Business Canvas Project — Assignment 2.6 (Unit 2 Task 7 - Marketing Channel)
 AP Topic: 2.6 Place and Channels · CED Unit 2 Task 7 + LO 2.6.B
-Graded: 2026-11-26（#1–#6 当日；#7–#11 于 11-27 补入；#12 于 11-30 补收）
-Submissions: 12（#12 应与睿组 11-30 补收——11-27 定稿时该组 2.6 未见，「全班收齐」记早了）· 李言蹊组 2.5 未曾评定——来件已不在下载目录
+Graded: 2026-11-26（#1–#6 当日；#7–#11 于 11-27 补入；#12–#13 于 11-30 补收）
+Submissions: 13（#12 应与睿组、#13 郑歆妮/朱稼棋组均 11-30 补收——11-27 定稿时两组 2.6 未见，「全班收齐」记早了）· 李言蹊组 2.5 未曾评定——来件已不在下载目录
 Rubric: Assignment 2.6 Grading Rubric — 5 sections × 20（§1–§4 = 作业评分表四行；§5 Drill 按 2.2 口径：可选、交了就计）+ presentation/completeness adjustment
 ---
 
@@ -28,6 +28,7 @@ Rubric: Assignment 2.6 Grading Rubric — 5 sections × 20（§1–§4 = 作业�
 | 10 | **王钰嘉（Chloe）/ 王和廷（Heting）**（11-27 收卷 · `Business Canvas Project - Assignment 2.6.docx`） | VerifyCard K-pop 签名小卡（¥68/¥32 ⚠️） | **20** | 18 | **20** | **20** | **20** | −1 | **97 (A)** |
 | 11 | **吴凌轩 / 宋皓阳 / 陆骏毅**（11-27 收卷 · `Business2.6.docx`） | 学生健康零食·校门口零售（¥28/¥11 ⚠️） | 19 | 16 | 18 | 18 | **20** | −2 | **89 (B+)** |
 | 12 | **应与睿 / 邓子凡 / 孙昊楠**（11-30 补收 · `Assignment_2.6_Marketing_Channels_Submission (1).docx`） | 保温杯样品（⚠️ 自称 sample · 画布 = 自习咖啡馆） | **20** | 14 | 19 | 13 | **20** | −2 | **84 (B−) 暂定 ⚠️** |
+| 13 | **郑歆妮 / 朱稼棋**（11-30 补收 · `Candidate channel.docx`） | ECOECHO 重组蛋白植物肉（$7/$4.2） | **20** | 19 | 19 | 19 | —（可选未交） | −2 | **94 (A)** |
 
 > **折算**：(19+17+19+20+20) = 95 / 100，完成度 −2 ⇒ **93**。
 > **#2 折算**：(20+20+19+19+20) = 98 / 100，完成度 −2 ⇒ **96**。**§2 是本批目前唯一把「抽成把毛利打负」按模板要求记成 finding 的**（平台臂 −¥2.25/单，如实入表）。
@@ -42,6 +43,7 @@ Rubric: Assignment 2.6 Grading Rubric — 5 sections × 20（§1–§4 = 作业�
 > **#11 折算**：(19+16+18+18+20) = 91 / 100，完成度 −2 ⇒ **89**。**§1/§2 的答案整表是截图**（文字层真空——「格式吃掉内容」第四次变形，2.2 的黑条 → 2.5 的空格 → 本次贴图）；基准又换代（$3.50/$2.20 → ¥28/¥11，毛利率 37%→61%）。
 > **项目线**：1.8 = 92 · 2.1 = 94 · 2.2 = 93 · 2.3 = 80 · 2.5 = 91 · **本份 93**。价格口径 **¥18/月 · 地板 ¥3 · 毛利 ¥15 与 2.5 逐项一致 ✓**（Before-you-submit 第 2 条过检）；`¥9.9 单份档` 进了渠道组合 ✓。
 > **#12 折算**：(20+14+19+13+20) = 86 / 100，完成度 −2 ⇒ **84**（暂定——按悬案 #3 定向裁决作废待重做，同 2.2 的 82）。§1/§5 是全批范本级；§2/§4 的分被「这不是你们的生意」吃掉：毛利行算的是自称 sample 的 $28/$12（check #2 的 2.5 承诺价在这条线上根本不存在），决策行给保温杯选了门——画布（自习咖啡馆）的渠道行至今是空的。
+> **#13 折算**：(20+19+19+19) = 77 / 80（drill 可选未交，按 2.2 口径不计）⇒ 96.25 ⇒ 96，完成度 −2 ⇒ **94**。身份零漂移 + **$7/$4.2/$2.8 从 1.8/2.1 一路真结转到本份三行毛利（全班唯一零换代的价格线）**；扣的三分全在小口径：触达/25%/$5.2 数没挂牌 −1、SPOF 只答「不适用」半句 −1、第一步没点名平台/日期 −1。
 
 ---
 
@@ -390,6 +392,41 @@ Rubric: Assignment 2.6 Grading Rubric — 5 sections × 20（§1–§4 = 作业�
 
 ---
 
+## 13. 郑歆妮 / 朱稼棋 — ECOECHO 重组蛋白（毕赤酵母）植物肉 · **94 (A)**（11-30 补收 · `Candidate channel.docx`）
+
+**§1 20 · §2 19 · §3 19 · §4 19 · §5 —（可选未交）· 完成度 −2**
+
+> **一句话定位：身份零漂移、$7/$4.2/$2.8 从 1.8/2.1 一路真结转到本份的三行毛利——这条线第一份「干净」卷子；扣的三分全在数没挂牌、SPOF 只答半句、第一步没点名平台。** 项目线：1A/1.3 = **ECOECHO**（Quiz 1 一致 ✓）· 1.8 = **84**（11-05 补交，原 0）· 2.1 = **70** · 2.2 = **87** · 2.3 = **86** · 2.4 未评定（全批同款）· 2.5 **未见** · 本份 **94**。价格口径 **$7 价 / $4.2 成本 / $2.8 毛利与 1.8（$588 ÷ 140 = $4.20）、2.1 逐项可复算 ✓**——check #2 的精神过检（2.5 文件缺，见追问 1）；这是继 2.2「全班唯一真结转」之后，这条线第三次把上一份的数字原样接进新卷。
+> **交件形态**：170 行表格卷（模板三表填满）；无成员姓名、无 Due（文件名 `Candidate channel.docx` 亦无）；docProps creator = `哄哄`（与 2.7 那份同账户），created 18:55Z → modified 19:18Z。**drill 可选未交**——2.6/2.7 两份的送分题都空着。
+
+**做对了什么**
+- **§1 三门分类零错，「能用吗」列是全批最诚实的一格**：社媒+订单表 = direct（`our team completes sales and fulfilment` ✓ trap check）；健康素食店寄售 = indirect（中间商 = 零售商 ✓）；**B2B 直供餐厅 = Direct B2B**（餐厅是买方不是中间商——李言蹊组「雇主 = direct B2B」同款判别）；法定列标 No 而把真门槛写进「能用吗」：`novel-food regulatory approval is required for formal food sales... Only seed-user testing is possible at lab-sample stage`——**产品准入 ≠ 渠道强制**，两列不打架（对照叶晨文组 §1/§3 互斥的旧病）；且自报实验室阶段只能种子用户测试，不冒称能铺货。
+- **§2 三行毛利算术全对 + 口径真结转**：`$7 − $4.2 − 0 = $2.8` ✓；寄售 `25% × $7 = $1.75 → $1.05` ✓；B2B `wholesale $5.2 − $4.2 = $1.00` ✓（批发价单列、不按零售价算抽成——口径对）；三渠道成本带数（5h/周 · $0+25% 抽成 · 8h/周）；体验列写到产品骨头上（`Retail staff have limited knowledge of our Pichia pastoris recombinant-protein technology`——**「店员讲不清重组蛋白」对一个卖技术信任的产品是致命项**，与叶晨文「售前期望失控」同深度）。
+- **§3 的门槛分析接住了「自家监管风险」这一层**：触达最好的门（grocery ~260/周）先查门槛——货架有限 + **soy/pea 老对手占位**（`already occupy most shelf positions` ✓ CED 2.6.B.3）+ **重组蛋白新食品审查可能直接被拒**（`we could be rejected even if we wanted to join`——准入风险写到「想进也未必让进」）；冲突规则两条（全 B2C 同价 $7 + 禁止零售专属折扣）。
+- **§4 的决策是「阶段适配」的正确答案**：不追 260 的最大触达，选 120 的自有门——三标准各带数（$2.8 全毛利、体验 = 过敏原/口感必须自己讲、**先种子验证再过监管与量产**）；放弃项点名（`larger in-person foot traffic and higher reach`）；mix 格诚实（`No channel mix at this early stage`，PMF 后再开零售/B2B——与 §1 的「实验室阶段」闭环）；本周第一步四件事可执行（社媒页 + 内容 + 反馈表 + 招募种子用户）。
+
+**失分与改法**
+1. **数没挂牌（−1，§2）**：~120/260/180 触达、25% 零售抽成、$5.2 批发价——全是裸数（2.3 的 `Simulated realistic dataset` 挂牌纪律没带过来；叶晨文组同款扣法）。补一行 `planning estimates; not measured` + 25%/$5.2 的出处或假设声明。
+2. **§3 的 SPOF 只答了半句（−1）**：`This risk does not apply` 纠前提 ✓（PawLink 同款）——但模板问的是「若一个平台两头占」：你们自己写了 retail/B2B 是 PMF 后的下一步，那时的平台两头占呢？PawLink 纠完前提仍给了双线预案。补一句假设情景 + 预案（自有客资名单 / 社媒账号备份）。
+3. **§4 第一步没点名平台与日期（−1）**：`Complete brand-social-media page setup`——哪个平台？小红书？微信？什么时候？（徐嘉璐组同款扣法。）
+4. **2.5 缺档（−0，必须问）**：$7/$4.2 的链是 1.8/2.1 → 本份 ✓，但 check #2 指名要 2.5 的承诺价——**2.5 至今未交**。$7 是承诺价吗？补 2.5，还是声明「沿用 2.1 口径」？
+5. **完成度（−2）**：正文无成员姓名、无 Due；drill 空（可选）。
+
+**卷面短评**：*The cleanest continuity in the batch: one business from Quiz 1 to this paper, one price line ($7 − $4.2 = $2.8) that reconciles back to your 1.8, and three doors classified without a single "online = indirect" slip — including the direct-B2B restaurant call that most teams get wrong and a "could you actually use it" column that admits lab-scale means seed users only. The barrier answer layers rivals-on-the-shelf with "we could be rejected even if we wanted to join", and the decision chooses the 120-reach door over the 260-reach door for stage reasons, not vibes. What holds it at 94 is small and fixable: reach and rates arrive without a home, the single-point-of-failure answer stops at "does not apply", and the first step never names a platform or a date.*
+
+**口头追问题**：
+1. **$7/$4.2 与 1.8/2.1 逐项对得上 ✓——但 2.5（定价作业）我们没收到过**：$7 就是承诺价吗？2.5 补交，还是声明沿用 2.1？（check #2 指名要 2.5 的价。）
+2. **~120/260/180、25%、$5.2 哪来的？** 触达是估的还是谈过的？25% 是哪家店的条款？$5.2 批发价谁定的？（徐嘉璐组的「about 20%」扣过分——数要有主人。）
+3. **SPOF「不适用」——那 PMF 之后呢？** 你们自己写了 retail/B2B 是下一步：上了电商/平台，平台两头占的时候预案是什么？
+4. **「Only seed-user testing is possible at lab-sample stage」——那 2.7 的战役卖给谁？** 2.3 的裁定允许「标注的仿真数据」，但 2.7 的 CAC 分母要真顾客（规则 6）；种子用户测试算不算 `customers acquired`？
+5. **2.3 的三桩旧案带问**：DOI 指向的是 2019 年 sourdough 论文、不是你们引的 2024 消费者感知文（11-04 在线核验）——是抄串了还是标题自己拟的？H2 的 control 实测 25% > 自定 20% 为什么仍判 Supported？`Oct-14-2025` 的年份哪来的？
+6. 第一步：哪个平台、哪一天？
+
+**关联**：1A/1.3 = **ECOECHO** ✓ · 1.8 = **84**（11-05 补交）· 2.1 = **70** · 2.2 = **87** · 2.3 = **86**（「标注的仿真数据」裁定线）· 2.4 未评定 · 2.5 **未见** · 本份 **94**（$7/$4.2/$2.8 三方可复算 ✓）。**价格口径史：$7/$4.2 四份一致（1.8/2.1/2.2/本份）——全班唯一零换代的价格线**；2.3 的 DOI/年份/H2 三桩悬案未销，滚入本份追问。
+**重评条件**：① 数字挂牌（触达 + 25% + $5.2）（§2 → 20）；② SPOF 补假设情景 + 预案（§3 → 20）；③ 第一步点名平台 + 日期（§4 → 20）；④ 2.5 补档或声明沿用 2.1（销 check #2）；⑤ 署名 + Due（完成度 0）+ drill 8 题（计入则按 (20×5)/100 折算）→ 全补 = **100/100**。
+
+---
+
 # 2.6 全班讲评素材（11/11 收齐，2026-11-27）
 
 **分数带**：98（章妍、傅铭暄）· 97（王子轩、王钰嘉）· 96（李言蹊、徐嘉璐、叶晨文）· 95（王梓镛）· 93（陈昭宇）· 89（吴凌轩）· 78（张皓诚）——均值 94，**8 份 90+，是三次作业里最齐的一批**（2.6 不考田野，推理型队伍全部上岸）。
@@ -401,3 +438,4 @@ Rubric: Assignment 2.6 Grading Rubric — 5 sections × 20（§1–§4 = 作业�
 4. **交付形态四连**（吴凌轩组专线）：字体损坏 → 黑条图 → 空格 → 贴图。对照组：PTCG/李言蹊的「假设立标」是正面样板。
 
 > **补记（11-30）**：应与睿组的补交卷把「基准换代」推到终点——不是换数字，是换生意并自称 sample（$28/$12 保温杯 vs 画布的自习咖啡馆）：框架 20/20 的范本、交付不成立的标本（84 暂定作废重做）。讲评可当「same business」这条线的反面教材用——**正面内容，反面交付**：§1 分类、§3 占位门槛、§4 取舍句照讲不误，讲完翻到卷首那句 `this document uses one internally consistent sample`，问一句「这份作业要求交的是谁的渠道」。
+> **补记（11-30 · 二）**：同日补收的 #13（郑歆妮/朱稼棋）是「基准换代」的对照组——**$7/$4.2 四份（1.8/2.1/2.2/2.6）零换代**，2.5 同样没交，价格线却一次没断，差别只在每份都写口径行（`$7 − $4.2 − 0 = $2.8`）。讲「2.5 set your price」时可并排投影：换代四例 vs 这条线，一半的班输在口径习惯而不是汇率。

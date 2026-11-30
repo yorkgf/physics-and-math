@@ -1,8 +1,8 @@
 ---
 Assignment: Business Canvas Project — Assignment 2.7 (Unit 2 Task 8 - Marketing Campaign)
 AP Topic: 2.7 Promotion and Marketing Communications · CED Unit 2 Task 8 + LO 2.7.A / 2.7.B
-Graded: 2026-11-30（#1 当日）
-Submissions: 5（待收：Jolie/Cindy、叶晨文、傅铭暄、张皓诚/徐镜舟、王梓镛/曹正/张懿、王钰嘉/王和廷、吴凌轩组）
+Graded: 2026-11-30（#1 当日；#6 于 11-30 补收）
+Submissions: 6（#6 郑歆妮/朱稼棋 11-30 收卷——⚠️ 错交 2.6 第二版，真 2.7 待收）（待收：Jolie/Cindy、叶晨文、傅铭暄、张皓诚/徐镜舟、王梓镛/曹正/张懿、王钰嘉/王和廷、吴凌轩组）
 Rubric: Assignment 2.7 Grading Rubric — 4 sections × 25（§1–§4 = 作业评分表四行；§5 Drill 按 2.2 口径：可选、交了就计）+ presentation/completeness adjustment
 ---
 
@@ -22,6 +22,7 @@ Rubric: Assignment 2.7 Grading Rubric — 4 sections × 25（§1–§4 = 作业�
 | 3 | **应与睿 / 邓子凡 / 孙昊楠**（11-29 收卷 · `2.7作业.docx`） | 自习咖啡馆（⚠️ 悬案 #3 定向 · 2.4/2.5 未见 · 2.6 11-30 补收作废） | 22 | 21 | 20 | 23 | **20** | −2 | **86 (B)** |
 | 4 | **李言蹊 / 刘泽霖 / 黄芷萱**（11-29 收卷 · `Cybercab_Assignment_2.7_李言蹊.pdf`） | Cybercab 无人网约车（¥35/10km · proposed，未运营） | 23 | 24 | **18** 🕓 | **19** 🕓 | **20** | −2 | **85 (B+)** |
 | 5 | **王子轩 / 袁翌宸（Sean / Ethan）**（11-30 收卷 · `Sean Ethan 2.7.docx`） | PTCG 散卡转售（代表卡 ¥50/张） | **21** ⚠️ | 23 | **16** ⚠️ | **17** ⚠️ | —（三连缺） | −2 | **75 (B−)** |
+| 6 | **郑歆妮 / 朱稼棋**（11-30 收卷 · `Brand social media direct sales.docx`） | ECOECHO（⚠️ 错交 2.6 第二版） | 8 | 6 | 5 | 5 | —（未交） | −2 | **22 (F)** |
 
 > **折算**：(24+22+15+20+20) = 101 / 120 = 84.2 ⇒ 84，完成度 −2 ⇒ **82**。
 > **#2 折算**：(24+23+19+22+20) = 108 / 120 = 90.0 ⇒ 90，完成度 −2 ⇒ **88**。**§1/§2/§4 是本批目前最好的一档**（四件真实物料、两段式购买判断、行为口径 A/B），扣分集中在 §3 的口径：漏斗是战役目标的复读（窗口 11-30 开、卷 11-30 上午进），且同一个 ¥180 在 2.1 是 ÷40 = ¥4.50、本份是 ÷9 = ¥20——全班最干净的结转链在这一跳没有声明。
@@ -29,6 +30,7 @@ Rubric: Assignment 2.7 Grading Rubric — 4 sections × 25（§1–§4 = 作业�
 > **#4 折算**：(23+24+18+19+20) = 104 / 120 = 86.7 ⇒ 87，完成度 −2 ⇒ **85**。**全批唯一「什么都没跑、什么都没编」的卷子**：漏斗与星号测试全 PENDING 且挂牌到小数点（`P = PENDING, not zero`、`With zero payers, CAC has no finite value`、`180/10 = 18 would be a future scenario only`），而 pp. 6-8 的物料、测试协议、记录清单是全批最完整的——证据卫生满分、执行为零。**2.3（有数据无设计）+ 本份（有设计无数据）拼起来是一份满分卷。**
 > **#5 折算**：(21+23+16+17) = 77 / 100（drill 三连可选未交，按 2.2 口径不计）⇒ 77，完成度 −2 ⇒ **75**。诚实挂牌的纪律延续（planning/PENDING 处处标注、`Do not report planned targets as real evidence`），2.5 §5 的三处设计病全部修掉（分母自洽、指标定义、库存悖论避开）；但 **§1 的购买类型裁决整行空白 + primary 自相矛盾**，且「2.1 LTV was not provided」是错的——他们自己的 2.1 卷上写的是 LTV $62，$/¥ 断链拖到第三份，还和自家 checklist 的「insert the exact LTV from 2.1」在同一份卷子里打架。
 > **项目线**：1.8 #13 = **92** · 2.1 #1 = **94** · 2.2 #15 = **93** · 2.3 #1 = **80** · 2.5 #1 = **91** · 2.6 #1 = **93** · 本份 **82**。价格口径 **¥9.9 / ¥18 / ¥98 六份一致 ✓**（Before-you-submit 第 2 条过检）；2.1 的 **CAC ¥57 / LTV ¥68.6 / 1.20** 逐字接入且自评「偏脆弱」✓。
+> **#6 折算**：(8+6+5+5) = 24 / 100（drill 未交，不计）⇒ 24，完成度 −2 ⇒ **22**。**错交：交来的是 2.6 第二版**（与 2.6 #13 逐字同源，收笔 40 分钟后生成）——§1–§4 按 rubric `Not addressed` 档 5/25 起步，§1/§2 的错交内容（渠道分类推理 + 边际算式）按 2.1「答了另一张卷子」先例各补 3 分。2.7 的战役/物料/漏斗/CAC/假设检验零出现——这是内容分能给的全部。
 
 ---
 
@@ -191,3 +193,38 @@ Rubric: Assignment 2.7 Grading Rubric — 4 sections × 25（§1–§4 = 作业�
 
 **关联**：1.8 = **90** · 2.1 #3 = **83** · 2.2 #12 = **90** · 2.3 #13 = **84** · 2.5 #3 = **83** · 2.6 #3 = **97** · 本份 **75**。身份零漂移（第七份 ✓）；¥50 与 2.5 一致 ✓；**$/¥ 断链第三份未销 ⚠️**（`$10 恒定` 正例记录继续暂挂）；drill 三连缺 ⚠️。
 **重评条件**：① §1 补购买类型裁决 + primary 一句话（→24）；② §3 的 $62→¥ 换算或 ¥ 口径重算 + 改掉「not provided」（→21）；③ §4 单变量坐实或改名 bundle test（→21）；④ 窗口去向一句话 + VP 换 2.4 原句（§2 →25）；⑤ 补 drill + self-check + 署名 Due（完成度 0，drill 20）→ 只补不跑 = **(24+25+21+21+20)/120 = 92.5 ⇒ 93**；⑥ 实跑并填数（§3 →25、§4 →25）→ 全补 = **120/120 → 100/100**。
+
+---
+
+## 6. 郑歆妮 / 朱稼棋 — ECOECHO（⚠️ 错交：交来的是 2.6 第二版）· **22 (F)**（11-30 收卷 · `Brand social media direct sales.docx`）
+
+**§1 8 · §2 6 · §3 5 · §4 5 · §5 —（未交）· 完成度 −2**
+
+> **一句话定位：2.7 的交付物整份缺席——`Brand social media direct sales.docx` 通篇是 2.6 的第二遍（同一批数字、同一个决策、同一套第一步，散文版重排）；战役、物料、漏斗、CAC、假设检验一样都没有。这是这条线第二次「答了另一张卷子」**（第一次：2.1 §5 交了 1.4-1.5 的 drill，按「不是 0」给过 9/20）。评分口径：§1–§4 按 rubric 的 `Not addressed` 档 5/25 起步，§1/§2 的错交内容（渠道分类推理 + 边际算式）按 2.1 先例各补 3 分 ⇒ (8+6+5+5) = 24/100，完成度 −2 ⇒ **22**。**若把本份改记「2.6 修订版」、2.7 记未交，也是完整口径**——两可，由您定；但无论哪种口径，2.7 的战役都还没出现。
+> **交件形态**：docProps creator = `哄哄`（与 `Candidate channel.docx` 同账户），created 19:58Z → modified 20:06Z——**2.6 那份收笔 40 分钟后生成，两份逐字同源**（三门分类、$7/$4.2/$2.8 三行毛利、260/120/180 触达、`we could be rejected even if we wanted to join`、同一段 first step）；全文 0 张图、0 处 2.7 关键词（campaign / funnel / hypothesis / consequential / drill 全部 0 命中）、无成员姓名、无 Due。
+> **项目线**：ECOECHO ✓ · 1.8 = **84** · 2.1 = **70** · 2.2 = **87** · 2.3 = **86** · 2.4 未评定 · 2.5 **未见** · 2.6 = **94**（`Candidate channel.docx`，本日同批 #13）· 本份 **22**。价格口径 $7/$4.2/$2.8 与 2.6 一致 ✓（错交的至少口径没换代）。
+
+**做对了什么**
+- **错交内容本身是好内容**：三门分类零错、三行毛利算术全对、门槛分析带「自家监管风险」、决策按阶段取舍——这些在 2.6 #13 已按 A 档计过（94）。本份不重复计分（同一批数字、同一套推理），只按 2.7 的行给地板分。
+- **唯一沾 2.7 边的句子**：first step 里的 `Publish content focused on flexitarian customers' plant-meat pain points` + `Begin recruiting seed testers`——是内容营销与种子招募的动作，够不上 §2 的物料五件（无海报/文案/传单/话术原文），也无窗口、无 CTA、无 2.4 价值主张引用。§2 因此从 5 提到 6。
+
+**失分与改法**
+1. **§1 工具匹配整节缺席（8/25）**：模板第一句 `My purchase is consequential / routine (from 2.2)` 没答；五工具（media advertising / personal selling / sales promotion / direct marketing / PR）零 verdict、零机制、零成本。你们 2.2 明明做过购买行为分析——那一格就是 §1 的地基。
+2. **§2 战役整节缺席（6/25）**：无战役目标、无 2.4 价值主张逐字引用、无窗口、无 CTA、**无真实物料**（CED 要 `authentic promotional materials, not descriptions`）；「publish content」是描述不是物料。
+3. **§3 漏斗与 CAC 整节缺席（5/25）**：views → taps → inquiries → sales 一行没有；CAC = spend ÷ **customers acquired**（规则 6）无从谈起；与 2.1 的 LTV 对账无从谈起。你们 2.3 的漏斗式数据（9/24、3/12）是现成的口径训练——本份一点没用。
+4. **§4 星号件整节缺席（5/25）**：无假设（`If we show __ to __ people, then __ will __, within __`）、无判据、无 A/B、无 verdict、无「因此改了什么」。**这是 CED Unit 2 Task 8 的核心**（FRQ 1 = 15%），2.7 的上限就是它定的。
+5. **「答了另一张卷子」第二次（−0，必须问）**：2.1 §5 是交了 1.4-1.5 的 drill；这次是交了 2.6 的第二版。**两次都是「交了另一份作业」而不是「不会做」**——2.7 的要求单就在 2.6 的下一页（≥3 工具 + 真物料 + 漏斗 + CAC + 假设检验）。是没读题，还是 2.7 的内容没生成出来？
+6. **完成度（−2）**：无成员姓名、无 Due（两份同款）；drill 8 题未交（2.6/2.7 两份全空）。
+
+**卷面短评**：*This is not a campaign paper — it is your channel paper again, 40 minutes later, in prose. The three doors, the $2.8 margin, the "we could be rejected even if we wanted to join" line, and the first step are the same words you already submitted as 2.6, which we graded at 94 today. Nothing here answers Section 1's consequential/routine call, carries the 2.4 message, names a window or a CTA, shows a poster or a script, tracks a view-to-sale funnel, computes a CAC, or states a hypothesis that could fail. This is the second time a wrong paper has arrived on this line — the first was 1.4-1.5's drill inside your 2.1. Send the real 2.7 and this grade gets replaced, not adjusted.*
+
+**口头追问题**：
+1. **【¥12 式】这份的文件名叫 `Brand social media direct sales`——是 2.6 的第四节标题，不是 2.7 的战役。** 2.7 的单子上写着「≥3 个促销工具 + 真实物料 + 漏斗 + CAC + 假设检验」：你们交的是渠道分析第二遍——**2.7 的内容是没做、没生成出来，还是交错了文件？**
+2. 购买类型二选一：ECOECHO 是 consequential 还是 routine？（你们 2.2 分析过购买行为——那格答案就是 §1 的地基。）
+3. 2.4 的价值主张原句是什么？战役要逐字引它——**2.4 你们交过吗**？（全批 2.4 未评定。）
+4. 种子用户测试（你们 2.6 §1 自己写的「lab-sample stage」）算不算 `customers acquired`？规则 6 的分母要真付费顾客——2.3 的「标注仿真」裁定帮不了这一格。
+5. 2.5 还是没交——$7 是承诺价吗？物料上的价签用什么？
+6. 又没署名没 Due（2.3 的 docProps 是 `我是个好人`，今晚两份是 `哄哄`——署名状态一份一个样）。
+
+**关联**：1A/1.3 = **ECOECHO** · 1.8 = **84** · 2.1 = **70** · 2.2 = **87** · 2.3 = **86** · 2.4 未评定 · 2.5 **未见** · 2.6 = **94**（本日 `Candidate channel.docx`）· 本份 **22（错交 ⚠️）**。「答了另一张卷子」第二例（2.1 §5 → 本份）；两份 2.6 渲染稿同账户一小时内先后生成。
+**重评条件**：① 交真 2.7（购买类型裁决 + 五工具 verdict + 3 件以上真实物料 + 漏斗 + CAC + 假设检验 + drill）→ 按正常口径重评（设计分上 85 不难——#4 PENDING 设计都拿了 85）；② 若本份改记 2.6 修订版：内容与 2.6 #13 逐字同源、不另计分，2.7 记未交；③ 署名 + Due（完成度 0）。
