@@ -9,7 +9,7 @@ created: 2026-11-30
 updated: 2026-11-30
 关联: "[[Schroeder 练习追踪]] · [[热学/英文教材与练习册]]"
 ---
-
+LTV 到底是多少？之前是$46.60，这次又变了？LTV 到底是多少？之前是$46.60，这次又变了？
 # Schroeder 1.56–1.60：热传导、$R$ 值与热损失
 
 ## 使用数据
@@ -408,3 +408,55 @@ $$
 $$
 
 因此把手末端在几分钟后开始明显升温，在约 $5$–$8$ 分钟内达到难以直接握住的温度范围；具体时间会随“太热”的温度阈值、把手截面形状以及表面对流和辐射散热而变化。若把手侧表面散热显著，实际时间还会比上面的无散热估计更长。
+
+### 检验：上面的 $E/H$ 估计其实是集总（lumped）模型
+
+上面的能量收支式
+
+$$
+E=\rho A L c(50-20),\qquad
+H=\frac{k_{\mathrm{Fe}}A(200-50)}{L}
+$$
+
+隐含了一个很强的假设：**整根把手在同一时刻都处于同一温度**。$E$ 用 $(50-20)$ 乘以全部质量，等于说把手已经均匀升温到 $50^\circ\mathrm{C}$；这是集总热容（lumped capacitance）模型。可是 $H$ 又假设了一个 $(200-50)/L$ 的固定线性温度梯度——“处处同温”和“存在 $150\ \mathrm{K}$ 梯度”两者是互相矛盾的，所以这个式子只能算数量级猜测，不是自洽的推导。
+
+判据是 Biot 数。集总模型要求 $\mathrm{Bi}=hL/k\ll1$（内部导热远快于边界换热）。这里锅底端被强行维持在 $200^\circ\mathrm{C}$，相当于 $h\to\infty$，$\mathrm{Bi}\to\infty$，集总模型形式上不成立：把手内部必然存在强烈的温度梯度。
+
+数值求解一维热扩散方程（$x=0$ 端恒为 $200^\circ\mathrm{C}$，末端与侧面绝热）可见，当末端刚升到 $50^\circ\mathrm{C}$ 时（$t\approx3.0\times10^2\ \mathrm{s}$），沿把手的温度分布为
+
+$$
+\begin{array}{c|ccccc}
+x\ (\mathrm{cm}) & 0 & 5 & 10 & 15 & 20\\\hline
+T\ ({}^\circ\mathrm{C}) & 200 & 140 & 91 & 60 & 50
+\end{array}
+$$
+
+平均温度约 $103^\circ\mathrm{C}$，**实际储存的热量是集总假设 $(50-20)$ 的约 $2.8$ 倍**。所以 $E$ 明显算少了。
+
+正确的解法是把它当扩散问题。
+
+**(1) 半无限大固体解。** 表面温度突升为 $T_s$ 时 $T(x,t)=T_i+(T_s-T_i)\operatorname{erfc}\!\big(x/2\sqrt{\alpha t}\big)$。令 $T(L)=50^\circ\mathrm{C}$，即 $\operatorname{erfc}\eta=(50-20)/(200-20)=1/6$，得 $\eta=0.978$，于是
+
+$$
+t=\frac{1}{(2\eta)^2}\frac{L^2}{\alpha}
+=0.26\times1.8\times10^3\ \mathrm{s}
+\approx4.7\times10^2\ \mathrm{s}\approx8\ \mathrm{min}.
+$$
+
+**(2) 有限长杆（末端绝热）**的级数解给出 $t\approx3.1\times10^2\ \mathrm{s}\approx5\ \mathrm{min}$，比半无限大解快，因为绝热末端把热量“顶”了回来；数值解同为 $\approx3.0\times10^2\ \mathrm{s}$。若再计入侧面对流（$h=10\ \mathrm{W\,m^{-2}K^{-1}}$，半径 $5$–$10\ \mathrm{mm}$），时间延长到 $\approx3.4\times10^2\ \mathrm{s}$。
+
+**为什么集总估计的数量级还是对的？** 两个大误差相消了：
+
+- 能量少算约 $2.8$ 倍（实际平均温度 $103^\circ\mathrm{C}$ 而非 $50^\circ\mathrm{C}$）；
+- 热流也少算约同样倍数。早期热端附近梯度是 $\Delta T/\sqrt{\pi\alpha t}$ 量级（$t=1\ \mathrm{s}$ 时约 $2\times10^4\ \mathrm{K\,m^{-1}}$），远大于假设的 $750\ \mathrm{K\,m^{-1}}$；整个过程平均有效梯度约 $2.5\times10^3\ \mathrm{K\,m^{-1}}$，相当于 $\Delta T\approx500\ \mathrm{K}\gg150\ \mathrm{K}$。
+
+更本质的写法是：这类估计只能是
+
+$$
+t\sim f\!\left(\frac{\Delta T_{\text{阈值}}}{\Delta T_{\text{驱动}}}\right)\frac{L^2}{\alpha},
+$$
+
+唯一可靠的时间尺度是 $L^2/\alpha\approx1.8\times10^3\ \mathrm{s}$。集总法给出无量纲因子 $30/150=0.2$，严格的 $\operatorname{erfc}$ 解给出 $1/(2\eta)^2=0.26$，两者相差 $30\%$，所以最终答案 $t\sim300\text{--}500\ \mathrm{s}\approx5\ \mathrm{min}$ 可以保留，但应表述为“约 $5$–$8$ 分钟量级”，且理由来自扩散而非集总热容。
+
+> [!warning] 算术笔误
+> 原式分母写的是 $k_{\mathrm{Fe}}(200-50)=80\times150$，代入时却用了 $180$，才得到 $296\ \mathrm{s}$；按 $150$ 计算应为 $356\ \mathrm{s}$。这也说明集总式对分母取哪个 $\Delta T$ 很敏感，本身就不可靠。
