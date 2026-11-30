@@ -2,7 +2,7 @@
 Assignment: Business Canvas Project — Assignment 2.7 (Unit 2 Task 8 - Marketing Campaign)
 AP Topic: 2.7 Promotion and Marketing Communications · CED Unit 2 Task 8 + LO 2.7.A / 2.7.B
 Graded: 2026-11-30（#1 当日）
-Submissions: 4（待收：PTCG、Jolie/Cindy、叶晨文、傅铭暄、张皓诚、王梓镛、王钰嘉、吴凌轩）
+Submissions: 5（待收：Jolie/Cindy、叶晨文、傅铭暄、张皓诚/徐镜舟、王梓镛/曹正/张懿、王钰嘉/王和廷、吴凌轩组）
 Rubric: Assignment 2.7 Grading Rubric — 4 sections × 25（§1–§4 = 作业评分表四行；§5 Drill 按 2.2 口径：可选、交了就计）+ presentation/completeness adjustment
 ---
 
@@ -21,11 +21,13 @@ Rubric: Assignment 2.7 Grading Rubric — 4 sections × 25（§1–§4 = 作业�
 | 2 | **章妍 / 雍一凡 / 蔡璐茜**（11-30 收卷 · 系统导出 `_FILLED.docx`） | StudyFuel 学生便携健康零食盒（¥15） | 24 | 23 | **19** ⚠️ | 22 | **20** | −2 | **88 (B+)** |
 | 3 | **应与睿 / 邓子凡 / 孙昊楠**（11-29 收卷 · `2.7作业.docx`） | 自习咖啡馆（⚠️ 悬案 #3 定向 · 2.4–2.6 未见） | 22 | 21 | 20 | 23 | **20** | −2 | **86 (B)** |
 | 4 | **李言蹊 / 刘泽霖 / 黄芷萱**（11-29 收卷 · `Cybercab_Assignment_2.7_李言蹊.pdf`） | Cybercab 无人网约车（¥35/10km · proposed，未运营） | 23 | 24 | **18** 🕓 | **19** 🕓 | **20** | −2 | **85 (B+)** |
+| 5 | **王子轩 / 袁翌宸（Sean / Ethan）**（11-30 收卷 · `Sean Ethan 2.7.docx`） | PTCG 散卡转售（代表卡 ¥50/张） | **21** ⚠️ | 23 | **16** ⚠️ | **17** ⚠️ | —（三连缺） | −2 | **75 (B−)** |
 
 > **折算**：(24+22+15+20+20) = 101 / 120 = 84.2 ⇒ 84，完成度 −2 ⇒ **82**。
 > **#2 折算**：(24+23+19+22+20) = 108 / 120 = 90.0 ⇒ 90，完成度 −2 ⇒ **88**。**§1/§2/§4 是本批目前最好的一档**（四件真实物料、两段式购买判断、行为口径 A/B），扣分集中在 §3 的口径：漏斗是战役目标的复读（窗口 11-30 开、卷 11-30 上午进），且同一个 ¥180 在 2.1 是 ÷40 = ¥4.50、本份是 ÷9 = ¥20——全班最干净的结转链在这一跳没有声明。
 > **#3 折算**：(22+21+20+23+20) = 106 / 120 = 88.3 ⇒ 88，完成度 −2 ⇒ **86**。**执行层是本批最干净的**（闭合窗口 + 过去式 tracked 的漏斗、两节逐分对账的花费、100 人组间 A/B + 诚实的 Partially supported），但**物料上的月卡价 ¥39 没有任何判决书**——他们 2.3 的裁决是 ¥200 + ¥15 日卡，且所谓「2.1 LTV ¥120」是 ¥39×3 重造后错标到一份蜡烛卷上。**悬案 #3 定向：2.3 + 2.7 连续两份自习咖啡馆 = 本组画布生意**；按 2.3 日志裁决，1.8/2.1 需按咖啡馆重交、2.2 的 82 作废重评，且 2.4/2.5/2.6 三份至今未见——「carried forward」链条目前只有 1A/1.3 与 2.3 两环。
 > **#4 折算**：(23+24+18+19+20) = 104 / 120 = 86.7 ⇒ 87，完成度 −2 ⇒ **85**。**全批唯一「什么都没跑、什么都没编」的卷子**：漏斗与星号测试全 PENDING 且挂牌到小数点（`P = PENDING, not zero`、`With zero payers, CAC has no finite value`、`180/10 = 18 would be a future scenario only`），而 pp. 6-8 的物料、测试协议、记录清单是全批最完整的——证据卫生满分、执行为零。**2.3（有数据无设计）+ 本份（有设计无数据）拼起来是一份满分卷。**
+> **#5 折算**：(21+23+16+17) = 77 / 100（drill 三连可选未交，按 2.2 口径不计）⇒ 77，完成度 −2 ⇒ **75**。诚实挂牌的纪律延续（planning/PENDING 处处标注、`Do not report planned targets as real evidence`），2.5 §5 的三处设计病全部修掉（分母自洽、指标定义、库存悖论避开）；但 **§1 的购买类型裁决整行空白 + primary 自相矛盾**，且「2.1 LTV was not provided」是错的——他们自己的 2.1 卷上写的是 LTV $62，$/¥ 断链拖到第三份，还和自家 checklist 的「insert the exact LTV from 2.1」在同一份卷子里打架。
 > **项目线**：1.8 #13 = **92** · 2.1 #1 = **94** · 2.2 #15 = **93** · 2.3 #1 = **80** · 2.5 #1 = **91** · 2.6 #1 = **93** · 本份 **82**。价格口径 **¥9.9 / ¥18 / ¥98 六份一致 ✓**（Before-you-submit 第 2 条过检）；2.1 的 **CAC ¥57 / LTV ¥68.6 / 1.20** 逐字接入且自评「偏脆弱」✓。
 
 ---
@@ -157,3 +159,33 @@ Rubric: Assignment 2.7 Grading Rubric — 4 sections × 25（§1–§4 = 作业�
 
 **关联**：1.8 = **90** · 2.1 #4 = **91** · 2.2 #12 = **94** · 2.3 #5 = **76** · 2.5 **未评定 ⚠️（文件仍缺）** · 2.6 #2 = **96** · 本份 **85**。¥35/¥32/3,000 单与 2.6 一致 ✓；¥600/月渠道成本与 ¥180 战役成本不重复计 ✓；**15% 抽成悬案第三份 ⚠️**；**2.4/2.5 缺档 ⚠️**。
 **重评条件**：① 教师批准 + 12/7–13 实跑，按 p.8 记录清单填漏斗与 A/B 表（§3 →24、§4 →24）；② verdict + change + 结果局限落字（§4 →25）；③ §1 补复购侧裁决 + 机制列加一句（→25）；④ 2.4/2.5 补档 + LTV ¥75.60 推导挂牌（销悬案）；⑤ 署名 + Due（完成度 0）→ 全补 = **120/120 → 100/100**。
+
+---
+
+## 5. 王子轩 / 袁翌宸（Sean / Ethan）— PTCG 散卡转售 · **75 (B−)**（11-30 收卷 · `Sean Ethan 2.7.docx`）
+
+**§1 21 ⚠️ · §2 23 · §3 16 ⚠️ · §4 17 ⚠️ · §5 —（三连缺）· 完成度 −2**
+
+> **一句话定位：诚实挂牌的纪律全在（planning/PENDING 处处标注、`Do not report planned targets as real evidence`），2.5 §5 的三处设计病也全修掉了——但 §1 的购买类型裁决整行空白，「2.1 LTV was not provided」是错的（你们自己的 2.1 卷上写的是 LTV $62），$/¥ 断链拖到第三份，还和自家 checklist 的「insert the exact LTV from 2.1」在同一份卷子里打架。** 项目线：1.8 = **90** · 2.1 #3 = **83** · 2.2 #12 = **90** · 2.3 #13 = **84** · 2.5 #3 = **83** · 2.6 #3 = **97** · 本份 **75**——PTCG 散卡身份零漂移（第七份 ✓），但这是本条线第一次跌破 80。
+
+**做对了什么**
+- **诚实挂牌延续（与 #4 Cybercab 同一档纪律）**：漏斗整列表头就写 `Planning target`、转化率注明是对目标算的；`Planned CAC … This is a planning estimate, not a real result`；`Views and taps are not customers and must not be used in the CAC denominator`（规则 6 ✓）；`Evidence and verdict: PENDING — the A/B test has not been run … Do not report planned targets as real evidence`；卷末 assumptions note 自报「预算/漏斗/人数/结果全是规划假设」。现金花费 ¥130 与**劳动时间分开列且声明不进现金口径** ✓。
+- **2.5 §5 的三处设计病全修**（这条线的修复力一直在）：① 分母自洽了（`6 of 20 who see Version B`，20/20 分臂对得上——2.5 的「6/20 选 A vs 10/10 分臂」矛盾消失）；② 指标定义了（`send an inquiry within 48 hours`——行为口径，2.5 的 `purchase commitment` 二义消失）；③ **库存悖论避开了**（测的是帖子格式不是同一张卡的两组销售——2.3 §3B 自己写过的死结没再撞上）。
+- **判据三档设计好**：≥6/20 supported、4–5 partial + 复测、<4 not supported——**partial 带是全批唯一预先写好的**，falsifiable 且带重测出口。
+- **§2 的物料五件写全且一个消息一个 CTA**：付费帖、私聊/直播话术、限时促销（带截止日 + `while supplies last` 的真供给约束 ✓）、opt-in 群消息（`This week's offer ends November 30`）、社区换卡会邀请——谁付费的工具判定全对（付费置位 → advertising、自营对话 → personal selling、补贴赠品 → sales promotion、定向消息 → direct marketing、自办活动 → PR）。
+- §5 还给了一段 **Final Business Canvas entry**（画布成品段）——Unit 3 的接口意识在。
+
+**失分与改法**
+1. **§1 的购买类型裁决整行空白 + primary 自相矛盾（−4，本节主失分）**：模板 Section 1 的第一句 `My purchase is consequential / routine (from 2.2), because ___` 没答——LO 2.7.A.8 的锚点没了；表格里写 `Personal selling: PRIMARY SUPPORT`（主还是辅？），正文又说 `Personal selling is the main support for conversion`——**「main support」不是 primary tool**。你们的两段式描述其实就在嘴边（`low-cost cards can be purchased quickly, but collectors often need clear information before trusting a seller`）：routine 的散卡走 media/direct 拉流、consequential 的高价值卡走 personal selling 关单——写成一句裁决 + 一句主工具，这一格就满了。
+2. **「The exact LTV from Assignment 2.1 was not provided」是错的（−2）**：你们 2.1 的卷子上写的是 **LTV $62 / CAC $18 / LTV−CAC = $44**（2.1 #3 = 83 的记录在案）；而且**同一份卷子的 checklist 还写着「Insert the exact LTV from Assignment 2.1」**——LTV 一会儿「没提供」一会儿「待插入」。真正缺的不是 LTV，是 **$/¥ 换算的那句交代**（2.1–2.3 美元线 vs 2.5 起的 ¥ 线）——这条断链 2.5 扣过 2 分、2.6 记了「待销」，这是第三份。改：一行 `$62 → ¥__（按 __ 折算）`，或按 ¥ 线重算（¥10 贡献 × 次数 × 留存），把「not provided」改成「to be converted」。
+3. **§4 的「Single variable changed」名不副实（−2）**：B 版比 A 版多了**四样**——卡照片、价格、品相信息、更具体的 CTA。要么只改一样（比如只加照片），要么把变量名改成 `listing detail level（bundle）` 并照实说这是组合变量。A/B 的价值全在「一个变量」——你们 2.3 就是靠两版逐字干净拿的 §3 = 19。
+4. **窗口漂过去了（−1）**：`Suggested dates: November 24–30`——今天就是 11/30，窗口期满，跑了吗？没跑为什么没有一句交代（#4 Cybercab 的窗口在未来 + 有审批门；你们的窗口在过去 + 什么都没发生）。
+5. **价值主张是占位句（−1）**：五件物料共用的那句话自称可能不是 2.4 原句（`Replace … with the exact sentence from Assignment 2.4`）——「one message」的锚和 §1 的购买类型一样悬空；2.5 的「2.4 cost worksheet was not provided」与本份的「2.1 LTV was not provided」是同一个主语不明的「没提供」，两份作业了。
+6. **完成度（−2）**：正文无署名、无 Due（文件名带 Sean Ethan，正文才算数——第三份）；self-check 整段没写（2.5 同款）；**Exam drill 三连缺**（2.5/2.6/2.7 都没交——你们 2.1/2.2/2.3 三连胜全对，8 题是送分）。
+
+**卷面短评**：*The discipline is still there — planning targets labelled as planning targets, a verdict cell that says PENDING and refuses to let targets pass as evidence, and all three design flaws from your 2.5 test fixed before anyone asked. But the section that anchors the whole rubric — is this purchase consequential or routine — is blank, the primary tool contradicts itself in the same paragraph, and the LTV you say "was not provided" is printed on your own 2.1 paper at $62. Three assignments now the dollar-to-yuan seam has been walked around instead of closed. Name the purchase, convert the LTV, change one variable instead of four — and this line goes back to where it was.*
+
+**口头追问题**：1) **「2.1 LTV was not provided」——谁没提供？** 你们 2.1 卷上写的是 LTV $62 / CAC $18 / LTV−CAC $44，你们自己的 checklist 还写着「insert the exact LTV from 2.1」——同一份文件里 LTV 一会儿不存在一会儿待插入。$62 换进 ¥ 的账，汇率还是口径？2) 「Single variable changed」那格列了四样（照片/价格/品相/CTA）——你们到底测的是哪一个？3) 购买类型裁决呢——consequential 还是 routine？「PRIMARY SUPPORT」是主还是辅？你们 2.2 判的是什么？4) 窗口写的 11/24–30，今天 11/30——跑了吗？没跑，那一句交代在哪？5) 五件物料上那句「Replace…if different」——2.4 的原句是什么？（2.5 的「2.4 was not provided」同一个问号，两份作业了。）6) drill 第三份没交——2.1/2.2/2.3 你们十题/十六题/二十题全对，这 8 题为什么三份不要？
+
+**关联**：1.8 = **90** · 2.1 #3 = **83** · 2.2 #12 = **90** · 2.3 #13 = **84** · 2.5 #3 = **83** · 2.6 #3 = **97** · 本份 **75**。身份零漂移（第七份 ✓）；¥50 与 2.5 一致 ✓；**$/¥ 断链第三份未销 ⚠️**（`$10 恒定` 正例记录继续暂挂）；drill 三连缺 ⚠️。
+**重评条件**：① §1 补购买类型裁决 + primary 一句话（→24）；② §3 的 $62→¥ 换算或 ¥ 口径重算 + 改掉「not provided」（→21）；③ §4 单变量坐实或改名 bundle test（→21）；④ 窗口去向一句话 + VP 换 2.4 原句（§2 →25）；⑤ 补 drill + self-check + 署名 Due（完成度 0，drill 20）→ 只补不跑 = **(24+25+21+21+20)/120 = 92.5 ⇒ 93**；⑥ 实跑并填数（§3 →25、§4 →25）→ 全补 = **120/120 → 100/100**。
