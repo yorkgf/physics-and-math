@@ -2,7 +2,7 @@
 Assignment: Business Canvas Project — Assignment 2.5 (Unit 2 Task 6 - Pricing Strategy)
 AP Topic: 2.5 Pricing Strategy · CED Unit 2 Task 6 + LO 2.5.B / 2.5.C
 Graded: 2026-11-26（#1 首份；#2–#9 同日补入）
-Submissions: 9（李言蹊组待收；徐嘉璐/封欣怡首次来件为期中小抄，11-26 更新后收讫、按 #8 评定）
+Submissions: 10（#10 杨珺怡/励景宽/孙良熙 12-01 补收——2.5/2.6/2.7 三份同到；李言蹊组 2.5 未曾评定——来件已不在下载目录；徐嘉璐/封欣怡首次来件为期中小抄，11-26 更新后收讫、按 #8 评定）
 Rubric: Assignment 2.5 Grading Rubric — 6 sections × 20（§1–§5 = 作业评分表五行；§6 Drill 按 2.2 口径：可选、交了就计）+ presentation/completeness adjustment
 ---
 
@@ -25,6 +25,7 @@ Rubric: Assignment 2.5 Grading Rubric — 6 sections × 20（§1–§5 = 作业�
 | 7 | **王钰嘉（Chloe）/ 王和廷（Heting）**（11-26 收卷 · `Business Canvas Project - Assignment 2.5 (Pricing Strategy).docx`） | VerifyCard K-pop 签名小卡（$25 / $19 两档） | 18 | 16 | 18 | 19 | 15 | **20** | −1 | **87 (B+)** |
 | 8 | **徐嘉璐 / 封欣怡（Jolie / Cindy）**（11-26 更新收讫 · `...2.5 (1).docx`） | PawLink 上门宠物照护（$25/次） | 18 | 16 | 19 | 19 | 14 | **20** | −2 | **86 (B)** |
 | 9 | **吴凌轩 / 宋皓阳 / 陆骏毅**（11-26 收卷 · 模板 PDF 填答版） | 学生健康零食·校门口零售（$3.50/份） | 16 | 16 | 15 | 19 | 15 | 18 | −2 | **81 (B)** |
+| 10 | **杨珺怡 / 励景宽 / 孙良熙**（12-01 补收 · `2.5Business Canvas Project.docx`） | 儿童自行车安全检验摊（$55 · ⚠️ 讲义示范公司悬案未销，暂定） | 19 | 18 | 18 | 19 | 18 | —（未交） | −2 | **90 (A−) 暂定** |
 
 > **折算**：(19+17+19+20+16+20) = 111 / 120 = 92.5 ⇒ 93，完成度 −2 ⇒ **91**。
 > **#2 折算**：(17+17+18+20+17) = 89 / 100（drill 可选未交，按 2.2 口径不计）⇒ 89，完成度 −2 ⇒ **87**。
@@ -317,3 +318,33 @@ Rubric: Assignment 2.5 Grading Rubric — 6 sections × 20（§1–§5 = 作业�
 
 **关联**：2.1 = **45（暂定——源 .docx 重交后仍待重评）** · 2.2 = **69** · 2.3 = **62** · 本份 **81**（业务/价格带零漂移 ✓；**2.3 悬案①「87 份问卷原卷」仍开着**）。
 **重评条件**：① 补假设句 + 判定 + limits 四要素（§5 → 18）；② 补收入后果句（§3 → 17）；③ §1 必写句 + 2.4 映射（→18）；④ §2 why-it-fits 引 2.3 真数据（→18）；⑤ 附两份计分表 + 署名 Due（完成度 0）→ 全补 ≈ **88–90**。
+
+---
+
+## 10. 杨珺怡 / 励景宽 / 孙良熙 — 儿童自行车安全检验摊（$55）· **90 (A−) 暂定**（12-01 补收 · `2.5Business Canvas Project.docx`）
+
+**§1 19 · §2 18 · §3 18 · §4 19 · §5 18 · §6 —（未交）· 完成度 −2**
+**折算**：(19+18+18+19+18) = 92 / 100（drill 未交，按 2.2 口径不计）⇒ 92，完成度 −2 ⇒ **90（暂定）**。
+
+> **一句话定位：价格链纪律是这批补收卷里最稳的（$55/$35/$20 全卷一口价、六策略表带 Best-when 列、§5 把「毛利比较」预注册进失败条件），但整条线的悬案原封未动——这门生意还是讲义的 Trued Cycles/Theo，教师 11-04 的三个条件一个没做。** 项目线：1.8 #14 = **82（暂定）** · 2.1 #12 = **82（暂定）** · 2.2 #2 = **85（暂定）** · 2.3 #2 = **76（§4 讲义原数 = 证据层 D/F）** · 本份 **90（暂定）**。
+> **⚠️ 悬案状态（讲义示范公司）**：21 点签字标签/橙吊牌场景源自讲义 Theo 的生意；`2.1 LTV $88` 就是讲义的 `$38+$24+$26 = $88`；2.2/2.3 的讲义原数（7/9、3/8、n=17）未重做。11-04 裁定的三个条件（**自证正式项目 / 解释 Quiz 1 轻食断链 / 补 2.3 计分表**）一份未动——按内容计分、全卷标暂定，定稿等自证。**但要公道地记一笔：本份的 3/10、4/10 不是讲义数，$55/$35 的价格链三份零漂移——这份纪律比多数「真」项目组强。**
+
+**做对了什么**
+- **§1 地板表全对**：$18 + $15 + $2 = $35 ✓ **劳动计价在内** ✓；`From 2.4` 与 `Now` 双列一致；必写句 `Any price at or below $35.00 is unprofitable` ✓。
+- **§2 六策略逐格带 `Best when…` 列**（#5 PTCG 缺的就是这列）：拒绝理由全是产品逻辑（competitive 伤 safety-trust 定位、penetration 无需——差异化已立、dynamic 伤透明感、loss-leader 篮子未立不敢亏）；value-based 锚在自家资产（签字 21 点检查 + 家长信任）；runner-up 取舍句点名放弃的东西（`matching competitors' sticker prices in exchange for protecting margin and credibility`）。
+- **§3 弹性裁决直写收入后果**（不是条件句）：`inelastic → 10% 涨价需求只微降 → 总收入升` ✓，且自设天花板（`as long as the price stays within their perceived safety value ceiling`）。
+- **§4 三红线带自家规则**，并正确点出 `student / advance-purchase tiers are legal`（差别定价的合法边界没写错）。
+- **§5 是真检验形状**：判据先定且**双失败模式**（<25% 失败，**或 $55 转化低到毛利补不回量也失败**——把 margin-vs-volume 预注册进判据，全批独一份）；结果 A 3/10 = 30%、B 4/10 = 40%，收入/成本算术全对（`165−105 = 60` ✓、`192−140 = 52` ✓）；**裁决用预设的毛利比较判**（$60 > $52 → $55 胜）；决策落字 + 局限句齐；伦理三则写进方法（no fake scarcity / no fake `was $X` / no crisis pricing——2.2 face test 的词汇延续）。
+
+**失分与改法**
+1. **§5 的 `commit/purchase` 二义（−1）**：承诺是口头、定金还是到账？$55 臂的 3 个 `bought/committed` 是哪种？（同批 #2/#5 都被这个扣过——口径要一个词。）另：n=10/臂 偏小（已自报 ✓），逐人计分表未附。
+2. **§2 引「2.3/2.4 findings」撑 value-based（−1）**：你们 2.3 的 §4 是讲义 7/9、3/8 原数（证据层已判 D/F）——引它当依据，要么换证据（2.1 的访谈原话），要么等 2.3 补真后重引。
+3. **§3 的证据列是断言不是数据（−1）**：五因子的 evidence 全是推理（`switching feels riskier`）——你们 2.3 有 30 人问卷、2.1 有画像，各挪一行进来就不是断言了。
+4. **完成度（−2）**：三份全无成员姓名、无 Due（正文才算数）。
+
+**卷面短评**：*The most disciplined pricing paper in this catch-up batch: a cost floor that prices your own labour, six strategies each with its "best when" column, an elasticity call that states its revenue consequence in a full sentence, and a pricing test whose failure condition includes "the margin doesn't outweigh the lost volume" — decided exactly as pre-registered, $60 against $52. What is still missing is not in this file: the business itself remains the handout's Trued Cycles, your 2.1 LTV is Theo's $88, and the three conditions the teacher set on 4 November — self-certify the project, explain the Quiz 1 break, attach the 2.3 tally — are untouched. The data here is yours to defend; defend it, and this line can finally be filed.*
+
+**口头追问题**：1) **这门生意是你们的，还是讲义 Theo 的？** 21 点签字标签、$88 LTV、自行车摊场景都是讲义的资产——11-04 的三个条件（自证 / Quiz 1 轻食断链 / 2.3 计分表）现在能给哪个？2) `commit/purchase` 是什么——3/10 和 4/10 数的是哪种？3) §2 引的「2.3 findings」就是那份被判 D/F 的讲义原数——value-based 的依据还有别的吗？4) $48 是从哪来的（为什么是 48 不是 45/50）？5) 三份作业都没名字——第四次了。
+
+**关联**：1.8 #14 = **82（暂定）** · 2.1 #12 = **82（暂定）** · 2.2 #2 = **85（暂定）** · 2.3 #2 = **76** · 本份 **90（暂定）**。**$55/$35/$20 三份零漂移 ✓**（2.6/2.7 同链）；**讲义公司悬案未销 ⚠️**（三条件全欠）。
+**重评条件**：① 悬案三件套（自证 + Quiz 1 解释 + 2.3 计分表）→ 全线定稿；② §5 承诺口径坐实 + 逐人表（→19）；③ §2/§3 的证据换成非讲义来源（→各 19-20）；④ 署名 + Due（完成度 0）→ 全补 = **(19+20+19+19+19+20)/120 = 116/120 ⇒ 97**（补 drill）。

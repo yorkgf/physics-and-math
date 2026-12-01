@@ -49,6 +49,7 @@ Each case kills on a **different statement**: Cases 1 on the income statement, C
 | `Toys R Us FY2016 - Diagnosis Question Sheet (with answers).md` | 35 · 40 | operations vs financing · interest cover · negative equity | 3.6 below-the-line · 3.7.B.2 debt |
 | `Boeing FY2019 - Diagnosis Question Sheet (with answers).md` | 35 · 40 | a shock in both statements · tax benefit ≠ health · debt doubling | 3.6·3.7 linkage |
 | `Four-Company Triage (PTON BBBY TOY BA) - Comparison Question Sheet (with answers).md` | 35 · 40 | dashboard · signature matching · rank the outcomes · refine KP5-7's rule | synthesis |
+| `News Reading Pack (BBBY + Boeing) - Discussion Sheet (with answers).md` | 45–50 · discussion | six contemporaneous news articles + statements read side by side; guiding questions mapping news sentences to statement lines | 3.6↔3.7 seam (Q12 costs→inventory→COGS) · media literacy |
 
 Each sheet: given-data tables (condensed from the paired statement PDFs) → sections A–D with mark allocations → `**Total:**` → `## ANSWERS (teacher · students stop here)` with model answers + teaching notes → a **reveal** section (what actually happened, with verified later-10-K figures) → 中文教学提示（易错点）. Students are told to diagnose **from the statements only** and to commit to predictions before the reveal.
 
@@ -63,6 +64,21 @@ Each sheet: given-data tables (condensed from the paired statement PDFs) → sec
 **Two periods:** Cases 1+2 in period 1 (income-statement-first vs balance-sheet-first), Cases 3+4 + Triage in period 2.
 
 **Sequencing in the course:** best used in the Dec 7–11 week, after 3.7 completes (3.7.B's three indications must be taught first — Cases 2/3 and Triage B depend on them). Case 4 and Triage D3 also preview 3.9 (ethics: what statements reveal before the news does).
+
+## 4b. News reading pack (added 2026-11-30)
+
+A second modality for Cases 2 and 4: students read **the statements and the contemporaneous news together**. The six articles (all CNBC, free, verified 2026-11-30, each from the time of the event):
+
+| # | Date | Article | URL |
+|---|---|---|---|
+| 1 | 2023-01-05 | BBBY warns of potential bankruptcy (going-concern warning) | `https://www.cnbc.com/2023/01/05/bed-bath-beyond-shares-plummet-as-company-warns-of-deeper-financial-troubles.html` |
+| 2 | 2023-01-26 | BBBY defaults on credit line, can't pay debts | `https://www.cnbc.com/2023/01/26/bed-bath-and-beyond-warns-it-doesnt-have-cash-to-pay-debts.html` |
+| 3 | 2023-04-23 | BBBY files for bankruptcy protection | `https://www.cnbc.com/2023/04/23/bed-bath-beyond-files-for-bankruptcy-protection.html` |
+| 4 | 2019-03-17 | After two fatal crashes, the world turned on the FAA (grounding) | `https://www.cnbc.com/2019/03/17/two-boeing-737-fatal-plane-crashes-the-world-turns-on-the-faa.html` |
+| 5 | 2019-12-17 | Boeing suspends 737 MAX production | `https://www.cnbc.com/2019/12/17/boeing-shares-fall-after-company-suspends-737-max-production.html` |
+| 6 | 2020-01-29 | Boeing Q4 2019: first annual loss since 1997 | `https://www.cnbc.com/2020/01/29/boeing-ba-earnings-q4-2019.html` |
+
+Cross-checked against the statements: article #6's "$636 million loss" and "$10.46 billion profit" are exactly the net lines on our Boeing income statement; article #3's court figures ($4.4bn assets / $5.2bn debts) are the **November** balance sheet, not our February one — a built-in lesson that news numbers carry dates. Assembly: print the four statement PDFs + the six articles (print-to-PDF from the links) + the Discussion Sheet. CN 直链以校园网实测为准；打不开时用打印件或 AP 通稿替代（apnews.com 2023-04-23 "Struggling Bed Bath & Beyond files for bankruptcy protection"）。
 
 ## 5. Board-ready: the dashboard in one table
 

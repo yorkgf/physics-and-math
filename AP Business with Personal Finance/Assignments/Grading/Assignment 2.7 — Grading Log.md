@@ -1,8 +1,8 @@
 ---
 Assignment: Business Canvas Project — Assignment 2.7 (Unit 2 Task 8 - Marketing Campaign)
 AP Topic: 2.7 Promotion and Marketing Communications · CED Unit 2 Task 8 + LO 2.7.A / 2.7.B
-Graded: 2026-11-30（#1 当日；#6–#10 于 11-30 收卷）
-Submissions: 10（#6 郑歆妮/朱稼棋 11-30 收卷——⚠️ 错交 2.6 第二版，真 2.7 待收；#7 叶晨文/刘怡辰、#8 傅铭暄、#9 张皓诚/徐镜舟、#10 王钰嘉/王和廷 11-30 收卷）（待收：Jolie/Cindy、王梓镛/曹正/张懿、吴凌轩组、郑歆妮/朱稼棋真 2.7）
+Graded: 2026-11-30（#1 当日；#6–#10 于 11-30 收卷）；12-01（#11 补收）
+Submissions: 11（#6 郑歆妮/朱稼棋 11-30 收卷——⚠️ 错交 2.6 第二版，真 2.7 待收；#7 叶晨文/刘怡辰、#8 傅铭暄、#9 张皓诚/徐镜舟、#10 王钰嘉/王和廷 11-30 收卷；#11 徐嘉璐/封欣怡 12-01 收卷）（待收：王梓镛/曹正/张懿、吴凌轩组、郑歆妮/朱稼棋真 2.7）
 Rubric: Assignment 2.7 Grading Rubric — 4 sections × 25（§1–§4 = 作业评分表四行；§5 Drill 按 2.2 口径：可选、交了就计）+ presentation/completeness adjustment
 ---
 
@@ -27,6 +27,7 @@ Rubric: Assignment 2.7 Grading Rubric — 4 sections × 25（§1–§4 = 作业�
 | 8 | **傅铭暄**（11-30 收卷 · `商业计划2.7.docx`） | Delta Action Run-Knife Club 代练（$18/单） | **25** | 22 | 22 ⚠️ | 20 | **20** | −2 | **89 (B+)** |
 | 9 | **张皓诚 / 徐镜舟**（11-30 收卷 · `张皓诚徐镜舟商科.pdf`） | 便携电动意式咖啡机（$79–$99 ⚠️ 价格族谱第六形态） | 20 ⚠️ | **14** ⚠️ | **14** ⚠️ | **16** ⚠️ | **15** ⚠️ | −2 | **64 (C)** |
 | 10 | **王钰嘉（Chloe）/ 王和廷（Heting）**（11-30 收卷 · `Business_Canvas_Assignment_2.7_Rewritten (1).docx`） | VerifyCard K-pop 签名小卡（¥68/¥32） | **25** | 23 | 20 ⚠️ | 20 ⚠️ | **20** | −1 | **89 (B+)** |
+| 11 | **徐嘉璐 / 封欣怡（Jolie / Cindy）**（12-01 收卷 · `Jolie and Cindy Business Canvas 2.7.docx`） | PawLink 上门宠物照护（$25/次） | 24 | 23 | 20 🕓 | 20 🕓 | **20** | −2 | **87 (B+)** |
 
 > **折算**：(24+22+15+20+20) = 101 / 120 = 84.2 ⇒ 84，完成度 −2 ⇒ **82**。
 > **#2 折算**：(24+23+19+22+20) = 108 / 120 = 90.0 ⇒ 90，完成度 −2 ⇒ **88**。**§1/§2/§4 是本批目前最好的一档**（四件真实物料、两段式购买判断、行为口径 A/B），扣分集中在 §3 的口径：漏斗是战役目标的复读（窗口 11-30 开、卷 11-30 上午进），且同一个 ¥180 在 2.1 是 ÷40 = ¥4.50、本份是 ÷9 = ¥20——全班最干净的结转链在这一跳没有声明。
@@ -39,6 +40,7 @@ Rubric: Assignment 2.7 Grading Rubric — 4 sections × 25（§1–§4 = 作业�
 > **#8 折算**：(25+22+22+20+20) = 109 / 120 = 90.8 ⇒ 91，完成度 −2 ⇒ **89**。**#7 的镜像卷**：漏斗挂牌 `planned targets, not results yet`、§4 全 PENDING、2.3 旧数据隔离成 prior（全批唯一）——证据卫生第二轴的标杆（PENDING 挂牌轴在李言蹊）；$18/$14.30/$3.70/$17.40 四份真结转零漂移 ✓。扣分全在「交代」：物料是 brief 不是成品（§2 −3）、2.6 预注册 `CPA <$3.70` 被 $10.00 打破但无判词（§3 −1）、目标 4 单/12 询价 vs 漏斗 3 单/9 询价不接（§3 −1）。排位：章妍 88 之上、叶晨文 86 之上 ✓（她的 §3 带 ~5 分实错，本份零实错只有缺交代）。
 > **#9 折算**：(20+14+14+16+15) = 79 / 120 = 65.8 ⇒ 66，完成度 −2 ⇒ **64**。**设计骨架好、数字出身全断**：五工具全 verdict + 全批最干净的单变量 A/B（把 2.4 的 VP 两半当 opening 测）+ 三档判据先立；但**裁决 `supported` 推翻自家判据**（合并 30/1,500 = 2.0%、A 单独 2.4%，都落在自己划的「2.0–2.5% = partial」带——全批第一例「判据与裁决打架」）、**幽灵 LTV $250 引用从未交过的 2.1 且与自家 2.2 的 `Original LTV $145` 打架**（全批第一例「幽灵文档内数字变形」）、窗口 `March 2–8` 而全卷过去式 tracked（2.3「有数无日期」第三份）、物料一行 brief、weakest stage 整格空。规则 6 分母 ✓（÷6 customers，本批少见）；drill 8 答但 Tell 列全空。
 > **#10 折算**：(25+23+20+20+20) = 108 / 120 = 90.0 ⇒ 90，完成度 −1 ⇒ **89**。**执行完成度是本批最高的一档**（成品物料逐字写全、drill 8/8、¥29.30/¥25.30 链从 2.6 逐字复算），且**毛利五口径病六份以来第一次治愈**（¥68/¥32/¥36 零换代续 2.6）；但两个判决都压在不存在的数上——**Dec 1–7 整周剧本写成 `Tracked` 实测**（未跑先报第五形态：整卷剧本化，漏斗+Day-3 假实验+A/B 判决+立即执行五层全是未来，PENDING/planned/projected 全文 0 命中），**LTV 基线是 2.2 那张「交前请替换」占位符修圆成的 ¥40–50/¥150–190**（¥190 全库无此数，真值 2.1 的 $8/$46.60 无人认领）。排位：与傅铭暄 89 网格并列、纸面立位在傅之后（傅 = 证据卫生标杆零实错，本份 = 完成度标杆但 ~5 分实错）、章妍 88 之上、叶晨文 86 之上 ✓。
+> **#11 折算**：(24+23+20+20+20) = 107 / 120 = 89.2 ⇒ 89，完成度 −2 ⇒ **87**。**「不可能失败」三连就此终结**（2.1 星号访谈没跑 → 2.3 B 臂免费超集 → 2.5 同产品选便宜的 → 本份双条件判据两条各自可不满足）；物料是真成品（A/B 只差标题、脚本带异议处理、DM 带 opt-out、样例报告标「演示用」）；但窗口 12-02 才开、§3/§4 全 PENDING——**且这条线上现在挂着第二份 PENDING**（2.5 的 20 人价测自 11 月初未跑）。排位：傅铭暄 89 之下一档（傅 §3 带挂牌目标值与 prior 隔离，本份 §3 只有口径没有数；本份 §2 物料是成品，傅是 brief——两处互换），章妍 88 之下、叶晨文 86 之上 ✓。
 
 ---
 
@@ -387,3 +389,36 @@ Rubric: Assignment 2.7 Grading Rubric — 4 sections × 25（§1–§4 = 作业�
 
 **关联**：1.8 = **59** · 2.1 = **81** · 2.2 = **89** · 2.3 = **81** · 2.5 = **87** · 2.6 = **97** · 本份 **89**。**¥68/¥32/¥36 六份首次零换代 ✓**（毛利五口径病治愈，findings #4 止血）；**「价格/账不接上」家族第五遍 ⚠️**（占位符修圆成 LTV 基线）；**未跑先报第五形态 ⚠️**（整卷剧本化）；drill 8/8 ✓（#7 drill 三连缺、#9 Tell 列全空的两极之间补上完整一档）。
 **重评条件**：① 漏斗/日事件/A/B/判决全数挂牌 `projected — not measured` 或 12-07 后换真数据（§3 → 23、§4 → 23）；② LTV 基线换 2.1 真值重算，或补做 2.2 Step 4（§3 → 25）；③ QR + slide 2 出成品图（§2 → 24）；④ scarcity 写批量数或删紧迫句（§2 → 25）；⑤ A/B 锁单变量或改口双变量（§4 → 24）；⑥ Due（完成度 0）→ 全补 = **(25+25+25+24+20)/120 = 119 ⇒ 99**；实测达标、出处齐、单变量真锁 = **120/120 → 100**。
+
+---
+
+## 11. 徐嘉璐 / 封欣怡（Jolie / Cindy）— PawLink 上门宠物照护 · **87 (B+)**（12-01 收卷 · `Jolie and Cindy Business Canvas 2.7.docx`）
+
+**§1 24 · §2 23 · §3 20 🕓 · §4 20 🕓 · §5 20 · 完成度 −2**
+
+> **一句话定位：「不可能失败」三连就此终结——双条件判据两条各自可不满足、随机分组、只改标题一个变量；物料是真成品、CAC 分母用对、drill 连对第三份。但活动窗口 12-02 才开，§3/§4 只能给设计分，而这条线上现在挂着第二份 PENDING（2.5 的 20 人价测自 11 月初没跑）。** 项目线：1.8 #6 = **81** · 2.1 #8 = **79** · 2.2 #4 = **75** · 2.3 #7 = **68**（本批最低）· 2.5 #8 = **86** · 2.6 #4 = **96** · 本份 **87**。价格 $25/次 与 2.5/2.6 一致 ✓。
+> **交件形态**：docx 文字层完好、物料是真文本（非截图 ✓）；`PawLink: Marketing Campaign` 抬头但**无成员姓名、无 Due**（文件名带 Jolie/Cindy，正文没有）；self-check 整段未附。**窗口 12-02 至 12-08（planned）——收卷在 12-01，窗口未开，PENDING 是正确姿势**（#8 傅铭暄同款、#7/#10 的反面）。
+
+**做对了什么**
+- **§4 的判据设计是这条线的转折点（20/25）**：「不可能失败」三连的病根在此治愈——2.1 星号访谈没跑、2.3 的 B 臂是 A 的免费超集（注定 B 赢）、2.5 让 20 人选便宜的（同产品谁选贵的）；**本份双条件判据两条各自可不满足**（`Version A ≥4/10 询价**且**比 B 多 ≥2 个`，缺一即失败），随机 10/10 分组、**只改标题一个变量**（`Know who is caring for your pet.` vs `Pet care that fits your work schedule.`——正文/价格/CTA 逐字相同 ✓）、48 小时窗口、**去重规则先写**（`avoid counting the same customer twice`）、失败分支预置（A 达标留标题，否则复盘再定）。局限句照实（便利样本、48h、`Familiarity with our team may also influence responses`）。
+- **§1 五工具全 verdict + 机制 + 成本（24/25）**：consequential 裁决对（`trust someone to enter their home`）且补了**购买类型随关系迁移**的一层（`Once that trust is established, repeat bookings may become routine`——全批唯一想到「复购会变 routine」的）；primary = personal selling 配 LO 2.7.A.8 ✓；**sales promotion 的 Skip 理由是全批最自觉的一条**——`we want to test our regular $25 price without changing it`（促销让位给定价证据，规则 4 反着用成设计约束，与 #7 的「gift is time, not a discount」同级）；PR Skip 诚实（一周排不动）。
+- **§2 的物料是真成品（23/25）**：A/B 两版帖文逐字（只有标题变 ✓）、personal selling 话术（开场痛 → 照护流程 + `show you a sample service report` 演示钩子 → CTA）、直邮话术（含 opt-out 句）、**样例服务报告标注 `Demonstration only, not an actual completed visit`**（不冒称真实服务）；窗口落日期、CTA 全物料统一、成本三行带 who-paid（`funded by PawLink` = 付费 → advertising 判定 ✓）；卷尾伦理声明（`只在筛查真正就位后才宣传 verified caregivers、不能安全交付前不接单`）——Important note 4 的正面执行。
+- **§3 的口径是对的（20/25）**：`CAC = $50 / 5 = $10`——**分母是 customers acquired**（规则 6 ✓，对照 #1 只数 ¥228 的教训）；`This is a forecast, not a measured result` 挂牌 ✓；与 `earlier estimated LTV of $93` 对比带口径（3.1 比率的推导在 2.1 有迹）；**weakest stage 的逐段决策规则跑前就写好**（`views 高 taps 低 → 改标题；inquiries 高 sales 低 → 补照护流程与安全答疑`）——修复动作预注册。
+- **§5 drill 8/8 + tell 全对**：#4 双层答案（`Sales promotion delivered through direct marketing`——#3 应与睿的标准形）、#6 永久低价 = 定价（规则 6）、#7 `CAC = $50/10 = $5` 分母排除 views ✓。**drill 连对第三份**（2.5/2.6/2.7，对照 #5 王子轩三连缺）。
+
+**失分与改法**
+1. **§3/§4 全 PENDING（各 −5，非过失性、星号核心无证据）**：窗口 12-02 开、卷 12-01 进——按 2.1 规矩给设计分（PENDING 档里设计较全的一档）；rubric A 档要 `funnel tracked with bases` + `verdict + change documented`，跑完窗口才有。改（也是重评条件）：12-08 后把四段漏斗实数、$50 实花、A/B 10+10 计分表补进。
+2. **第二份 PENDING 挂账（−0，必须问）**：2.5 的 20 人价测（$25 vs $30 成交率）是 11 月初的问题，至今没跑；现在 2.7 又挂一份。**两份 PENDING 同时悬着，Unit 3 的损益表拿什么算获客成本与转化？**——Important note 3 的下游接口现在欠着两笔。
+3. **2.4 价值主张原文未确认（−1，§2）**：卷内自注 `The exact wording of Assignment 2.4 has not been confirmed`——模板要求逐字引 2.4。写出来的这句与 2.1 的营销纲领（`让陌生人进门 → 营销主打已验真照护者`）、2.3 的信任发现一脉相承 ✓，但「一脉相承」不是「逐字」。把自己的 2.4 找出来对一遍即可销。
+4. **完成度（−2）**：正文无成员姓名、无 Due（2.3/2.5/2.6 同款，第四份）。
+
+**卷面短评**：*The unfailable-criterion trilogy ends here: after a star interview never run, a comparison arm that could not lose, and a cheaper-price pick test, this paper finally designs a test that can fail — two pre-set conditions, each able to miss, a single changed headline, random assignment, de-duplication rules. The materials are real posts and scripts rather than descriptions, the CAC divides by customers acquired, the sales-promotion skip refuses to contaminate your own price test, and the ethics note will not advertise a screening process that does not exist yet. What it lacks is only calendar: the window opens December 2, so the funnel and verdict are pending — and so, from the start of November, is the 2.5 price test. Run both, attach both tally sheets, and Unit 3 inherits an account instead of two IOUs.*
+
+**口头追问题**：
+1. **【¥12 式 · 双 PENDING 挂账案】** 2.5 的 20 人价测是 11 月初的问题（`$25 vs $30，当场约服务，$25 臂 ≥12 单`——当时还问过「还跑得动吗」），至今没跑；2.7 的窗口 12-02 才开。**两份 PENDING 一起挂账，Unit 3 的获客成本拿哪份算？2.5 那场测试的判决书在哪一天、哪张计分表上——还是它已经被 2.7 的战役悄悄作废了？**
+2. 「The exact wording of Assignment 2.4 has not been confirmed」——你们自己的价值主张原文在哪？逐字引一遍（2.1 的营销纲领是它的影子，影子不是原文）。
+3. A/B 测的是信任标题 vs 便利标题——**若 B 赢了呢？** 「信任版」输掉对「已验真照护者」的定位意味着什么？（无标准答案，考的是想过没有。）
+4. 样例服务报告标了「演示用」——战役真跑起来，第一单真服务的报告什么时候有？`verified caregivers once screening is actually in place` 的筛查什么时候就位？（物料敢承诺的每一样，交付链上得有日期。）
+
+**关联**：1.8 #6 = **81** · 2.1 #8 = **79** · 2.2 #4 = **75** · 2.3 #7 = **68** · 2.5 #8 = **86** · 2.6 #4 = **96** · 本份 **87**。$25/次 三份零漂移 ✓；**「不可能失败」三连已终结 ✓（本批判据病第一个痊愈的病例）**；**双 PENDING 挂账 ⚠️**（2.5 价测 + 2.7 战役）；drill 三连对 ✓。
+**重评条件**：① 12-08 窗口关后补四段漏斗实数 + $50 实花 + A/B 计分表（§3 → 24、§4 → 24）；② 2.5 价测跑掉并补判决书（销 PENDING 挂账）；③ 2.4 价值主张逐字对齐（§2 → 24）；④ 署名 + Due（完成度 0）→ 全补 = **(24+24+24+24+20)/120 = 116 ⇒ 97**；实测达标且两份底稿齐 = **120/120 → 100**。

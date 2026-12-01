@@ -2,15 +2,15 @@
 tags: [物理, 热学, Schroeder, 习题解答]
 科目: 热学
 教材: Schroeder《An Introduction to Thermal Physics》
-题号: [1.56, 1.57, 1.58, 1.59, 1.60]
+题号: [1.56, 1.57, 1.58, 1.59, 1.60, 1.61, 1.62]
 类型: 习题解答
 状态: 已完成
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-01
 关联: "[[Schroeder 练习追踪]] · [[热学/英文教材与练习册]]"
 ---
 LTV 到底是多少？之前是$46.60，这次又变了？LTV 到底是多少？之前是$46.60，这次又变了？
-# Schroeder 1.56–1.60：热传导、$R$ 值与热损失
+# Schroeder 1.56–1.62：热传导、$R$ 值与热扩散
 
 ## 使用数据
 
@@ -384,14 +384,14 @@ $$
 $$
 t\sim
 \frac{(7900)(450)(0.20)^2(30)}
-{(80)(180)}
-=2.96\times10^2\ \mathrm{s}.
+{(80)(150)}
+=3.56\times10^2\ \mathrm{s}.
 $$
 
 所以
 
 $$
-\boxed{t\sim300\ \mathrm{s}\approx5\ \mathrm{min}}.
+\boxed{t\sim356\ \mathrm{s}\approx5.9\ \mathrm{min}}.
 $$
 
 更严格地，铁的热扩散率为
@@ -456,7 +456,372 @@ $$
 t\sim f\!\left(\frac{\Delta T_{\text{阈值}}}{\Delta T_{\text{驱动}}}\right)\frac{L^2}{\alpha},
 $$
 
-唯一可靠的时间尺度是 $L^2/\alpha\approx1.8\times10^3\ \mathrm{s}$。集总法给出无量纲因子 $30/150=0.2$，严格的 $\operatorname{erfc}$ 解给出 $1/(2\eta)^2=0.26$，两者相差 $30\%$，所以最终答案 $t\sim300\text{--}500\ \mathrm{s}\approx5\ \mathrm{min}$ 可以保留，但应表述为“约 $5$–$8$ 分钟量级”，且理由来自扩散而非集总热容。
+唯一可靠的时间尺度是 $L^2/\alpha\approx1.8\times10^3\ \mathrm{s}$。集总法给出无量纲因子 $30/150=0.2$，严格的 $\operatorname{erfc}$ 解给出 $1/(2\eta)^2=0.26$，两者相差 $30\%$，所以最终答案 $t\sim300\text{--}500\ \mathrm{s}$ 可以保留为数量级，但应表述为“约 $5$–$8$ 分钟量级”，且理由来自扩散而非集总热容。
 
 > [!warning] 算术笔误
-> 原式分母写的是 $k_{\mathrm{Fe}}(200-50)=80\times150$，代入时却用了 $180$，才得到 $296\ \mathrm{s}$；按 $150$ 计算应为 $356\ \mathrm{s}$。这也说明集总式对分母取哪个 $\Delta T$ 很敏感，本身就不可靠。
+> 较早草稿在代入时误用了 $180$，得到 $296\ \mathrm{s}$；本节已改用 $200-50=150$，得到 $356\ \mathrm{s}$。这也说明集总式对分母取哪个 $\Delta T$ 很敏感，本身就不可靠。
+
+---
+
+## Problem 1.61
+
+温度随深度的梯度为
+
+$$
+\left|\frac{dT}{dx}\right|
+=\frac{20^\circ\mathrm{C}}{1\ \mathrm{km}}
+=\frac{20}{1000}
+=0.020\ \mathrm{K\,m^{-1}}.
+$$
+
+热流密度大小为
+
+$$
+q=k_t\left|\frac{dT}{dx}\right|
+=(2.5)(0.020)
+=5.0\times10^{-2}\ \mathrm{W\,m^{-2}}.
+$$
+
+因此每平方米的热流率为
+
+$$
+\boxed{q\approx0.050\ \mathrm{W\,m^{-2}}}.
+$$
+
+地球半径为 $R_E=6400\ \mathrm{km}=6.4\times10^6\ \mathrm{m}$，表面积为
+
+$$
+S=4\pi R_E^2
+=4\pi(6.4\times10^6)^2
+\approx5.15\times10^{14}\ \mathrm{m^2}.
+$$
+
+假设所有地点都有同样的热流密度，则地球通过传导损失热量的总功率为
+
+$$
+H=qS
+=(5.0\times10^{-2})(5.15\times10^{14})
+\approx2.6\times10^{13}\ \mathrm{W}.
+$$
+
+即
+
+$$
+\boxed{H\approx2.6\times10^{13}\ \mathrm{W}\approx26\ \mathrm{TW}}.
+$$
+
+这是数量级估计。实际地球热流会随地区、海洋地壳和地质构造而变化，全球总热流的常用估计值约为几十 TW，所以 $26\ \mathrm{TW}$ 与真实值同数量级。
+
+---
+
+## Problem 1.62
+
+### 从微元能量守恒推导热方程
+
+设杆的横截面积为 $\mathcal A$，密度为 $\rho$，比热为 $c$，导热系数为 $k_t$。热流密度为
+
+$$
+q_x=-k_t\frac{\partial T}{\partial x},
+$$
+
+所以通过截面的热流率为
+
+$$
+\dot Q(x,t)=\mathcal A q_x
+=-k_t\mathcal A\frac{\partial T}{\partial x}.
+$$
+
+长度为 $\Delta x$ 的小段内能为
+
+$$
+U=\rho c(\mathcal A\Delta x)T.
+$$
+
+因此
+
+$$
+\frac{\partial U}{\partial t}
+=\rho c\mathcal A\Delta x\frac{\partial T}{\partial t}.
+$$
+
+进入该小段的净热流率为
+
+$$
+\dot Q(x,t)-\dot Q(x+\Delta x,t)
+=k_t\mathcal A
+\left[
+\frac{\partial T}{\partial x}(x+\Delta x,t)
+-\frac{\partial T}{\partial x}(x,t)
+\right].
+$$
+
+当 $\Delta x\to0$ 时，
+
+$$
+\dot Q(x,t)-\dot Q(x+\Delta x,t)
+=k_t\mathcal A\Delta x
+\frac{\partial^2T}{\partial x^2}.
+$$
+
+与内能变化率相等并约去 $\mathcal A\Delta x$：
+
+$$
+\rho c\frac{\partial T}{\partial t}
+=k_t\frac{\partial^2T}{\partial x^2}.
+$$
+
+于是
+
+$$
+\boxed{
+\frac{\partial T}{\partial t}
+=K\frac{\partial^2T}{\partial x^2},
+\qquad
+K=\frac{k_t}{c\rho}
+}.
+$$
+
+这里的 $K$ 是热扩散率，单位为 $\mathrm{m^2\,s^{-1}}$。
+
+### 验证给定解
+
+令
+
+$$
+u(x,t)=T(x,t)-T_0
+=\frac{A}{\sqrt t}
+\exp\left(-\frac{x^2}{4Kt}\right).
+$$
+
+对 $t$ 求导：
+
+$$
+\frac{\partial u}{\partial t}
+=\frac{A}{t^{3/2}}
+\exp\left(-\frac{x^2}{4Kt}\right)
+\left(
+\frac{x^2}{4Kt}-\frac12
+\right).
+$$
+
+对 $x$ 求两次导数：
+
+$$
+\frac{\partial^2u}{\partial x^2}
+=\frac{A}{t^{3/2}}
+\exp\left(-\frac{x^2}{4Kt}\right)
+\left(
+\frac{x^2}{4K^2t}-\frac{1}{2K}
+\right).
+$$
+
+因此
+
+$$
+K\frac{\partial^2u}{\partial x^2}
+=\frac{\partial u}{\partial t}.
+$$
+
+又因为 $T_0$ 是常数，所以 $T=T_0+u$ 也满足热方程。
+
+### 曲线与物理解释
+
+下面取 $K=A=T_0=1$，画出 $t=0.25,\ 1,\ 4$ 时的曲线：
+
+![[Schroeder 1.62 heat profiles.svg]]
+
+解的形状是高斯型脉冲：
+
+- 中心温度偏离背景为 $u(0,t)=A/\sqrt t$，随时间按 $t^{-1/2}$ 降低；
+- 指数中的特征宽度为 $\sqrt{Kt}$，所以脉冲宽度按 $\sqrt{Kt}$ 增大；
+- 正的 $A$ 表示初始热脉冲，负的 $A$ 表示初始冷脉冲；
+- 热量向正、负 $x$ 两个方向对称扩散，局部峰被抹平，但总能量不变。
+
+实际上，
+
+$$
+\int_{-\infty}^{\infty}(T-T_0)\,dx
+=2A\sqrt{\pi K},
+$$
+
+与 $t$ 无关。乘上单位面积的热容 $\rho c$ 后，就得到守恒的多余能量。因此在 $t\to0$ 时，温度扰动集中在 $x=0$ 附近；随着时间增加，扰动展宽、峰值下降，任意固定位置最终都回到背景温度 $T_0$。
+
+---
+
+## 教材补充：理想气体的热导率（式 1.62–1.67）
+
+### 1. 平均自由程
+
+把所有其他分子暂时看成固定点，只让一个分子运动。若分子半径为 $r$，两分子中心相距 $2r$ 时发生碰撞。等效地，可把运动分子放大成半径 $2r$ 的球，把其他分子看成点。
+
+运动分子走过长度 $\ell$ 时扫出圆柱体积
+
+$$
+V_{\mathrm{cylinder}}=\pi(2r)^2\ell=4\pi r^2\ell.
+$$
+
+当这个体积与每个分子平均占据的体积 $V/N$ 相当时，大概率发生一次碰撞。因此
+
+$$
+\boxed{
+\ell\approx\frac{1}{4\pi r^2}\frac{V}{N}
+}.
+$$
+
+这是数量级估计：它忽略了其他分子的运动以及碰撞路程的统计分布，而且分子并没有明确、坚硬的边界，所以精确结果只会相差一个接近 $1$ 的数值因子。
+
+对室温、常压空气，取
+
+$$
+r=1.5\ \text{Å}=1.5\times10^{-10}\ \mathrm{m},
+\qquad
+\frac VN=\frac{kT}{P}\approx4\times10^{-26}\ \mathrm{m^3},
+$$
+
+则
+
+$$
+\ell
+\approx
+\frac{4\times10^{-26}}
+{4\pi(1.5\times10^{-10})^2}
+\approx1.4\times10^{-7}\ \mathrm{m}
+\approx150\ \mathrm{nm}.
+$$
+
+分子的平均间距约为
+
+$$
+d\sim\left(\frac VN\right)^{1/3}
+\approx3.4\ \mathrm{nm},
+$$
+
+所以 $\ell/d\approx40$：稀薄气体中，分子在碰撞前确实可以越过许多近邻。
+
+若分子平均速率为 $\bar v\approx v_{\mathrm{rms}}\approx500\ \mathrm{m/s}$，则平均碰撞时间约为
+
+$$
+\Delta t\approx\frac{\ell}{\bar v}
+\approx\frac{1.5\times10^{-7}}{500}
+\approx3\times10^{-10}\ \mathrm{s}.
+$$
+
+### 2. 用自由程估计热流
+
+在温度沿 $x$ 方向变化的气体中，考虑一个垂直于 $x$ 轴的平面。两侧各取厚度约为 $\ell$、横截面积为 $A$ 的气体盒。
+
+经过时间 $\Delta t$，从左侧跨过平面的分子大约来自左边的盒；从右侧跨过平面的分子来自右边的盒。只有约一半分子的速度指向平面另一侧，因此净能量流约为
+
+$$
+Q_{\mathrm{net}}
+=\frac12(U_1-U_2).
+$$
+
+若两个盒子的热容均为 $C_V$，且两盒中心相距 $\ell$，则
+
+$$
+U_1-U_2
+=-C_V(T_2-T_1)
+\approx-C_V\ell\frac{dT}{dx}.
+$$
+
+所以一个碰撞时间内的净能量流为
+
+$$
+Q_{\mathrm{net}}
+\approx
+-\frac12C_V\ell\frac{dT}{dx}.
+$$
+
+热流率是 $Q_{\mathrm{net}}/\Delta t$。与 Fourier 定律
+
+$$
+H=-k_tA\frac{dT}{dx}
+$$
+
+比较，得到
+
+$$
+k_t
+\approx
+\frac12\frac{C_V\ell}{A\Delta t}.
+$$
+
+利用 $A\ell=V$ 和 $\Delta t\approx\ell/\bar v$：
+
+$$
+\boxed{
+k_t
+\approx
+\frac12\frac{C_V}{V}\ell\bar v
+}.
+$$
+
+### 3. 温度与压强依赖关系
+
+理想气体的定容热容为
+
+$$
+C_V=\frac f2Nk,
+$$
+
+所以单位体积热容为
+
+$$
+\frac{C_V}{V}
+=\frac{f}{2}\frac{Nk}{V}
+=\frac{f}{2}\frac PT.
+$$
+
+代入热导率公式：
+
+$$
+k_t
+\approx
+\frac12
+\left(\frac f2\frac PT\right)
+\ell\bar v.
+$$
+
+平均自由程满足 $\ell\propto V/N$。在理想气体中，改变压强时，$V/N$ 与 $P$ 成反比，而 $C_V/V$ 与 $P$ 成正比，两者相消。因此理想气体的热导率近似与压强无关。
+
+在压强固定、温度变化不太大且 $f$ 基本不变时，$\ell$ 的压强因子被消去，只剩平均分子速率
+
+$$
+\bar v\propto\sqrt T.
+$$
+
+因此
+
+$$
+\boxed{k_t\propto\sqrt T}.
+$$
+
+多种气体的实验数据在 $k_t$ 对 $\sqrt T$ 的图上近似为直线，支持这一动理论结论。
+
+### 4. 空气的数值检验
+
+室温、常压空气取 $f=5$、$P\approx10^5\ \mathrm{N/m^2}$、$T\approx300\ \mathrm K$：
+
+$$
+\frac{C_V}{V}
+=\frac52\frac PT
+\approx800\ \mathrm{J\,m^{-3}\,K^{-1}}.
+$$
+
+于是
+
+$$
+k_t
+\approx
+\frac12
+(800)
+(1.5\times10^{-7})
+(500)
+\approx0.030\ \mathrm{W\,m^{-1}\,K^{-1}}.
+$$
+
+这与教材按未完全四舍五入的数据得到的 $0.031\ \mathrm{W\,m^{-1}\,K^{-1}}$ 一致，也与空气热导率的测量值 $0.026\ \mathrm{W\,m^{-1}\,K^{-1}}$ 只差约 $15\%$–$20\%$。对如此粗糙的球形分子、固定其他分子和平均自由程模型来说，这是很好的结果。
+
+> [!note] 动理论的适用范围
+> 平衡态的宏观性质通常不必追踪每个分子的运动；但只要问题涉及输运速率，例如热导、黏滞和扩散，就必须估计分子携带能量、动量或质量穿越某个平面的速率，这正是动理论不可替代的地方。
