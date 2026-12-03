@@ -1,0 +1,686 @@
+{
+ "ticker": "DAL",
+ "name": "Delta Air Lines, Inc.",
+ "cik": 27904,
+ "accn": "0000027904-26-000013",
+ "filed": "2026-02-11",
+ "doc": "dal-20251231.htm",
+ "source": "https://www.sec.gov/Archives/edgar/data/27904/000002790426000013/",
+ "statements": {
+  "is": {
+   "title": "Consolidated Statements of Operations - USD ($) $ in Millions",
+   "short": "Consolidated Statements of Operations",
+   "rfile": "R5.htm",
+   "header": [
+    "",
+    "Dec. 31, 2025",
+    "Dec. 31, 2024",
+    "Dec. 31, 2023"
+   ],
+   "rows": [
+    [
+     "Operating Revenue:",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Total operating revenue",
+     "$ 63,364",
+     "$ 61,643",
+     "$ 58,048"
+    ],
+    [
+     "Operating Expense:",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Salaries and related costs",
+     "17,520",
+     "16,161",
+     "14,607"
+    ],
+    [
+     "Aircraft fuel and related taxes",
+     "9,819",
+     "10,566",
+     "11,069"
+    ],
+    [
+     "Ancillary businesses and refinery",
+     "5,987",
+     "5,416",
+     "4,172"
+    ],
+    [
+     "Contracted services",
+     "4,617",
+     "4,228",
+     "4,041"
+    ],
+    [
+     "Landing fees and other rents",
+     "3,564",
+     "3,150",
+     "2,563"
+    ],
+    [
+     "Regional carrier expense",
+     "2,553",
+     "2,328",
+     "2,200"
+    ],
+    [
+     "Passenger commissions and other selling expenses",
+     "2,485",
+     "2,485",
+     "2,334"
+    ],
+    [
+     "Depreciation and amortization",
+     "2,443",
+     "2,513",
+     "2,341"
+    ],
+    [
+     "Aircraft maintenance materials and outside repairs",
+     "2,432",
+     "2,616",
+     "2,432"
+    ],
+    [
+     "Passenger service",
+     "1,855",
+     "1,788",
+     "1,750"
+    ],
+    [
+     "Profit sharing",
+     "1,337",
+     "1,389",
+     "1,383"
+    ],
+    [
+     "Aircraft rent",
+     "542",
+     "548",
+     "532"
+    ],
+    [
+     "Pilot agreement and related expenses",
+     "0",
+     "0",
+     "864"
+    ],
+    [
+     "Other",
+     "2,388",
+     "2,460",
+     "2,239"
+    ],
+    [
+     "Total operating expense",
+     "57,542",
+     "55,648",
+     "52,527"
+    ],
+    [
+     "Operating Income",
+     "5,822",
+     "5,995",
+     "5,521"
+    ],
+    [
+     "Non-Operating Income/(Expense):",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Interest expense, net",
+     "(679)",
+     "(747)",
+     "(834)"
+    ],
+    [
+     "Gain/(loss) on investments, net",
+     "1,212",
+     "(319)",
+     "1,263"
+    ],
+    [
+     "Loss on extinguishment of debt",
+     "(26)",
+     "(39)",
+     "(63)"
+    ],
+    [
+     "Miscellaneous, net",
+     "(144)",
+     "(232)",
+     "(279)"
+    ],
+    [
+     "Total non-operating income/(expense), net",
+     "363",
+     "(1,337)",
+     "87"
+    ],
+    [
+     "Income Before Income Taxes",
+     "6,185",
+     "4,658",
+     "5,608"
+    ],
+    [
+     "Income Tax Provision",
+     "(1,180)",
+     "(1,201)",
+     "(999)"
+    ],
+    [
+     "Net Income",
+     "$ 5,005",
+     "$ 3,457",
+     "$ 4,609"
+    ],
+    [
+     "Basic Earnings Per Share (USD per share)",
+     "$ 7.72",
+     "$ 5.39",
+     "$ 7.21"
+    ],
+    [
+     "Diluted Earnings Per Share (USD per share)",
+     "$ 7.66",
+     "$ 5.33",
+     "$ 7.17"
+    ],
+    [
+     "Passenger",
+     "$ 51,768",
+     "$ 50,894",
+     "$ 48,909"
+    ],
+    [
+     "Cargo",
+     "900",
+     "822",
+     "723"
+    ],
+    [
+     "Other",
+     "$ 10,696",
+     "$ 9,927",
+     "$ 8,416"
+    ]
+   ]
+  },
+  "bs": {
+   "title": "Consolidated Balance Sheets - USD ($) $ in Millions",
+   "short": "Consolidated Balance Sheets",
+   "rfile": "R3.htm",
+   "header": [
+    "Consolidated Balance Sheets - USD ($) $ in Millions",
+    "Dec. 31, 2025",
+    "Dec. 31, 2024"
+   ],
+   "rows": [
+    [
+     "Current Assets:",
+     "",
+     ""
+    ],
+    [
+     "Cash and cash equivalents",
+     "$ 4,310",
+     "$ 3,069"
+    ],
+    [
+     "Accounts receivable, net of an allowance for uncollectible accounts of $13 and $18",
+     "2,850",
+     "3,224"
+    ],
+    [
+     "Fuel, expendable parts and supplies inventories, net of an allowance for obsolescence of $124 and $120",
+     "1,601",
+     "1,428"
+    ],
+    [
+     "Prepaid expenses and other",
+     "2,207",
+     "2,123"
+    ],
+    [
+     "Total current assets",
+     "10,968",
+     "9,844"
+    ],
+    [
+     "Noncurrent Assets:",
+     "",
+     ""
+    ],
+    [
+     "Property and equipment, net of accumulated depreciation and amortization of $24,719 and $23,228",
+     "39,743",
+     "37,595"
+    ],
+    [
+     "Operating lease right-of-use assets",
+     "6,244",
+     "6,644"
+    ],
+    [
+     "Goodwill",
+     "9,753",
+     "9,753"
+    ],
+    [
+     "Identifiable intangibles, net of accumulated amortization of $928 and $919",
+     "5,966",
+     "5,975"
+    ],
+    [
+     "Equity investments",
+     "4,222",
+     "2,846"
+    ],
+    [
+     "Other noncurrent assets",
+     "4,421",
+     "2,715"
+    ],
+    [
+     "Total noncurrent assets",
+     "70,349",
+     "65,528"
+    ],
+    [
+     "Total assets",
+     "81,317",
+     "75,372"
+    ],
+    [
+     "Current Liabilities:",
+     "",
+     ""
+    ],
+    [
+     "Current maturities of debt and finance leases",
+     "1,605",
+     "2,175"
+    ],
+    [
+     "Current maturities of operating leases",
+     "809",
+     "763"
+    ],
+    [
+     "Accounts payable",
+     "5,226",
+     "4,650"
+    ],
+    [
+     "Accrued salaries and related benefits",
+     "4,906",
+     "4,762"
+    ],
+    [
+     "Fuel card obligation",
+     "1,100",
+     "1,100"
+    ],
+    [
+     "Other accrued liabilities",
+     "1,945",
+     "1,812"
+    ],
+    [
+     "Total current liabilities",
+     "27,624",
+     "26,670"
+    ],
+    [
+     "Noncurrent Liabilities:",
+     "",
+     ""
+    ],
+    [
+     "Debt and finance leases",
+     "12,507",
+     "14,019"
+    ],
+    [
+     "Noncurrent operating leases",
+     "5,353",
+     "5,814"
+    ],
+    [
+     "Pension, postretirement and related benefits",
+     "3,156",
+     "3,144"
+    ],
+    [
+     "Deferred income taxes, net",
+     "3,444",
+     "2,176"
+    ],
+    [
+     "Other noncurrent liabilities",
+     "3,994",
+     "3,744"
+    ],
+    [
+     "Total noncurrent liabilities",
+     "32,840",
+     "33,409"
+    ],
+    [
+     "Commitments and Contingencies",
+     "0",
+     "0"
+    ],
+    [
+     "Additional paid-in capital",
+     "11,883",
+     "11,740"
+    ],
+    [
+     "Retained earnings",
+     "13,343",
+     "8,783"
+    ],
+    [
+     "Accumulated other comprehensive loss",
+     "(4,135)",
+     "(4,979)"
+    ],
+    [
+     "Treasury stock, at cost, 6,498,109 and 8,098,971 shares",
+     "(238)",
+     "(251)"
+    ],
+    [
+     "Total stockholders' equity",
+     "20,853",
+     "15,293"
+    ],
+    [
+     "Total liabilities and stockholders' equity",
+     "81,317",
+     "75,372"
+    ],
+    [
+     "Air traffic liability",
+     "7,157",
+     "7,094"
+    ],
+    [
+     "Loyalty program deferred revenue",
+     "4,876",
+     "4,314"
+    ],
+    [
+     "Noncurrent Liabilities:",
+     "",
+     ""
+    ],
+    [
+     "Loyalty program deferred revenue",
+     "$ 4,386",
+     "$ 4,512"
+    ]
+   ]
+  },
+  "cf": {
+   "title": "Consolidated Statements of Cash Flows - USD ($) $ in Millions",
+   "short": "Consolidated Statements of Cash Flows",
+   "rfile": "R7.htm",
+   "header": [
+    "",
+    "Dec. 31, 2025",
+    "Dec. 31, 2024",
+    "Dec. 31, 2023"
+   ],
+   "rows": [
+    [
+     "Cash Flows From Operating Activities:",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Net income",
+     "$ 5,005",
+     "$ 3,457",
+     "$ 4,609"
+    ],
+    [
+     "Adjustments to reconcile net income to net cash provided by operating activities:",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Depreciation and amortization",
+     "2,443",
+     "2,513",
+     "2,341"
+    ],
+    [
+     "Deferred income taxes",
+     "1,109",
+     "1,155",
+     "980"
+    ],
+    [
+     "(Gain)/loss on fair value investments",
+     "(1,209)",
+     "323",
+     "(1,283)"
+    ],
+    [
+     "Pension, postretirement and postemployment payments greater than expense",
+     "(210)",
+     "(296)",
+     "(121)"
+    ],
+    [
+     "Changes in certain assets and liabilities:",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Receivables",
+     "432",
+     "(126)",
+     "(7)"
+    ],
+    [
+     "Prepaids and other current assets",
+     "(183)",
+     "(241)",
+     "137"
+    ],
+    [
+     "Profit sharing",
+     "(53)",
+     "6",
+     "821"
+    ],
+    [
+     "Other payables, deferred revenue and accrued liabilities",
+     "842",
+     "614",
+     "(285)"
+    ],
+    [
+     "Other, net",
+     "(332)",
+     "163",
+     "(50)"
+    ],
+    [
+     "Net cash provided by operating activities",
+     "8,342",
+     "8,025",
+     "6,464"
+    ],
+    [
+     "Property and equipment additions:",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Flight equipment, including advance payments",
+     "(3,521)",
+     "(3,914)",
+     "(3,645)"
+    ],
+    [
+     "Ground property and equipment, including technology",
+     "(978)",
+     "(1,226)",
+     "(1,678)"
+    ],
+    [
+     "Purchase of equity investments",
+     "(276)",
+     "0",
+     "(152)"
+    ],
+    [
+     "Purchase of short-term investments",
+     "0",
+     "0",
+     "(2,312)"
+    ],
+    [
+     "Redemption of short-term investments",
+     "0",
+     "1,137",
+     "4,547"
+    ],
+    [
+     "Other, net",
+     "589",
+     "264",
+     "92"
+    ],
+    [
+     "Net cash used in investing activities",
+     "(4,186)",
+     "(3,739)",
+     "(3,148)"
+    ],
+    [
+     "Cash Flows From Financing Activities:",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Proceeds from long-term obligations",
+     "2,215",
+     "0",
+     "878"
+    ],
+    [
+     "Payments on debt and finance lease obligations",
+     "(4,827)",
+     "(3,953)",
+     "(4,071)"
+    ],
+    [
+     "Cash dividends",
+     "(440)",
+     "(321)",
+     "(128)"
+    ],
+    [
+     "Other, net",
+     "(24)",
+     "14",
+     "(73)"
+    ],
+    [
+     "Net cash used in financing activities",
+     "(3,076)",
+     "(4,260)",
+     "(3,394)"
+    ],
+    [
+     "Net Increase/(Decrease) in Cash, Cash Equivalents and Restricted Cash",
+     "1,080",
+     "26",
+     "(78)"
+    ],
+    [
+     "Cash, cash equivalents and restricted cash at beginning of period",
+     "3,421",
+     "3,395",
+     "3,473"
+    ],
+    [
+     "Cash, cash equivalents and restricted cash at end of period",
+     "4,501",
+     "3,421",
+     "3,395"
+    ],
+    [
+     "Supplemental Disclosure of Cash Paid for Interest",
+     "850",
+     "1,001",
+     "1,164"
+    ],
+    [
+     "Non-Cash Transactions:",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Right-of-use assets acquired or modified under operating leases",
+     "375",
+     "327",
+     "661"
+    ],
+    [
+     "Flight and ground equipment acquired or modified under finance leases",
+     "184",
+     "(17)",
+     "31"
+    ],
+    [
+     "Operating leases converted to finance leases",
+     "312",
+     "25",
+     "84"
+    ],
+    [
+     "Debt agreements modified",
+     "371",
+     "0",
+     "0"
+    ],
+    [
+     "Air traffic liability",
+     "63",
+     "50",
+     "(1,216)"
+    ],
+    [
+     "Loyalty program deferred revenue",
+     "$ 435",
+     "$ 407",
+     "$ 538"
+    ]
+   ]
+  }
+ }
+}

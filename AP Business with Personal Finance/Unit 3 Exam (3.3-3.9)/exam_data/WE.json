@@ -1,0 +1,688 @@
+{
+ "ticker": "WE",
+ "name": "WeWork Inc.",
+ "cik": 1813756,
+ "accn": "0001813756-23-000016",
+ "filed": "2023-03-29",
+ "doc": "we-20221231.htm",
+ "source": "https://www.sec.gov/Archives/edgar/data/1813756/000181375623000016/",
+ "statements": {
+  "is": {
+   "title": "CONSOLIDATED STATEMENTS OF OPERATIONS - USD ($) $ in Millions",
+   "short": "CONSOLIDATED STATEMENTS OF OPERATIONS",
+   "rfile": "R5.htm",
+   "header": [
+    "",
+    "",
+    "Dec. 31, 2022",
+    "Dec. 31, 2020"
+   ],
+   "rows": [
+    [
+     "Income Statement",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Revenue",
+     "$ 3,245",
+     "$ 2,570",
+     "$ 3,416"
+    ],
+    [
+     "Expenses:",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Location operating expenses—cost of revenue (exclusive of depreciation and amortization of $602, $672 and $715 for the years ended December 31, 2022, 2021 and 2020, respectively, shown separately below)",
+     "2,914",
+     "3,085",
+     "3,543"
+    ],
+    [
+     "Pre-opening location expenses",
+     "121",
+     "159",
+     "273"
+    ],
+    [
+     "Selling, general and administrative expenses",
+     "735",
+     "1,011",
+     "1,605"
+    ],
+    [
+     "Restructuring and other related (gains) costs",
+     "(200)",
+     "434",
+     "207"
+    ],
+    [
+     "Impairment expense/(gain on sale) of goodwill, intangibles and other assets",
+     "625",
+     "870",
+     "1,356"
+    ],
+    [
+     "Depreciation and amortization",
+     "641",
+     "709",
+     "779"
+    ],
+    [
+     "Total expenses",
+     "4,836",
+     "6,268",
+     "7,763"
+    ],
+    [
+     "Loss from operations",
+     "(1,591)",
+     "(3,698)",
+     "(4,347)"
+    ],
+    [
+     "Interest and other income (expenses), net:",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Income (loss) from equity method and other investments",
+     "(17)",
+     "(18)",
+     "(45)"
+    ],
+    [
+     "Interest expense",
+     "(516)",
+     "(455)",
+     "(331)"
+    ],
+    [
+     "Interest income",
+     "9",
+     "19",
+     "17"
+    ],
+    [
+     "Foreign currency gain (loss)",
+     "(185)",
+     "(134)",
+     "149"
+    ],
+    [
+     "Gain (loss) from change in fair value of warrant liabilities",
+     "11",
+     "(343)",
+     "820"
+    ],
+    [
+     "Loss on extinguishment of debt",
+     "0",
+     "0",
+     "(77)"
+    ],
+    [
+     "Total interest and other income (expenses), net",
+     "(698)",
+     "(931)",
+     "533"
+    ],
+    [
+     "Pre-tax loss",
+     "(2,289)",
+     "(4,629)",
+     "(3,814)"
+    ],
+    [
+     "Income tax benefit (provision)",
+     "(6)",
+     "(3)",
+     "(20)"
+    ],
+    [
+     "Net loss",
+     "(2,295)",
+     "(4,632)",
+     "(3,834)"
+    ],
+    [
+     "Net loss attributable to noncontrolling interests:",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Redeemable noncontrolling interests — mezzanine",
+     "54",
+     "139",
+     "676"
+    ],
+    [
+     "Noncontrolling interest — equity",
+     "207",
+     "54",
+     "29"
+    ],
+    [
+     "Net loss attributable to WeWork Inc.",
+     "$ (2,034)",
+     "$ (4,439)",
+     "$ (3,129)"
+    ],
+    [
+     "Net loss per share attributable to Class A and Class B common stockholders (see Note 25):",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Basic (in usd per share)",
+     "$ (2.67)",
+     "$ (18.38)",
+     "$ (22.24)"
+    ],
+    [
+     "Diluted (in usd per share)",
+     "$ (2.67)",
+     "$ (18.38)",
+     "$ (22.24)"
+    ],
+    [
+     "Weighted-average shares used to compute net loss per share attributable to Class A and Class B common stockholders, basic (in shares)",
+     "761,845,605",
+     "263,584,930",
+     "140,680,131"
+    ],
+    [
+     "Weighted-average shares used to compute net loss per share attributable to Class A and Class B common stockholders, diluted (in shares)",
+     "761,845,605",
+     "263,584,930",
+     "140,680,131"
+    ]
+   ]
+  },
+  "bs": {
+   "title": "CONSOLIDATED BALANCE SHEETS - USD ($) $ in Millions",
+   "short": "CONSOLIDATED BALANCE SHEETS",
+   "rfile": "R3.htm",
+   "header": [
+    "",
+    "Dec. 31, 2022",
+    "Dec. 31, 2021"
+   ],
+   "rows": [
+    [
+     "Current assets:",
+     "",
+     ""
+    ],
+    [
+     "Cash and cash equivalents",
+     "$ 287",
+     "$ 924"
+    ],
+    [
+     "Accounts receivable and accrued revenue, net of allowance",
+     "109",
+     "130"
+    ],
+    [
+     "Prepaid expenses",
+     "138",
+     "180"
+    ],
+    [
+     "Other current assets",
+     "155",
+     "238"
+    ],
+    [
+     "Total current assets",
+     "689",
+     "1,472"
+    ],
+    [
+     "Total property and equipment",
+     "4,391",
+     "5,374"
+    ],
+    [
+     "Lease right-of-use assets, net",
+     "11,243",
+     "13,052"
+    ],
+    [
+     "Equity method and other investments",
+     "63",
+     "200"
+    ],
+    [
+     "Goodwill and intangible assets, net",
+     "737",
+     "734"
+    ],
+    [
+     "Other assets",
+     "740",
+     "924"
+    ],
+    [
+     "Total assets",
+     "17,863",
+     "21,756"
+    ],
+    [
+     "Current liabilities:",
+     "",
+     ""
+    ],
+    [
+     "Accounts payable and accrued expenses",
+     "526",
+     "621"
+    ],
+    [
+     "Members’ service retainers",
+     "445",
+     "421"
+    ],
+    [
+     "Deferred revenue",
+     "151",
+     "120"
+    ],
+    [
+     "Current lease obligations",
+     "936",
+     "893"
+    ],
+    [
+     "Other current liabilities",
+     "172",
+     "78"
+    ],
+    [
+     "Total current liabilities",
+     "2,230",
+     "2,133"
+    ],
+    [
+     "Long-term lease obligations",
+     "15,598",
+     "17,926"
+    ],
+    [
+     "5.00% Senior Notes",
+     "2,200",
+     "2,200"
+    ],
+    [
+     "Warrant liabilities, net",
+     "1",
+     "16"
+    ],
+    [
+     "Long-term debt, net",
+     "1,008",
+     "666"
+    ],
+    [
+     "Other liabilities",
+     "281",
+     "228"
+    ],
+    [
+     "Total liabilities",
+     "21,318",
+     "23,169"
+    ],
+    [
+     "Commitments and contingencies (Note 26)",
+     "",
+     ""
+    ],
+    [
+     "Redeemable noncontrolling interests",
+     "(20)",
+     "36"
+    ],
+    [
+     "WeWork Inc. shareholders' equity (deficit):",
+     "",
+     ""
+    ],
+    [
+     "Preferred stock; par value $0.0001; 100,000,000 shares authorized, zero issued and outstanding as of December 31, 2022 and 2021, respectively",
+     "0",
+     "0"
+    ],
+    [
+     "Treasury stock, at cost; 2,944,212 shares held as of December 31, 2022 and 2021",
+     "(29)",
+     "(29)"
+    ],
+    [
+     "Additional paid-in capital",
+     "12,387",
+     "12,321"
+    ],
+    [
+     "Accumulated other comprehensive income (loss)",
+     "149",
+     "(31)"
+    ],
+    [
+     "Accumulated deficit",
+     "(16,177)",
+     "(14,143)"
+    ],
+    [
+     "Total WeWork Inc. shareholders' deficit",
+     "(3,670)",
+     "(1,882)"
+    ],
+    [
+     "Noncontrolling interests",
+     "235",
+     "433"
+    ],
+    [
+     "Total equity",
+     "(3,435)",
+     "(1,449)"
+    ],
+    [
+     "Total liabilities and equity",
+     "17,863",
+     "21,756"
+    ],
+    [
+     "Common stock Class A; par value $0.0001; 1,500,000,000 shares authorized, 711,106,961 shares issued and 708,162,749 shares outstanding as of December 31, 2022, and 1,500,000,000 shares authorized, 705,016,923 shares issued and 702,072,711 shares outstanding as of December 31, 2021",
+     "0",
+     "0"
+    ],
+    [
+     "Common stock Class C; par value $0.0001; 25,041,666 shares authorized, 19,938,089 shares issued and outstanding as of December 31, 2022 and 2021, respectively",
+     "$ 0",
+     "$ 0"
+    ]
+   ]
+  },
+  "cf": {
+   "title": "CONDENSED CONSOLIDATED STATEMENTS OF CASH FLOWS - USD ($) $ in Millions",
+   "short": "CONDENSED CONSOLIDATED STATEMENTS OF CASH FLOWS",
+   "rfile": "R10.htm",
+   "header": [
+    "",
+    "Dec. 31, 2022",
+    "Dec. 31, 2021",
+    "Dec. 31, 2020"
+   ],
+   "rows": [
+    [
+     "Cash Flows from Operating Activities:",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Net loss",
+     "$ (2,295)",
+     "$ (4,632)",
+     "$ (3,834)"
+    ],
+    [
+     "Adjustments to reconcile net loss to net cash from operating activities:",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Depreciation and amortization",
+     "641",
+     "709",
+     "779"
+    ],
+    [
+     "Impairment charges",
+     "625",
+     "870",
+     "1,359"
+    ],
+    [
+     "Stock-based compensation expense",
+     "49",
+     "214",
+     "63"
+    ],
+    [
+     "Non-cash interest expense",
+     "259",
+     "210",
+     "172"
+    ],
+    [
+     "Foreign currency (gain) loss",
+     "185",
+     "134",
+     "(149)"
+    ],
+    [
+     "Other non-cash operating expenses",
+     "57",
+     "805",
+     "(622)"
+    ],
+    [
+     "Changes in operating assets and liabilities:",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Operating lease right-of-use assets",
+     "1,265",
+     "1,450",
+     "1,025"
+    ],
+    [
+     "Current and long-term lease obligations",
+     "(1,584)",
+     "(1,607)",
+     "502"
+    ],
+    [
+     "Accounts receivable and accrued revenue",
+     "4",
+     "24",
+     "(33)"
+    ],
+    [
+     "Other assets",
+     "112",
+     "(76)",
+     "(28)"
+    ],
+    [
+     "Accounts payable and accrued expenses",
+     "(90)",
+     "68",
+     "(164)"
+    ],
+    [
+     "Deferred revenue",
+     "36",
+     "(53)",
+     "33"
+    ],
+    [
+     "Other liabilities",
+     "3",
+     "(28)",
+     "40"
+    ],
+    [
+     "Net cash provided by (used in) operating activities",
+     "(733)",
+     "(1,912)",
+     "(857)"
+    ],
+    [
+     "Cash Flows from Investing Activities:",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Purchases of property, equipment and capitalized software",
+     "(338)",
+     "(337)",
+     "(1,464)"
+    ],
+    [
+     "Proceeds from asset divestitures and sale of investments, net of cash divested",
+     "42",
+     "11",
+     "1,173"
+    ],
+    [
+     "Other investing",
+     "2",
+     "(21)",
+     "(153)"
+    ],
+    [
+     "Net cash provided by (used in) investing activities",
+     "(294)",
+     "(347)",
+     "(444)"
+    ],
+    [
+     "Cash Flows from Financing Activities:",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Proceeds from Business Combination and PIPE financing, net of issuance costs paid",
+     "0",
+     "1,209",
+     "0"
+    ],
+    [
+     "Proceeds from unsecured related party debt",
+     "0",
+     "1,000",
+     "1,200"
+    ],
+    [
+     "Proceeds from issuance of debt",
+     "351",
+     "708",
+     "34"
+    ],
+    [
+     "Repayments of debt",
+     "(6)",
+     "(713)",
+     "(813)"
+    ],
+    [
+     "Distribution to noncontrolling interests",
+     "(3)",
+     "0",
+     "(320)"
+    ],
+    [
+     "Issuance of noncontrolling interests",
+     "32",
+     "80",
+     "101"
+    ],
+    [
+     "Additions to members’ service retainers",
+     "427",
+     "450",
+     "382"
+    ],
+    [
+     "Refunds of members’ service retainers",
+     "(370)",
+     "(374)",
+     "(576)"
+    ],
+    [
+     "Other financing",
+     "(34)",
+     "(22)",
+     "(55)"
+    ],
+    [
+     "Net cash provided by (used in) financing activities",
+     "397",
+     "2,338",
+     "(47)"
+    ],
+    [
+     "Effects of exchange rate changes on cash, cash equivalents and restricted cash",
+     "(6)",
+     "2",
+     "1"
+    ],
+    [
+     "Net increase (decrease) in cash, cash equivalents and restricted cash",
+     "(636)",
+     "81",
+     "(1,347)"
+    ],
+    [
+     "Cash, cash equivalents and restricted cash—Beginning of period",
+     "935",
+     "854",
+     "2,201"
+    ],
+    [
+     "Cash, cash equivalents and restricted cash—End of period",
+     "299",
+     "935",
+     "854"
+    ],
+    [
+     "Cash, Cash Equivalents, Restricted Cash and Restricted Cash Equivalents",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Cash and cash equivalents",
+     "287",
+     "924",
+     "800"
+    ],
+    [
+     "Restricted cash (Note 14)",
+     "5",
+     "11",
+     "54"
+    ],
+    [
+     "Cash and cash equivalents held for sale (Note 8)",
+     "7",
+     "0",
+     "0"
+    ],
+    [
+     "Cash, cash equivalents and restricted cash, including cash held for sale",
+     "$ 299",
+     "$ 935",
+     "$ 854"
+    ]
+   ]
+  }
+ }
+}
