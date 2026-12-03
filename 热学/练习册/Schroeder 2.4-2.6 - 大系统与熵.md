@@ -308,9 +308,24 @@ $$2.88\approx\tfrac12\ln(2\pi\cdot 50)=2.87$$
 $$\binom N{N/2}\approx\frac{N^Ne^{-N}\sqrt{2\pi N}}{(N/2)^Ne^{-N}\cdot\pi N}=2^N\sqrt{\frac{2}{\pi N}}$$
 
 (a) $P=\binom{1000}{500}2^{-1000}\approx\sqrt{\dfrac2{\pi\times1000}}=0.0252$——只有 **1/40**。「最概然」远非「必然」。
-(b) 峰附近展开：$\ln\binom Nn\approx\ln\binom N{N/2}-\dfrac{2(n-N/2)^2}{N}$（在 $n=N/2$ 处对 $n$ 的二阶导为 $-4/N$）。于是
+(b) 峰附近展开（推导）：记 $f(n)=\ln\binom Nn=\ln N!-\ln n!-\ln(N-n)!$，套斯特林式 2.16（线性项 $-N+n+(N-n)$ 恰好抵消）：
+
+$$f(n)\approx N\ln N-n\ln n-(N-n)\ln(N-n)$$
+
+$$f'(n)=\ln\frac{N-n}{n}\;\Rightarrow\;f'(N/2)=0\ (\text{峰在中点})，
+\qquad
+f''(n)=-\frac{1}{N-n}-\frac1n\;\Rightarrow\;f''(N/2)=-\frac4N$$
+
+对称性 $\binom Nn=\binom N{N-n}$ 使三次项为零，二阶泰勒即得
+
+$$\ln\binom Nn\approx\ln\binom N{N/2}-\frac{2(n-N/2)^2}{N}$$
+
+指数回去是高斯，$\sigma=\sqrt N/2$——与二项分布方差 $Npq=N/4$（$p=\tfrac12$）自洽。于是
 
 $$P(600)\approx0.0252\times e^{-2(100)^2/1000}=0.0252\,e^{-20}=5.2\times10^{-11}$$
+
+> [!warning] 精度边界：$|n-N/2|\ll N$ 才准
+> 四次项为 $-\tfrac43\,(n-N/2)^4/N^3$；本例 $N=1000,\ n=600$ 时为 $-0.133$，故精确值 $\binom{1000}{600}/2^{1000}=4.63\times10^{-11}$，上式偏高约 12%。量级结论（掉 $10^{10}$ 倍）不变；要严格数值就补四次项或直接算组合数。同一手法即 §2.4 式 2.27 的由来。
 
 (c) 高斯尾部积分（$\sum_{n\ge600}\to\int_{599.5}^{\infty}$）：$P(\ge600)\approx\tfrac12\operatorname{erfc}(4.45)\approx1.6\times10^{-10}$。
 
