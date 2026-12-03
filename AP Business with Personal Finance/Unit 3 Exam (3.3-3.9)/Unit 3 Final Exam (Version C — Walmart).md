@@ -2,7 +2,7 @@
 
 **AP Business with Personal Finance · Unit 3 (CED 3.3–3.9) · 100 points · 90 minutes**
 
-**Name: ______________________　Class: __________　Date: __________**
+**Name: ______________________ Class: __________ Date: __________**
 
 ## Instructions
 
@@ -27,7 +27,7 @@
 ◯ D. The company's marketing department, for advertising decisions
 
 
-**Q2.** Walmart Inc. sells shares to the public, so GAAP requires it to publish financial statements every year. Which statement best describes what GAAP asks of a public company like Walmart Inc.?
+**Q2.** Walmart Inc. is a public company, so its financial reporting falls under GAAP. Which statement best describes what GAAP requires of a public company like Walmart Inc.?
 
 ◯ A. Disclose only positive news; bad news can wait until the next annual report
 
@@ -93,7 +93,7 @@
 ◯ D. Neither reports direct costs; all costs are indirect
 
 
-**Q8.** A founder needs 2 million to expand. Bank loan vs selling 25% of the shares to an investor — which statement is correct?
+**Q8.** A founder needs 2 million in funding to expand. Bank loan vs selling 25% of the shares to an investor — which statement is correct?
 
 ◯ A. The loan must be repaid with interest (interest is a business expense); the investor becomes a part owner who shares future profits and losses
 
@@ -143,7 +143,7 @@
 
 ◯ B. 12.6%
 
-◯ C. 32,178 — the DOLLAR change, not a percentage
+◯ C. 32,178 million (the dollar change)
 
 ◯ D. 4.7%
 
@@ -194,7 +194,7 @@
 
 **Q17.** Which computation correctly **verifies the balance sheet equation** for Walmart Inc. at Jan. 31, 2026 (all in US$ million)?
 
-◯ A. Total liabilities 178,488 + owners' equity 105,887 = 284,375 = total assets 284,668
+◯ A. Total liabilities 178,488 + owners' equity 105,887 = total assets 284,668
 
 ◯ B. Total assets 284,668 − owners' equity 105,887 = total current liabilities 107,469
 
@@ -203,7 +203,7 @@
 ◯ D. Total assets 284,668 + total liabilities 178,488 = owners' equity 463,156
 
 
-**Q18.** Walmart Inc.'s **current ratio** at Jan. 31, 2026 (current assets ÷ current liabilities) is:
+**Q18.** Walmart Inc.'s **current ratio** at Jan. 31, 2026 (total current assets ÷ total current liabilities) is:
 
 ◯ A. (22,595)
 
@@ -236,7 +236,7 @@
 ◯ D. Investing activities; (26,350)
 
 
-**Q21.** Walmart Inc.'s cash flow statement for FY2026: the **net increase/(decrease) in cash** (operating + investing + financing, plus FX effect) was:
+**Q21.** Walmart Inc.'s cash flow statement for FY2026: the **net increase/(decrease) in cash** (operating + investing + financing, plus any FX effect shown on the statement) was:
 
 ◯ A. 15,215
 
@@ -315,15 +315,15 @@ _
 _
 ```
 
-**S2. The balance sheet (10 points).** Use Walmart Inc.'s balance sheet in the Data Booklet
+**S2. The balance sheet (10 points).** Use Walmart Inc.'s balance sheet in the Data Booklet.
 
 (a) Verify the balance sheet equation **A = L + OE** at Jan. 31, 2026 using the actual numbers. (3)
 
-(b) Compute **working capital** (current assets − current liabilities) at both dates. (3)
+(b) Compute **working capital** (total current assets − total current liabilities) at both dates. (3)
 
-(c) Compute the **current ratio** at Jan. 31, 2026. (1)
+(c) Compute the **current ratio** (total current assets ÷ total current liabilities) at Jan. 31, 2026. (1)
 
-(d) In one or two sentences: what does the working-capital position tell a **lender** about Walmart Inc.'s ability to pay its short-term bills? Use your numbers. (3)
+(d) In one or two sentences: what do your working-capital and current-ratio numbers tell a **lender** about Walmart Inc.'s ability to pay its short-term bills? Use your numbers. (3)
 
 ```answer2x
 _
@@ -340,7 +340,7 @@ _
 
 (a) Report the three net cash flows for FY2026: **operating**, **investing**, **financing**. (3)
 
-(b) Show that operating + investing + financing (plus any FX effect) equals the **net increase/(decrease) in cash**, and that the beginning balance plus that change equals the ending balance. (2)
+(b) Show that operating + investing + financing (plus any FX effect shown on the statement) equals the **net increase/(decrease) in cash**, and that the beginning balance plus that change equals the ending balance. (2)
 
 (c) Net income was 22,270 but operating cash flow was 41,565. Name **two lines from the statement** that explain part of the difference, with their values. (3)
 
@@ -356,13 +356,13 @@ _
 _
 ```
 
-**S4. Costs and break-even (10 points).** A café chain modeled on Walmart Inc. plans a new drink bar:
+**S4. Costs and break-even (10 points).** A café chain is planning a new drink bar:
 
 - Selling price **US$ 15.00** per cup; variable cost **US$ 6.00** per cup (milk, cup, syrup); fixed costs **US$ 94,500** per year (rent, base salaries, insurance).
 
-(a) Classify each cost below as **fixed or variable**, and as **direct or indirect** to the drink bar. (3)
+(a) Classify each of the six costs below as **fixed or variable**, and as **direct or indirect** to the drink bar. (3)
 
-- Milk and cups — Rent of the bar — Manager's salary (paid regardless of sales) — Syrup per cup — Head-office accounting fees — Hourly barista wages per cup served
+(i) Milk and cups (ii) Rent of the bar (iii) Manager's salary (paid regardless of sales) (iv) Syrup per cup (v) Head-office accounting fees (vi) Hourly barista wages per cup served
 
 (b) Compute the **break-even number of cups** for the year. (4)
 
@@ -385,7 +385,7 @@ _
 
 > A purchasing manager takes a personal payment from a supplier in exchange for signing a supply contract at inflated prices.
 
-(a) Name the unethical/illegal practice shown, using the correct CED term. (3)
+(a) Name the unethical/illegal practice shown, using the correct term. (3)
 
 (b) Explain in one or two sentences why the practice breaks the rules of honest financial reporting (GAAP / transparency) and say **who is harmed**. (2)
 

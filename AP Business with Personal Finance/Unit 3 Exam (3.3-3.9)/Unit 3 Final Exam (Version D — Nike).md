@@ -2,7 +2,7 @@
 
 **AP Business with Personal Finance · Unit 3 (CED 3.3–3.9) · 100 points · 90 minutes**
 
-**Name: ______________________　Class: __________　Date: __________**
+**Name: ______________________ Class: __________ Date: __________**
 
 ## Instructions
 
@@ -27,7 +27,7 @@
 ◯ D. Internal stakeholders — managers making plans for the next quarter
 
 
-**Q2.** NIKE, Inc. sells shares to the public, so GAAP requires it to publish financial statements every year. Which statement best describes what GAAP asks of a public company like NIKE, Inc.?
+**Q2.** NIKE, Inc. is a public company, so its financial reporting falls under GAAP. Which statement best describes what GAAP requires of a public company like NIKE, Inc.?
 
 ◯ A. Disclose whatever the CEO judges useful; GAAP is only for private companies
 
@@ -93,7 +93,7 @@
 ◯ D. Both report cost of goods sold, because both produce something
 
 
-**Q8.** A founder needs 2 million to expand. Bank loan vs selling 25% of the shares to an investor — which statement is correct?
+**Q8.** A founder needs 2 million in funding to expand. Bank loan vs selling 25% of the shares to an investor — which statement is correct?
 
 ◯ A. The investor's money is a loan in disguise and must be repaid with 8% interest
 
@@ -141,9 +141,9 @@
 
 ◯ A. 0.2%
 
-◯ B. 89 — the DOLLAR change, not a percentage
+◯ B. 89 million (the dollar change)
 
-◯ C. 100.2% — revenue this year as a percentage of last year, not the growth
+◯ C. 100.2% — revenue this year as a percentage of last year
 
 ◯ D. -3.4%
 
@@ -170,7 +170,7 @@
 ◯ D. 6.7%
 
 
-**Q15.** NIKE, Inc.'s **total operating expenses** (indirect costs of running the business, below the gross-profit line) for FY2026 were:
+**Q15.** NIKE, Inc.'s **total operating expenses** (indirect costs of running the business, as opposed to cost of sales) for FY2026 were:
 
 ◯ A. 46,398
 
@@ -196,14 +196,14 @@
 
 ◯ A. Total assets 38,410 − owners' equity 14,865 = total current liabilities 12,547
 
-◯ B. Total liabilities 23,545 + owners' equity 14,865 = 38,410 = total assets 38,410
+◯ B. Total liabilities 23,545 + owners' equity 14,865 = total assets 38,410
 
 ◯ C. Total liabilities 23,366 + owners' equity 14,865 = total assets 38,410
 
 ◯ D. Total assets 38,410 + total liabilities 23,545 = owners' equity 61,955
 
 
-**Q18.** NIKE, Inc.'s **current ratio** at May 31, 2026 (current assets ÷ current liabilities) is:
+**Q18.** NIKE, Inc.'s **current ratio** at May 31, 2026 (total current assets ÷ total current liabilities) is:
 
 ◯ A. 0.51
 
@@ -220,7 +220,7 @@
 
 ◯ B. 38,410
 
-◯ C. 17,994
+◯ C. (14,865)
 
 ◯ D. 61,955
 
@@ -236,7 +236,7 @@
 ◯ D. Financing activities; 99
 
 
-**Q21.** NIKE, Inc.'s cash flow statement for FY2026: the **net increase/(decrease) in cash** (operating + investing + financing, plus FX effect) was:
+**Q21.** NIKE, Inc.'s cash flow statement for FY2026: the **net increase/(decrease) in cash** (operating + investing + financing, plus any FX effect shown on the statement) was:
 
 ◯ A. 2,868
 
@@ -303,7 +303,7 @@
 
 (c) Name the **one expense or income line below gross profit** that moved by the largest amount between the two years, and give its two values. (2)
 
-(d) In one or two sentences: why did **net income** grow -3.4% while revenue grew 0.2%? Support it with one line from the statement. (3)
+(d) In one or two sentences: why did **net income** fall 3.4% while revenue grew 0.2%? Support it with one line from the statement. (3)
 
 ```answer2x
 _
@@ -316,15 +316,15 @@ _
 _
 ```
 
-**S2. The balance sheet (10 points).** Use NIKE, Inc.'s balance sheet in the Data Booklet
+**S2. The balance sheet (10 points).** Use NIKE, Inc.'s balance sheet in the Data Booklet.
 
 (a) Verify the balance sheet equation **A = L + OE** at May 31, 2026 using the actual numbers. (3)
 
-(b) Compute **working capital** (current assets − current liabilities) at both dates. (3)
+(b) Compute **working capital** (total current assets − total current liabilities) at both dates. (3)
 
-(c) Compute the **current ratio** at May 31, 2026. (1)
+(c) Compute the **current ratio** (total current assets ÷ total current liabilities) at May 31, 2026. (1)
 
-(d) In one or two sentences: what does the working-capital position tell a **lender** about NIKE, Inc.'s ability to pay its short-term bills? Use your numbers. (3)
+(d) In one or two sentences: what do your working-capital and current-ratio numbers tell a **lender** about NIKE, Inc.'s ability to pay its short-term bills? Use your numbers. (3)
 
 ```answer2x
 _
@@ -341,7 +341,7 @@ _
 
 (a) Report the three net cash flows for FY2026: **operating**, **investing**, **financing**. (3)
 
-(b) Show that operating + investing + financing (plus any FX effect) equals the **net increase/(decrease) in cash**, and that the beginning balance plus that change equals the ending balance. (2)
+(b) Show that operating + investing + financing (plus any FX effect shown on the statement) equals the **net increase/(decrease) in cash**, and that the beginning balance plus that change equals the ending balance. (2)
 
 (c) Net income was 3,108 but operating cash flow was 2,868. Name **two lines from the statement** that explain part of the difference, with their values. (3)
 
@@ -357,13 +357,13 @@ _
 _
 ```
 
-**S4. Costs and break-even (10 points).** A café chain modeled on NIKE, Inc. plans a new drink bar:
+**S4. Costs and break-even (10 points).** A café chain is planning a new drink bar:
 
 - Selling price **US$ 16.00** per cup; variable cost **US$ 6.40** per cup (milk, cup, syrup); fixed costs **US$ 105,600** per year (rent, base salaries, insurance).
 
-(a) Classify each cost below as **fixed or variable**, and as **direct or indirect** to the drink bar. (3)
+(a) Classify each of the six costs below as **fixed or variable**, and as **direct or indirect** to the drink bar. (3)
 
-- Milk and cups — Rent of the bar — Manager's salary (paid regardless of sales) — Syrup per cup — Head-office accounting fees — Hourly barista wages per cup served
+(i) Milk and cups (ii) Rent of the bar (iii) Manager's salary (paid regardless of sales) (iv) Syrup per cup (v) Head-office accounting fees (vi) Hourly barista wages per cup served
 
 (b) Compute the **break-even number of cups** for the year. (4)
 
@@ -386,7 +386,7 @@ _
 
 > Quarter-end is near and the division will miss its target. The division controller posts sales for goods that have NOT been shipped, and the annual report shows revenue that was never earned.
 
-(a) Name the unethical/illegal practice shown, using the correct CED term. (3)
+(a) Name the unethical/illegal practice shown, using the correct term. (3)
 
 (b) Explain in one or two sentences why the practice breaks the rules of honest financial reporting (GAAP / transparency) and say **who is harmed**. (2)
 

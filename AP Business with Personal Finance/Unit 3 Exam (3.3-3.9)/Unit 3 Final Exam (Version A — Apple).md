@@ -2,7 +2,7 @@
 
 **AP Business with Personal Finance · Unit 3 (CED 3.3–3.9) · 100 points · 90 minutes**
 
-**Name: ______________________　Class: __________　Date: __________**
+**Name: ______________________ Class: __________ Date: __________**
 
 ## Instructions
 
@@ -27,7 +27,7 @@
 ◯ D. External stakeholders — shareholders, investors and lenders
 
 
-**Q2.** Apple Inc. sells shares to the public, so GAAP requires it to publish financial statements every year. Which statement best describes what GAAP asks of a public company like Apple Inc.?
+**Q2.** Apple Inc. is a public company, so its financial reporting falls under GAAP. Which statement best describes what GAAP requires of a public company like Apple Inc.?
 
 ◯ A. Disclose only positive news; bad news can wait until the next annual report
 
@@ -93,7 +93,7 @@
 ◯ D. A shoe manufacturer reports cost of sales; a consulting firm reports cost of goods sold
 
 
-**Q8.** A founder needs 2 million to expand. Bank loan vs selling 25% of the shares to an investor — which statement is correct?
+**Q8.** A founder needs 2 million in funding to expand. Bank loan vs selling 25% of the shares to an investor — which statement is correct?
 
 ◯ A. The loan never has to be repaid if the business struggles; the investor must be repaid first
 
@@ -143,7 +143,7 @@
 
 ◯ B. 13.1%
 
-◯ C. 62,673 — the DOLLAR change, not a percentage
+◯ C. 62,673 million (the dollar change)
 
 ◯ D. 15.1%
 
@@ -170,7 +170,7 @@
 ◯ D. 27.6%
 
 
-**Q15.** Apple Inc.'s **total operating expenses** (indirect costs of running the business, below the gross-profit line) for FY2026 were:
+**Q15.** Apple Inc.'s **total operating expenses** (indirect costs of running the business, as opposed to cost of sales) for FY2026 were:
 
 ◯ A. 75,539
 
@@ -198,12 +198,12 @@
 
 ◯ B. Total assets 404,548 − owners' equity 112,093 = total current liabilities 169,915
 
-◯ C. Total liabilities 292,455 + owners' equity 112,093 = 404,548 = total assets 404,548
+◯ C. Total liabilities 292,455 + owners' equity 112,093 = total assets 404,548
 
 ◯ D. Total assets 404,548 + total liabilities 292,455 = owners' equity 697,003
 
 
-**Q18.** Apple Inc.'s **current ratio** at Sep. 26, 2026 (current assets ÷ current liabilities) is:
+**Q18.** Apple Inc.'s **current ratio** at Sep. 26, 2026 (total current assets ÷ total current liabilities) is:
 
 ◯ A. 3,942
 
@@ -222,7 +222,7 @@
 
 ◯ C. 404,548
 
-◯ D. 135,640
+◯ D. (112,093)
 
 
 **Q20.** Dividends paid, debt repayments and money borrowed are all reported in the same section of Apple Inc.'s cash flow statement. That section — and Apple Inc.'s net cash flow there for FY2026 — is:
@@ -236,7 +236,7 @@
 ◯ D. Financing activities; 371
 
 
-**Q21.** Apple Inc.'s cash flow statement for FY2026: the **net increase/(decrease) in cash** (operating + investing + financing, plus FX effect) was:
+**Q21.** Apple Inc.'s cash flow statement for FY2026: the **net increase/(decrease) in cash** (operating + investing + financing, plus any FX effect shown on the statement) was:
 
 ◯ A. 127,817
 
@@ -316,15 +316,15 @@ _
 _
 ```
 
-**S2. The balance sheet (10 points).** Use Apple Inc.'s balance sheet in the Data Booklet
+**S2. The balance sheet (10 points).** Use Apple Inc.'s balance sheet in the Data Booklet.
 
 (a) Verify the balance sheet equation **A = L + OE** at Sep. 26, 2026 using the actual numbers. (3)
 
-(b) Compute **working capital** (current assets − current liabilities) at both dates. (3)
+(b) Compute **working capital** (total current assets − total current liabilities) at both dates. (3)
 
-(c) Compute the **current ratio** at Sep. 26, 2026. (1)
+(c) Compute the **current ratio** (total current assets ÷ total current liabilities) at Sep. 26, 2026. (1)
 
-(d) In one or two sentences: what does the working-capital position tell a **lender** about Apple Inc.'s ability to pay its short-term bills? Use your numbers. (3)
+(d) In one or two sentences: what do your working-capital and current-ratio numbers tell a **lender** about Apple Inc.'s ability to pay its short-term bills? Use your numbers. (3)
 
 ```answer2x
 _
@@ -341,7 +341,7 @@ _
 
 (a) Report the three net cash flows for FY2026: **operating**, **investing**, **financing**. (3)
 
-(b) Show that operating + investing + financing (plus any FX effect) equals the **net increase/(decrease) in cash**, and that the beginning balance plus that change equals the ending balance. (2)
+(b) Show that operating + investing + financing (plus any FX effect shown on the statement) equals the **net increase/(decrease) in cash**, and that the beginning balance plus that change equals the ending balance. (2)
 
 (c) Net income was 132,175 but operating cash flow was 145,097. Name **two lines from the statement** that explain part of the difference, with their values. (3)
 
@@ -357,13 +357,13 @@ _
 _
 ```
 
-**S4. Costs and break-even (10 points).** A café chain modeled on Apple Inc. plans a new drink bar:
+**S4. Costs and break-even (10 points).** A café chain is planning a new drink bar:
 
 - Selling price **US$ 13.00** per cup; variable cost **US$ 5.20** per cup (milk, cup, syrup); fixed costs **US$ 74,100** per year (rent, base salaries, insurance).
 
-(a) Classify each cost below as **fixed or variable**, and as **direct or indirect** to the drink bar. (3)
+(a) Classify each of the six costs below as **fixed or variable**, and as **direct or indirect** to the drink bar. (3)
 
-- Milk and cups — Rent of the bar — Manager's salary (paid regardless of sales) — Syrup per cup — Head-office accounting fees — Hourly barista wages per cup served
+(i) Milk and cups (ii) Rent of the bar (iii) Manager's salary (paid regardless of sales) (iv) Syrup per cup (v) Head-office accounting fees (vi) Hourly barista wages per cup served
 
 (b) Compute the **break-even number of cups** for the year. (4)
 
@@ -386,7 +386,7 @@ _
 
 > A store cashier has been pocketing cash from weekend sales for months. The books balance because the cashier also writes fake 'discounts' into the register log.
 
-(a) Name the unethical/illegal practice shown, using the correct CED term. (3)
+(a) Name the unethical/illegal practice shown, using the correct term. (3)
 
 (b) Explain in one or two sentences why the practice breaks the rules of honest financial reporting (GAAP / transparency) and say **who is harmed**. (2)
 

@@ -2,7 +2,7 @@
 
 **AP Business with Personal Finance · Unit 3 (CED 3.3–3.9) · 100 points · 90 minutes**
 
-**Name: ______________________　Class: __________　Date: __________**
+**Name: ______________________ Class: __________ Date: __________**
 
 ## Instructions
 
@@ -27,7 +27,7 @@
 ◯ D. The company's marketing department, for advertising decisions
 
 
-**Q2.** Inner Mongolia Yili Industrial Group Co., Ltd. sells shares to the public, so GAAP requires it to publish financial statements every year. Which statement best describes what GAAP asks of a public company like Inner Mongolia Yili Industrial Group Co., Ltd.?
+**Q2.** Inner Mongolia Yili Industrial Group Co., Ltd. is a public company, so its financial reporting falls under GAAP. Which statement best describes what GAAP requires of a public company like Inner Mongolia Yili Industrial Group Co., Ltd.?
 
 ◯ A. Disclose consistently all positive AND negative financial information for each reporting period
 
@@ -93,7 +93,7 @@
 ◯ D. A shoe manufacturer reports **cost of goods sold**; a consulting firm reports **cost of sales** (direct labor)
 
 
-**Q8.** A founder needs 2 million to expand. Bank loan vs selling 25% of the shares to an investor — which statement is correct?
+**Q8.** A founder needs 2 million in funding to expand. Bank loan vs selling 25% of the shares to an investor — which statement is correct?
 
 ◯ A. The investor's money is a loan in disguise and must be repaid with 8% interest
 
@@ -139,9 +139,9 @@
 
 **Q12.** Inner Mongolia Yili Industrial Group Co., Ltd.'s revenue grew from 115,393 (FY2024) to 115,636 (FY2025). The **percentage growth** is closest to:
 
-◯ A. 100.2% — revenue this year as a percentage of last year, not the growth
+◯ A. 100.2% — revenue this year as a percentage of last year
 
-◯ B. 243 — the DOLLAR change, not a percentage
+◯ B. 243 million (the dollar change)
 
 ◯ C. 36.0%
 
@@ -170,7 +170,7 @@
 ◯ D. 1.0%
 
 
-**Q15.** Inner Mongolia Yili Industrial Group Co., Ltd.'s **selling expenses（销售费用）** for FY2025 — an operating expense, not cost of sales — were:
+**Q15.** Inner Mongolia Yili Industrial Group Co., Ltd.'s **selling expenses** for FY2025 — an operating expense, not cost of sales — were:
 
 ◯ A. 21,545
 
@@ -181,7 +181,7 @@
 ◯ D. 75,654
 
 
-**Q16.** At Dec 31, 2025, Inner Mongolia Yili Industrial Group Co., Ltd.'s **working capital** (total current assets − total current liabilities) was:
+**Q16.** At Dec. 31, 2025, Inner Mongolia Yili Industrial Group Co., Ltd.'s **working capital** (total current assets − total current liabilities) was:
 
 ◯ A. 157,423
 
@@ -192,7 +192,7 @@
 ◯ D. (23,305)
 
 
-**Q17.** Which computation correctly **verifies the balance sheet equation** for Inner Mongolia Yili Industrial Group Co., Ltd. at Dec 31, 2025 (all in CNY million)?
+**Q17.** Which computation correctly **verifies the balance sheet equation** for Inner Mongolia Yili Industrial Group Co., Ltd. at Dec. 31, 2025 (all in CNY million)?
 
 ◯ A. Total liabilities 96,710 + owners' equity 58,544 = total assets 152,098
 
@@ -200,10 +200,10 @@
 
 ◯ C. Total assets 152,098 + total liabilities 93,554 = owners' equity 245,653
 
-◯ D. Total liabilities 93,554 + owners' equity 58,544 = 152,098 = total assets 152,098
+◯ D. Total liabilities 93,554 + owners' equity 58,544 = total assets 152,098
 
 
-**Q18.** Inner Mongolia Yili Industrial Group Co., Ltd.'s **current ratio** at Dec 31, 2025 (current assets ÷ current liabilities) is:
+**Q18.** Inner Mongolia Yili Industrial Group Co., Ltd.'s **current ratio** at Dec. 31, 2025 (total current assets ÷ total current liabilities) is:
 
 ◯ A. 0.73
 
@@ -214,11 +214,11 @@
 ◯ D. (24,683)
 
 
-**Q19.** Inner Mongolia Yili Industrial Group Co., Ltd.'s **owners' equity (net worth of the business)** at Dec 31, 2025 equals:
+**Q19.** Inner Mongolia Yili Industrial Group Co., Ltd.'s **owners' equity (net worth of the business)** at Dec. 31, 2025 equals:
 
 ◯ A. 245,653
 
-◯ B. 70,845
+◯ B. (58,544)
 
 ◯ C. 58,544
 
@@ -236,7 +236,7 @@
 ◯ D. Financing activities; (6,869)
 
 
-**Q21.** Inner Mongolia Yili Industrial Group Co., Ltd.'s cash flow statement for FY2025: the **net increase/(decrease) in cash** (operating + investing + financing, plus FX effect) was:
+**Q21.** Inner Mongolia Yili Industrial Group Co., Ltd.'s cash flow statement for FY2025: the **net increase/(decrease) in cash** (operating + investing + financing, plus any FX effect shown on the statement) was:
 
 ◯ A. 14,344
 
@@ -316,15 +316,15 @@ _
 _
 ```
 
-**S2. The balance sheet (10 points).** Use Inner Mongolia Yili Industrial Group Co., Ltd.'s balance sheet in the Data Booklet
+**S2. The balance sheet (10 points).** Use Inner Mongolia Yili Industrial Group Co., Ltd.'s balance sheet in the Data Booklet.
 
-(a) Verify the balance sheet equation **A = L + OE** at Dec 31, 2025 using the actual numbers. (3)
+(a) Verify the balance sheet equation **A = L + OE** at Dec. 31, 2025 using the actual numbers. (3)
 
-(b) Compute **working capital** (current assets − current liabilities) at both dates. (3)
+(b) Compute **working capital** (total current assets − total current liabilities) at both dates. (3)
 
-(c) Compute the **current ratio** at Dec 31, 2025. (1)
+(c) Compute the **current ratio** (total current assets ÷ total current liabilities) at Dec. 31, 2025. (1)
 
-(d) In one or two sentences: what does the working-capital position tell a **lender** about Inner Mongolia Yili Industrial Group Co., Ltd.'s ability to pay its short-term bills? Use your numbers. (3)
+(d) In one or two sentences: what do your working-capital and current-ratio numbers tell a **lender** about Inner Mongolia Yili Industrial Group Co., Ltd.'s ability to pay its short-term bills? Use your numbers. (3)
 
 ```answer2x
 _
@@ -357,13 +357,13 @@ _
 _
 ```
 
-**S4. Costs and break-even (10 points).** A café chain modeled on Inner Mongolia Yili Industrial Group Co., Ltd. plans a new drink bar:
+**S4. Costs and break-even (10 points).** A café chain is planning a new drink bar:
 
 - Selling price **CNY 18.00** per cup; variable cost **CNY 7.20** per cup (milk, cup, syrup); fixed costs **CNY 129,600** per year (rent, base salaries, insurance).
 
-(a) Classify each cost below as **fixed or variable**, and as **direct or indirect** to the drink bar. (3)
+(a) Classify each of the six costs below as **fixed or variable**, and as **direct or indirect** to the drink bar. (3)
 
-- Milk and cups — Rent of the bar — Manager's salary (paid regardless of sales) — Syrup per cup — Head-office accounting fees — Hourly barista wages per cup served
+(i) Milk and cups (ii) Rent of the bar (iii) Manager's salary (paid regardless of sales) (iv) Syrup per cup (v) Head-office accounting fees (vi) Hourly barista wages per cup served
 
 (b) Compute the **break-even number of cups** for the year. (4)
 
@@ -386,7 +386,7 @@ _
 
 > To keep the year-end report clean, management parks a large loan in an affiliate company's books so it never appears on the company's own balance sheet, and tells investors the debt is lower than it is.
 
-(a) Name the unethical/illegal practice shown, using the correct CED term. (3)
+(a) Name the unethical/illegal practice shown, using the correct term. (3)
 
 (b) Explain in one or two sentences why the practice breaks the rules of honest financial reporting (GAAP / transparency) and say **who is harmed**. (2)
 
@@ -399,95 +399,95 @@ _
 
 <div class="page-break"></div>
 
-# DATA BOOKLET — Inner Mongolia Yili Industrial Group Co., Ltd. (伊利集团, SH 600887) — Data Booklet
+# DATA BOOKLET — Inner Mongolia Yili Industrial Group Co., Ltd. (SH 600887) — Data Booklet
 
-*All figures as reported, in CNY million（人民币百万元）. Two most recent periods.*
+*All figures as reported, in CNY million. Two most recent periods.*
 
-*Consolidated statements (合并报表), translated from the Chinese original. Pages 78-79 (BS), 82-83 (IS), 85-86 (CF) of the FY2025 annual report.*
+*Consolidated statements, translated from the Chinese original. Pages 78-79 (BS), 82-83 (IS), 85-86 (CF) of the FY2025 annual report.*
 
-## CONSOLIDATED INCOME STATEMENT（合并利润表）
-*FY2025 (year ended Dec 31, 2025) · prior: FY2024 (year ended Dec 31, 2024)*
-
-| Item | FY2025 | FY2024 |
-|---|---|---|
-| Total operating revenue（营业总收入） | 115,931 | 115,780 |
-| Operating revenue（营业收入） | 115,636 | 115,393 |
-| Cost of sales（营业成本） | 75,654 | 76,299 |
-| Taxes and surcharges（税金及附加） | 672 | 733 |
-| Selling expenses（销售费用） | 21,545 | 21,982 |
-| Administrative expenses（管理费用） | 4,696 | 4,465 |
-| R&D expenses（研发费用） | 915 | 870 |
-| Financial expenses (interest expense 1,366.4)（财务费用（其中利息费用 1,366.4）） | (691) | (592) |
-| Investment income（投资收益） | 147 | 2,417 |
-| Impairment loss on assets（资产减值损失） | (730) | (4,676) |
-| Operating profit（营业利润） | 13,528 | 10,182 |
-| Total profit (pre-tax)（利润总额） | 12,994 | 10,127 |
-| Income tax expense（所得税费用） | 1,480 | 1,663 |
-| Net profit（净利润） | 11,514 | 8,464 |
-| Net profit attributable to shareholders of the parent（归属于母公司股东的净利润） | 11,565 | 8,453 |
-
-## CONSOLIDATED BALANCE SHEET（合并资产负债表）
-*Dec 31, 2025 · prior: Dec 31, 2024*
+## CONSOLIDATED INCOME STATEMENT
+*FY2025 (year ended Dec. 31, 2025) · prior: FY2024 (year ended Dec. 31, 2024)*
 
 | Item | FY2025 | FY2024 |
 |---|---|---|
-| Cash and cash equivalents（货币资金） | 19,495 | 25,404 |
-| Accounts receivable（应收账款） | 2,987 | 2,878 |
-| Inventories（存货） | 10,823 | 10,745 |
-| Non-current assets due within one year（一年内到期的非流动资产） | 13,695 | 8,907 |
-| Other current assets（其他流动资产） | 17,842 | 17,126 |
-| Total current assets（流动资产合计） | 66,370 | 66,619 |
-| Fixed assets（固定资产） | 34,386 | 34,618 |
-| Construction in progress（在建工程） | 1,357 | 2,955 |
-| Intangible assets（无形资产） | 4,755 | 4,780 |
-| Goodwill（商誉） | 2,182 | 2,337 |
-| Other non-current assets（其他非流动资产） | 28,747 | 29,259 |
-| Total non-current assets（非流动资产合计） | 85,729 | 87,099 |
-| Total assets（资产总计） | 152,098 | 153,718 |
-| Short-term borrowings（短期借款） | 45,631 | 36,355 |
-| Accounts payable（应付账款） | 11,479 | 12,313 |
-| Contract liabilities (advances from customers)（合同负债） | 10,564 | 12,073 |
-| Employee benefits payable（应付职工薪酬） | 3,730 | 3,777 |
-| Non-current liabilities due within one year（一年内到期的非流动负债） | 4,415 | 9,230 |
-| Other current liabilities（其他流动负债） | 10,446 | 11,429 |
-| Total current liabilities（流动负债合计） | 91,053 | 89,924 |
-| Long-term borrowings（长期借款） | 472 | 4,686 |
-| Lease liabilities（租赁负债） | 288 | 263 |
-| Total non-current liabilities（非流动负债合计） | 2,501 | 6,786 |
-| Total liabilities（负债合计） | 93,554 | 96,710 |
-| Share capital（实收资本（股本）） | 6,325 | 6,366 |
-| Capital reserve（资本公积） | 12,262 | 13,212 |
-| Surplus reserve（盈余公积） | 3,200 | 3,200 |
-| Retained profits（未分配利润） | 33,041 | 32,229 |
-| Equity attributable to owners of the parent（归属于母公司所有者权益合计） | 54,656 | 53,180 |
-| Minority interests（少数股东权益） | 3,889 | 3,828 |
-| Total owners' equity（所有者权益合计） | 58,544 | 57,008 |
-| Total liabilities and owners' equity（负债和所有者权益总计） | 152,098 | 153,718 |
+| Total operating revenue | 115,931 | 115,780 |
+| Operating revenue | 115,636 | 115,393 |
+| Cost of sales | 75,654 | 76,299 |
+| Taxes and surcharges | 672 | 733 |
+| Selling expenses | 21,545 | 21,982 |
+| Administrative expenses | 4,696 | 4,465 |
+| R&D expenses | 915 | 870 |
+| Financial expenses (interest expense 1,366.4) | (691) | (592) |
+| Investment income | 147 | 2,417 |
+| Impairment loss on assets | (730) | (4,676) |
+| Operating profit | 13,528 | 10,182 |
+| Total profit (pre-tax) | 12,994 | 10,127 |
+| Income tax expense | 1,480 | 1,663 |
+| Net profit | 11,514 | 8,464 |
+| Net profit attributable to shareholders of the parent | 11,565 | 8,453 |
 
-## CONSOLIDATED STATEMENT OF CASH FLOWS（合并现金流量表）
+## CONSOLIDATED BALANCE SHEET
+*Dec. 31, 2025 · prior: Dec. 31, 2024*
+
+| Item | FY2025 | FY2024 |
+|---|---|---|
+| Cash and cash equivalents | 19,495 | 25,404 |
+| Accounts receivable | 2,987 | 2,878 |
+| Inventories | 10,823 | 10,745 |
+| Non-current assets due within one year | 13,695 | 8,907 |
+| Other current assets | 17,842 | 17,126 |
+| Total current assets | 66,370 | 66,619 |
+| Fixed assets | 34,386 | 34,618 |
+| Construction in progress | 1,357 | 2,955 |
+| Intangible assets | 4,755 | 4,780 |
+| Goodwill | 2,182 | 2,337 |
+| Other non-current assets | 28,747 | 29,259 |
+| Total non-current assets | 85,729 | 87,099 |
+| Total assets | 152,098 | 153,718 |
+| Short-term borrowings | 45,631 | 36,355 |
+| Accounts payable | 11,479 | 12,313 |
+| Contract liabilities (advances from customers) | 10,564 | 12,073 |
+| Employee benefits payable | 3,730 | 3,777 |
+| Non-current liabilities due within one year | 4,415 | 9,230 |
+| Other current liabilities | 10,446 | 11,429 |
+| Total current liabilities | 91,053 | 89,924 |
+| Long-term borrowings | 472 | 4,686 |
+| Lease liabilities | 288 | 263 |
+| Total non-current liabilities | 2,501 | 6,786 |
+| Total liabilities | 93,554 | 96,710 |
+| Share capital | 6,325 | 6,366 |
+| Capital reserve | 12,262 | 13,212 |
+| Surplus reserve | 3,200 | 3,200 |
+| Retained profits | 33,041 | 32,229 |
+| Equity attributable to owners of the parent | 54,656 | 53,180 |
+| Minority interests | 3,889 | 3,828 |
+| Total owners' equity | 58,544 | 57,008 |
+| Total liabilities and owners' equity | 152,098 | 153,718 |
+
+## CONSOLIDATED STATEMENT OF CASH FLOWS
 *FY2025 · prior: FY2024*
 
 | Item | FY2025 | FY2024 |
 |---|---|---|
-| Cash received from sales of goods and services（销售商品、提供劳务收到的现金） | 125,776 | 130,652 |
-| Tax refunds received（收到的税费返还） | 367 | 714 |
-| Subtotal: cash inflows from operating activities（经营活动现金流入小计） | 128,836 | 135,277 |
-| Cash paid for goods and services（购买商品、接受劳务支付的现金） | 91,266 | 91,254 |
-| Cash paid to and on behalf of employees（支付给职工及为职工支付的现金） | 14,188 | 13,862 |
-| Taxes paid（支付的各项税费） | 6,854 | 6,730 |
-| Subtotal: cash outflows from operating activities（经营活动现金流出小计） | 114,492 | 113,538 |
-| Net cash flow from operating activities（经营活动产生的现金流量净额） | 14,344 | 21,740 |
-| Cash paid for fixed assets, intangibles and other long-term assets (capex)（购建固定资产支付的现金） | (3,037) | (3,978) |
-| Cash paid for investments（投资支付的现金） | (36,128) | (34,254) |
-| Cash received from disposing of investments（收回投资收到的现金） | 30,315 | 5,406 |
-| Net cash flow from investing activities（投资活动产生的现金流量净额） | (7,796) | (32,709) |
-| Cash received from borrowings（取得借款收到的现金） | 234,471 | 218,831 |
-| Cash repaid for debts（偿还债务支付的现金） | (235,560) | (216,298) |
-| Dividends and interest paid（分配股利、利润或偿付利息支付的现金） | (12,025) | (9,092) |
-| Net cash flow from financing activities（筹资活动产生的现金流量净额） | (13,473) | (7,278) |
-| Effect of exchange rate changes on cash（汇率变动对现金的影响） | 56 | (18) |
-| Net increase in cash and cash equivalents（现金及现金等价物净增加额） | (6,869) | (18,266) |
-| Cash and cash equivalents at beginning of year（期初现金及现金等价物余额） | 24,546 | 42,812 |
-| Cash and cash equivalents at end of year（期末现金及现金等价物余额） | 17,678 | 24,546 |
+| Cash received from sales of goods and services | 125,776 | 130,652 |
+| Tax refunds received | 367 | 714 |
+| Subtotal: cash inflows from operating activities | 128,836 | 135,277 |
+| Cash paid for goods and services | 91,266 | 91,254 |
+| Cash paid to and on behalf of employees | 14,188 | 13,862 |
+| Taxes paid | 6,854 | 6,730 |
+| Subtotal: cash outflows from operating activities | 114,492 | 113,538 |
+| Net cash flow from operating activities | 14,344 | 21,740 |
+| Cash paid for fixed assets, intangibles and other long-term assets (capex) | (3,037) | (3,978) |
+| Cash paid for investments | (36,128) | (34,254) |
+| Cash received from disposing of investments | 30,315 | 5,406 |
+| Net cash flow from investing activities | (7,796) | (32,709) |
+| Cash received from borrowings | 234,471 | 218,831 |
+| Cash repaid for debts | (235,560) | (216,298) |
+| Dividends and interest paid | (12,025) | (9,092) |
+| Net cash flow from financing activities | (13,473) | (7,278) |
+| Effect of exchange rate changes on cash | 56 | (18) |
+| Net increase in cash and cash equivalents | (6,869) | (18,266) |
+| Cash and cash equivalents at beginning of year | 24,546 | 42,812 |
+| Cash and cash equivalents at end of year | 17,678 | 24,546 |
 
 *Source: http://static.cninfo.com.cn/finalpage/2026-04-30/1225259562.PDF (accession cninfo finalpage 1225259562). Figures verified against the filing; balance sheet equation and cash-flow footing checked.*

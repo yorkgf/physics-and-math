@@ -8,7 +8,7 @@
 
 ## Section A answers
 
-| Q | Answer | Topic | 考点 | Working |
+| Q | Answer | Topic | Focus | Working |
 |---|---|---|---|---|
 | Q1 | **D** | 3.3 | managerial vs financial accountants | CED 3.3.B.3 |
 | Q2 | **B** | 3.3 | GAAP disclosure requirement | CED 3.3.A.4 / 3.9.B.2 |
@@ -27,10 +27,10 @@
 | Q15 | **A** | 3.4 | operating expenses vs COGS | total operating expenses 75,539 (COGS 245,232 sits above them) |
 | Q16 | **D** | 3.7 | working capital | 173,857 − 169,915 = 3,942 |
 | Q17 | **C** | 3.7 | A = L + OE checking mechanism | 292,455 + 112,093 = 404,548 = total assets ✓ |
-| Q18 | **D** | 3.7 | current ratio | 173,857 ÷ 169,915 = 1.02 |
+| Q18 | **D** | 3.7 | current ratio (working-capital sufficiency) | 173,857 ÷ 169,915 = 1.02 |
 | Q19 | **B** | 3.7 | owners' equity = assets − liabilities | 404,548 − 292,455 = 112,093 |
 | Q20 | **C** | 3.8 | financing activities section | net financing cash flow (127,446) |
-| Q21 | **C** | 3.8 | net change in cash = O + I + F + FX | 145,097 + (17,280) + (127,446) + FX — = 371 |
+| Q21 | **C** | 3.8 | net change in cash = O + I + F + FX | 145,097 + (17,280) + (127,446) + FX 0 (no FX line on the statement) = 371 |
 | Q22 | **B** | 3.8 | investing activities = capex | capex (9,041) is an investing outflow |
 | Q23 | **B** | 3.9 | fraud vs embezzlement vs lack of transparency | CED 3.9.A.1 |
 | Q24 | **A** | 3.9 | audit vs internal controls | CED 3.9.B.2 / 3.9.B.4 |
@@ -78,7 +78,7 @@
 > (c) 81,510 ÷ 7.80 = 10,450 cups
 > (d) break-even shows the sales the bar must reach before interest and principal can be repaid
 
-**Rubric:** (a) 3 = 0.5 per correct cell (6 costs × 2 classifications, scaled); (b) 4 = 1 formula + 1 contribution + 1 division + 1 answer 9,500; (c) 2 = 1 method + 1 answer 10,450; (d) 1.
+**Rubric:** (a) 3 = 0.25 per correct cell (6 costs × fixed/variable + direct/indirect = 12 cells); (b) 4 = 1 formula + 1 contribution + 1 division + 1 answer 9,500; (c) 2 = 1 method + 1 answer 10,450; (d) 1.
 
 ### S5 (3.9)
 
@@ -113,7 +113,7 @@
 
 ## Section A answers
 
-| Q | Answer | Topic | 考点 | Working |
+| Q | Answer | Topic | Focus | Working |
 |---|---|---|---|---|
 | Q1 | **B** | 3.3 | managerial vs financial accountants | CED 3.3.B.3 |
 | Q2 | **A** | 3.3 | GAAP disclosure requirement | CED 3.3.A.4 / 3.9.B.2 |
@@ -132,10 +132,10 @@
 | Q15 | **B** | 3.4 | operating expenses vs COGS | total operating expenses 57,542 (COGS — sits above them) |
 | Q16 | **C** | 3.7 | working capital | 10,968 − 27,624 = (16,656) |
 | Q17 | **B** | 3.7 | A = L + OE checking mechanism | 60,464 + 20,853 = 81,317 = total assets ✓ |
-| Q18 | **A** | 3.7 | current ratio | 10,968 ÷ 27,624 = 0.40 |
+| Q18 | **A** | 3.7 | current ratio (working-capital sufficiency) | 10,968 ÷ 27,624 = 0.40 |
 | Q19 | **B** | 3.7 | owners' equity = assets − liabilities | 81,317 − 60,464 = 20,853 |
 | Q20 | **C** | 3.8 | financing activities section | net financing cash flow (3,076) |
-| Q21 | **A** | 3.8 | net change in cash = O + I + F + FX | 8,342 + (4,186) + (3,076) + FX — = 1,080 |
+| Q21 | **A** | 3.8 | net change in cash = O + I + F + FX | 8,342 + (4,186) + (3,076) + FX 0 (no FX line on the statement) = 1,080 |
 | Q22 | **C** | 3.8 | investing activities = capex | capex (4,499) is an investing outflow |
 | Q23 | **C** | 3.9 | fraud vs embezzlement vs lack of transparency | CED 3.9.A.1 |
 | Q24 | **C** | 3.9 | audit vs internal controls | CED 3.9.B.2 / 3.9.B.4 |
@@ -183,7 +183,7 @@
 > (c) 92,400 ÷ 8.40 = 11,000 cups
 > (d) break-even shows the sales the bar must reach before interest and principal can be repaid
 
-**Rubric:** (a) 3 = 0.5 per correct cell (6 costs × 2 classifications, scaled); (b) 4 = 1 formula + 1 contribution + 1 division + 1 answer 10,000; (c) 2 = 1 method + 1 answer 11,000; (d) 1.
+**Rubric:** (a) 3 = 0.25 per correct cell (6 costs × fixed/variable + direct/indirect = 12 cells); (b) 4 = 1 formula + 1 contribution + 1 division + 1 answer 10,000; (c) 2 = 1 method + 1 answer 11,000; (d) 1.
 
 ### S5 (3.9)
 
@@ -218,7 +218,7 @@
 
 ## Section A answers
 
-| Q | Answer | Topic | 考点 | Working |
+| Q | Answer | Topic | Focus | Working |
 |---|---|---|---|---|
 | Q1 | **A** | 3.3 | managerial vs financial accountants | CED 3.3.B.3 |
 | Q2 | **C** | 3.3 | GAAP disclosure requirement | CED 3.3.A.4 / 3.9.B.2 |
@@ -237,7 +237,7 @@
 | Q15 | **B** | 3.4 | operating expenses vs COGS | operating, S&GA expenses 147,943 |
 | Q16 | **C** | 3.7 | working capital | 84,874 − 107,469 = (22,595) |
 | Q17 | **A** | 3.7 | A = L + OE checking mechanism | 178,488 + 105,887 = 284,668 = total assets ✓ |
-| Q18 | **C** | 3.7 | current ratio | 84,874 ÷ 107,469 = 0.79 |
+| Q18 | **C** | 3.7 | current ratio (working-capital sufficiency) | 84,874 ÷ 107,469 = 0.79 |
 | Q19 | **B** | 3.7 | owners' equity = assets − liabilities | 284,668 − 178,488 = 105,887 |
 | Q20 | **A** | 3.8 | financing activities section | net financing cash flow (13,553) |
 | Q21 | **D** | 3.8 | net change in cash = O + I + F + FX | 41,565 + (26,350) + (13,553) + FX 123 = 1,785 |
@@ -288,7 +288,7 @@
 > (c) 103,950 ÷ 9.00 = 11,550 cups
 > (d) break-even shows the sales the bar must reach before interest and principal can be repaid
 
-**Rubric:** (a) 3 = 0.5 per correct cell (6 costs × 2 classifications, scaled); (b) 4 = 1 formula + 1 contribution + 1 division + 1 answer 10,500; (c) 2 = 1 method + 1 answer 11,550; (d) 1.
+**Rubric:** (a) 3 = 0.25 per correct cell (6 costs × fixed/variable + direct/indirect = 12 cells); (b) 4 = 1 formula + 1 contribution + 1 division + 1 answer 10,500; (c) 2 = 1 method + 1 answer 11,550; (d) 1.
 
 ### S5 (3.9)
 
@@ -323,7 +323,7 @@
 
 ## Section A answers
 
-| Q | Answer | Topic | 考点 | Working |
+| Q | Answer | Topic | Focus | Working |
 |---|---|---|---|---|
 | Q1 | **B** | 3.3 | managerial vs financial accountants | CED 3.3.B.3 |
 | Q2 | **B** | 3.3 | GAAP disclosure requirement | CED 3.3.A.4 / 3.9.B.2 |
@@ -342,7 +342,7 @@
 | Q15 | **B** | 3.4 | operating expenses vs COGS | total operating expenses 16,114 (COGS 26,487 sits above them) |
 | Q16 | **D** | 3.7 | working capital | 24,603 − 12,547 = 12,056 |
 | Q17 | **B** | 3.7 | A = L + OE checking mechanism | 23,545 + 14,865 = 38,410 = total assets ✓ |
-| Q18 | **D** | 3.7 | current ratio | 24,603 ÷ 12,547 = 1.96 |
+| Q18 | **D** | 3.7 | current ratio (working-capital sufficiency) | 24,603 ÷ 12,547 = 1.96 |
 | Q19 | **A** | 3.7 | owners' equity = assets − liabilities | 38,410 − 23,545 = 14,865 |
 | Q20 | **C** | 3.8 | financing activities section | net financing cash flow (2,292) |
 | Q21 | **B** | 3.8 | net change in cash = O + I + F + FX | 2,868 + (488) + (2,292) + FX 11 = 99 |
@@ -393,7 +393,7 @@
 > (c) 116,160 ÷ 9.60 = 12,100 cups
 > (d) break-even shows the sales the bar must reach before interest and principal can be repaid
 
-**Rubric:** (a) 3 = 0.5 per correct cell (6 costs × 2 classifications, scaled); (b) 4 = 1 formula + 1 contribution + 1 division + 1 answer 11,000; (c) 2 = 1 method + 1 answer 12,100; (d) 1.
+**Rubric:** (a) 3 = 0.25 per correct cell (6 costs × fixed/variable + direct/indirect = 12 cells); (b) 4 = 1 formula + 1 contribution + 1 division + 1 answer 11,000; (c) 2 = 1 method + 1 answer 12,100; (d) 1.
 
 ### S5 (3.9)
 
@@ -428,7 +428,7 @@
 
 ## Section A answers
 
-| Q | Answer | Topic | 考点 | Working |
+| Q | Answer | Topic | Focus | Working |
 |---|---|---|---|---|
 | Q1 | **A** | 3.3 | managerial vs financial accountants | CED 3.3.B.3 |
 | Q2 | **C** | 3.3 | GAAP disclosure requirement | CED 3.3.A.4 / 3.9.B.2 |
@@ -447,7 +447,7 @@
 | Q15 | **B** | 3.4 | operating expenses vs COGS | total operating expenses 14,492 (COGS — sits above them) |
 | Q16 | **B** | 3.7 | working capital | 4,163 − 4,361 = (198) |
 | Q17 | **A** | 3.7 | A = L + OE checking mechanism | 61,306 + (1,791) = 59,515 = total assets ✓ |
-| Q18 | **D** | 3.7 | current ratio | 4,163 ÷ 4,361 = 0.95 |
+| Q18 | **D** | 3.7 | current ratio (working-capital sufficiency) | 4,163 ÷ 4,361 = 0.95 |
 | Q19 | **C** | 3.7 | owners' equity = assets − liabilities | 59,515 − 61,306 = (1,791) |
 | Q20 | **D** | 3.8 | financing activities section | net financing cash flow (7,125) |
 | Q21 | **D** | 3.8 | net change in cash = O + I + F + FX | 10,551 + (3,822) + (7,125) + FX 86 = (311) |
@@ -499,7 +499,7 @@
 > (c) 129,030 ÷ 10.20 = 12,650 cups
 > (d) break-even shows the sales the bar must reach before interest and principal can be repaid
 
-**Rubric:** (a) 3 = 0.5 per correct cell (6 costs × 2 classifications, scaled); (b) 4 = 1 formula + 1 contribution + 1 division + 1 answer 11,500; (c) 2 = 1 method + 1 answer 12,650; (d) 1.
+**Rubric:** (a) 3 = 0.25 per correct cell (6 costs × fixed/variable + direct/indirect = 12 cells); (b) 4 = 1 formula + 1 contribution + 1 division + 1 answer 11,500; (c) 2 = 1 method + 1 answer 12,650; (d) 1.
 
 ### S5 (3.9)
 
@@ -530,11 +530,11 @@
 
 # Unit 3 Final Exam — Answer Key (Version F · Yili)
 
-**Inner Mongolia Yili Industrial Group Co., Ltd. (伊利集团, SH 600887) · cninfo finalpage 1225259562 · filed 2026-04-30**
+**Inner Mongolia Yili Industrial Group Co., Ltd. (SH 600887) · cninfo finalpage 1225259562 · filed 2026-04-30**
 
 ## Section A answers
 
-| Q | Answer | Topic | 考点 | Working |
+| Q | Answer | Topic | Focus | Working |
 |---|---|---|---|---|
 | Q1 | **A** | 3.3 | managerial vs financial accountants | CED 3.3.B.3 |
 | Q2 | **A** | 3.3 | GAAP disclosure requirement | CED 3.3.A.4 / 3.9.B.2 |
@@ -553,7 +553,7 @@
 | Q15 | **A** | 3.4 | operating expenses vs COGS | selling expenses 21,545 |
 | Q16 | **C** | 3.7 | working capital | 66,370 − 91,053 = (24,683) |
 | Q17 | **D** | 3.7 | A = L + OE checking mechanism | 93,554 + 58,544 = 152,098 = total assets ✓ |
-| Q18 | **A** | 3.7 | current ratio | 66,370 ÷ 91,053 = 0.73 |
+| Q18 | **A** | 3.7 | current ratio (working-capital sufficiency) | 66,370 ÷ 91,053 = 0.73 |
 | Q19 | **C** | 3.7 | owners' equity = assets − liabilities | 152,098 − 93,554 = 58,544 |
 | Q20 | **B** | 3.8 | financing activities section | net financing cash flow (13,473) |
 | Q21 | **B** | 3.8 | net change in cash = O + I + F + FX | 14,344 + (7,796) + (13,473) + FX 56 = (6,869) |
@@ -590,7 +590,7 @@
 
 > (a) O 14,344; I (7,796); F (13,473)
 > (b) 14,344 + (7,796) + (13,473) + FX 56 = (6,869) ✓
-> (c) model answers: VAT collected on top of revenue; collecting last year's receivables; advance payments/contract liabilities (合同负债) collected before delivery
+> (c) model answers: VAT collected on top of revenue; collecting last year's receivables; advance payments/contract liabilities collected before delivery
 > (d) negative investing CF = the company is still buying/building long-term assets (expanding); for Haitian also heavy purchases of financial investments
 
 **Rubric:** (a) 3 = 1 each; (b) 2 = 1 arithmetic + 1 match to printed line; (c) 3 = 1.5 per valid reason (VAT, receivables collected, advances); (d) 2 = 1 claim + 1 reason.
@@ -604,7 +604,7 @@
 > (c) 142,560 ÷ 10.80 = 13,200 cups
 > (d) break-even shows the sales the bar must reach before interest and principal can be repaid
 
-**Rubric:** (a) 3 = 0.5 per correct cell (6 costs × 2 classifications, scaled); (b) 4 = 1 formula + 1 contribution + 1 division + 1 answer 12,000; (c) 2 = 1 method + 1 answer 13,200; (d) 1.
+**Rubric:** (a) 3 = 0.25 per correct cell (6 costs × fixed/variable + direct/indirect = 12 cells); (b) 4 = 1 formula + 1 contribution + 1 division + 1 answer 12,000; (c) 2 = 1 method + 1 answer 13,200; (d) 1.
 
 ### S5 (3.9)
 
@@ -635,11 +635,11 @@
 
 # Unit 3 Final Exam — Answer Key (Version G · Haitian)
 
-**Foshan Haitian Flavouring & Food Co., Ltd. (海天味业, SH 603288) · cninfo finalpage 1225038237 · filed 2026-03-27**
+**Foshan Haitian Flavouring & Food Co., Ltd. (SH 603288) · cninfo finalpage 1225038237 · filed 2026-03-27**
 
 ## Section A answers
 
-| Q | Answer | Topic | 考点 | Working |
+| Q | Answer | Topic | Focus | Working |
 |---|---|---|---|---|
 | Q1 | **B** | 3.3 | managerial vs financial accountants | CED 3.3.B.3 |
 | Q2 | **B** | 3.3 | GAAP disclosure requirement | CED 3.3.A.4 / 3.9.B.2 |
@@ -658,7 +658,7 @@
 | Q15 | **A** | 3.4 | operating expenses vs COGS | selling expenses 1,933 |
 | Q16 | **D** | 3.7 | working capital | 37,984 − 9,853 = 28,130 |
 | Q17 | **B** | 3.7 | A = L + OE checking mechanism | 10,344 + 41,840 = 52,184 = total assets ✓ |
-| Q18 | **D** | 3.7 | current ratio | 37,984 ÷ 9,853 = 3.85 |
+| Q18 | **D** | 3.7 | current ratio (working-capital sufficiency) | 37,984 ÷ 9,853 = 3.85 |
 | Q19 | **D** | 3.7 | owners' equity = assets − liabilities | 52,184 − 10,344 = 41,840 |
 | Q20 | **D** | 3.8 | financing activities section | net financing cash flow 3,663 |
 | Q21 | **C** | 3.8 | net change in cash = O + I + F + FX | 7,746 + (13,730) + 3,663 + FX (50) = (2,370) |
@@ -695,7 +695,7 @@
 
 > (a) O 7,746; I (13,730); F 3,663
 > (b) 7,746 + (13,730) + 3,663 + FX (50) = (2,370) ✓
-> (c) model answers: VAT collected on top of revenue; collecting last year's receivables; advance payments/contract liabilities (合同负债) collected before delivery
+> (c) model answers: VAT collected on top of revenue; collecting last year's receivables; advance payments/contract liabilities collected before delivery
 > (d) negative investing CF = the company is still buying/building long-term assets (expanding); for Haitian also heavy purchases of financial investments
 
 **Rubric:** (a) 3 = 1 each; (b) 2 = 1 arithmetic + 1 match to printed line; (c) 3 = 1.5 per valid reason (VAT, receivables collected, advances); (d) 2 = 1 claim + 1 reason.
@@ -709,7 +709,7 @@
 > (c) 156,750 ÷ 11.40 = 13,750 cups
 > (d) break-even shows the sales the bar must reach before interest and principal can be repaid
 
-**Rubric:** (a) 3 = 0.5 per correct cell (6 costs × 2 classifications, scaled); (b) 4 = 1 formula + 1 contribution + 1 division + 1 answer 12,500; (c) 2 = 1 method + 1 answer 13,750; (d) 1.
+**Rubric:** (a) 3 = 0.25 per correct cell (6 costs × fixed/variable + direct/indirect = 12 cells); (b) 4 = 1 formula + 1 contribution + 1 division + 1 answer 12,500; (c) 2 = 1 method + 1 answer 13,750; (d) 1.
 
 ### S5 (3.9)
 

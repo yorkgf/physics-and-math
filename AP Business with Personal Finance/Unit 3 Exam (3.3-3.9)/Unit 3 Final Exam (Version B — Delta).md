@@ -2,7 +2,7 @@
 
 **AP Business with Personal Finance · Unit 3 (CED 3.3–3.9) · 100 points · 90 minutes**
 
-**Name: ______________________　Class: __________　Date: __________**
+**Name: ______________________ Class: __________ Date: __________**
 
 ## Instructions
 
@@ -27,7 +27,7 @@
 ◯ D. Internal stakeholders — managers making plans for the next quarter
 
 
-**Q2.** Delta Air Lines, Inc. sells shares to the public, so GAAP requires it to publish financial statements every year. Which statement best describes what GAAP asks of a public company like Delta Air Lines, Inc.?
+**Q2.** Delta Air Lines, Inc. is a public company, so its financial reporting falls under GAAP. Which statement best describes what GAAP requires of a public company like Delta Air Lines, Inc.?
 
 ◯ A. Disclose consistently all positive AND negative financial information for each reporting period
 
@@ -93,7 +93,7 @@
 ◯ D. Both report cost of goods sold, because both produce something
 
 
-**Q8.** A founder needs 2 million to expand. Bank loan vs selling 25% of the shares to an investor — which statement is correct?
+**Q8.** A founder needs 2 million in funding to expand. Bank loan vs selling 25% of the shares to an investor — which statement is correct?
 
 ◯ A. The loan never has to be repaid if the business struggles; the investor must be repaid first
 
@@ -139,7 +139,7 @@
 
 **Q12.** Delta Air Lines, Inc.'s revenue grew from 61,643 (FY2024) to 63,364 (FY2025). The **percentage growth** is closest to:
 
-◯ A. 1,721 — the DOLLAR change, not a percentage
+◯ A. 1,721 million (the dollar change)
 
 ◯ B. 6.0%
 
@@ -170,7 +170,7 @@
 ◯ D. 15.4%
 
 
-**Q15.** Delta Air Lines, Inc.'s **total operating expenses** (indirect costs of running the business, below the gross-profit line) for FY2025 were:
+**Q15.** Delta Air Lines, Inc.'s **total operating expenses** (indirect costs of running the business, as opposed to cost of sales) for FY2025 were:
 
 ◯ A. 26,613
 
@@ -196,14 +196,14 @@
 
 ◯ A. Total liabilities 60,079 + owners' equity 20,853 = total assets 81,317
 
-◯ B. Total liabilities 60,464 + owners' equity 20,853 = 81,317 = total assets 81,317
+◯ B. Total liabilities 60,464 + owners' equity 20,853 = total assets 81,317
 
 ◯ C. Total assets 81,317 + total liabilities 60,464 = owners' equity 141,781
 
 ◯ D. Total assets 81,317 − owners' equity 20,853 = total current liabilities 27,624
 
 
-**Q18.** Delta Air Lines, Inc.'s **current ratio** at Dec. 31, 2025 (current assets ÷ current liabilities) is:
+**Q18.** Delta Air Lines, Inc.'s **current ratio** at Dec. 31, 2025 (total current assets ÷ total current liabilities) is:
 
 ◯ A. 0.40
 
@@ -220,7 +220,7 @@
 
 ◯ B. 20,853
 
-◯ C. 25,239
+◯ C. (20,853)
 
 ◯ D. 81,317
 
@@ -236,7 +236,7 @@
 ◯ D. Operating activities; 8,342
 
 
-**Q21.** Delta Air Lines, Inc.'s cash flow statement for FY2025: the **net increase/(decrease) in cash** (operating + investing + financing, plus FX effect) was:
+**Q21.** Delta Air Lines, Inc.'s cash flow statement for FY2025: the **net increase/(decrease) in cash** (operating + investing + financing, plus any FX effect shown on the statement) was:
 
 ◯ A. 1,080
 
@@ -315,15 +315,15 @@ _
 _
 ```
 
-**S2. The balance sheet (10 points).** Use Delta Air Lines, Inc.'s balance sheet in the Data Booklet
+**S2. The balance sheet (10 points).** Use Delta Air Lines, Inc.'s balance sheet in the Data Booklet.
 
 (a) Verify the balance sheet equation **A = L + OE** at Dec. 31, 2025 using the actual numbers. (3)
 
-(b) Compute **working capital** (current assets − current liabilities) at both dates. (3)
+(b) Compute **working capital** (total current assets − total current liabilities) at both dates. (3)
 
-(c) Compute the **current ratio** at Dec. 31, 2025. (1)
+(c) Compute the **current ratio** (total current assets ÷ total current liabilities) at Dec. 31, 2025. (1)
 
-(d) In one or two sentences: what does the working-capital position tell a **lender** about Delta Air Lines, Inc.'s ability to pay its short-term bills? Use your numbers. (3)
+(d) In one or two sentences: what do your working-capital and current-ratio numbers tell a **lender** about Delta Air Lines, Inc.'s ability to pay its short-term bills? Use your numbers. (3)
 
 ```answer2x
 _
@@ -340,7 +340,7 @@ _
 
 (a) Report the three net cash flows for FY2025: **operating**, **investing**, **financing**. (3)
 
-(b) Show that operating + investing + financing (plus any FX effect) equals the **net increase/(decrease) in cash**, and that the beginning balance plus that change equals the ending balance. (2)
+(b) Show that operating + investing + financing (plus any FX effect shown on the statement) equals the **net increase/(decrease) in cash**, and that the beginning balance plus that change equals the ending balance. (2)
 
 (c) Net income was 5,005 but operating cash flow was 8,342. Name **two lines from the statement** that explain part of the difference, with their values. (3)
 
@@ -356,13 +356,13 @@ _
 _
 ```
 
-**S4. Costs and break-even (10 points).** A café chain modeled on Delta Air Lines, Inc. plans a new drink bar:
+**S4. Costs and break-even (10 points).** A café chain is planning a new drink bar:
 
 - Selling price **US$ 14.00** per cup; variable cost **US$ 5.60** per cup (milk, cup, syrup); fixed costs **US$ 84,000** per year (rent, base salaries, insurance).
 
-(a) Classify each cost below as **fixed or variable**, and as **direct or indirect** to the drink bar. (3)
+(a) Classify each of the six costs below as **fixed or variable**, and as **direct or indirect** to the drink bar. (3)
 
-- Milk and cups — Rent of the bar — Manager's salary (paid regardless of sales) — Syrup per cup — Head-office accounting fees — Hourly barista wages per cup served
+(i) Milk and cups (ii) Rent of the bar (iii) Manager's salary (paid regardless of sales) (iv) Syrup per cup (v) Head-office accounting fees (vi) Hourly barista wages per cup served
 
 (b) Compute the **break-even number of cups** for the year. (4)
 
@@ -385,7 +385,7 @@ _
 
 > To keep the year-end report clean, management parks a large loan in an affiliate company's books so it never appears on the company's own balance sheet, and tells investors the debt is lower than it is.
 
-(a) Name the unethical/illegal practice shown, using the correct CED term. (3)
+(a) Name the unethical/illegal practice shown, using the correct term. (3)
 
 (b) Explain in one or two sentences why the practice breaks the rules of honest financial reporting (GAAP / transparency) and say **who is harmed**. (2)
 

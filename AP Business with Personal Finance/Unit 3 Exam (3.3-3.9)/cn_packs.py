@@ -23,7 +23,10 @@ DATA = BASE / "exam_data"
 
 
 def r(label_cn, label_en, v25, v24):
-    return {"label": f"{label_en}（{label_cn}）", "v": [round(v25, 1), round(v24, 1)]}
+    # label_cn is provenance only (maps this row to the Chinese filing line) —
+    # student-facing output stays English-only (Feng 2026-12-03: 即使是
+    # 中国企业也不要出现中文说明).
+    return {"label": label_en, "v": [round(v25, 1), round(v24, 1)]}
 
 
 # ---------------------------------------------------------------- Yili
@@ -187,7 +190,7 @@ def cn_pack(tk: str, name_en: str, name_cn: str, is_r, bs_r, cf_r) -> dict:
     profit_row = next(x for x in is_r if "Operating profit" in x["label"])
     pretax_row = next(x for x in is_r if "Total profit" in x["label"])
     tax_row = next(x for x in is_r if "Income tax" in x["label"])
-    ni_row = next(x for x in is_r if x["label"].startswith("Net profit（"))
+    ni_row = next(x for x in is_r if x["label"] == "Net profit")
     sell_row = next(x for x in is_r if "Selling expenses" in x["label"])
     rev, cogs = rev_row["v"][0], cogs_row["v"][0]
     rev_p, _ = rev_row["v"][1], cogs_row["v"][1]
@@ -274,27 +277,27 @@ def cn_pack(tk: str, name_en: str, name_cn: str, is_r, bs_r, cf_r) -> dict:
     }
     meta = {
         "YILI": {
-            "name": "Inner Mongolia Yili Industrial Group Co., Ltd. (伊利集团, SH 600887)",
+            "name": "Inner Mongolia Yili Industrial Group Co., Ltd. (SH 600887)",
             "accn": "cninfo finalpage 1225259562",
             "filed": "2026-04-30",
             "source": "http://static.cninfo.com.cn/finalpage/2026-04-30/1225259562.PDF",
-            "note": "Consolidated statements (合并报表), translated from the Chinese original. "
+            "note": "Consolidated statements, translated from the Chinese original. "
                     "Pages 78-79 (BS), 82-83 (IS), 85-86 (CF) of the FY2025 annual report.",
         },
         "HTHT": {
-            "name": "Foshan Haitian Flavouring & Food Co., Ltd. (海天味业, SH 603288)",
+            "name": "Foshan Haitian Flavouring & Food Co., Ltd. (SH 603288)",
             "accn": "cninfo finalpage 1225038237",
             "filed": "2026-03-27",
             "source": "http://static.cninfo.com.cn/finalpage/2026-03-27/1225038237.PDF",
-            "note": "Consolidated statements (合并报表), translated from the Chinese original. "
+            "note": "Consolidated statements, translated from the Chinese original. "
                     "Pages 86-87 (BS), 90-91 (IS), 93-95 (CF) of the FY2025 annual report.",
         },
     }[tk]
     return {
         "ticker": tk, "name": meta["name"], "accn": meta["accn"], "filed": meta["filed"],
         "source": meta["source"], "currency": "CNY", "cn_note": meta["note"],
-        "date_is": "FY2025 (year ended Dec 31, 2025)", "date_is_prior": "FY2024 (year ended Dec 31, 2024)",
-        "date_bs": "Dec 31, 2025", "date_bs_prior": "Dec 31, 2024",
+        "date_is": "FY2025 (year ended Dec. 31, 2025)", "date_is_prior": "FY2024 (year ended Dec. 31, 2024)",
+        "date_bs": "Dec. 31, 2025", "date_bs_prior": "Dec. 31, 2024",
         "is": is0, "is_prior": is1, "bs": bs0, "bs_prior": bs1, "cf": cf0,
         "booklet": {"is": is_r, "bs": bs_r, "cf": cf_r},
     }

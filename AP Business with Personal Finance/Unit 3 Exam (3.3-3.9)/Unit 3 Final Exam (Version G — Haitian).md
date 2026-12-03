@@ -2,7 +2,7 @@
 
 **AP Business with Personal Finance · Unit 3 (CED 3.3–3.9) · 100 points · 90 minutes**
 
-**Name: ______________________　Class: __________　Date: __________**
+**Name: ______________________ Class: __________ Date: __________**
 
 ## Instructions
 
@@ -27,7 +27,7 @@
 ◯ D. The company's marketing department, for advertising decisions
 
 
-**Q2.** Foshan Haitian Flavouring & Food Co., Ltd. sells shares to the public, so GAAP requires it to publish financial statements every year. Which statement best describes what GAAP asks of a public company like Foshan Haitian Flavouring & Food Co., Ltd.?
+**Q2.** Foshan Haitian Flavouring & Food Co., Ltd. is a public company, so its financial reporting falls under GAAP. Which statement best describes what GAAP requires of a public company like Foshan Haitian Flavouring & Food Co., Ltd.?
 
 ◯ A. Disclose only positive news; bad news can wait until the next annual report
 
@@ -93,7 +93,7 @@
 ◯ D. Neither reports direct costs; all costs are indirect
 
 
-**Q8.** A founder needs 2 million to expand. Bank loan vs selling 25% of the shares to an investor — which statement is correct?
+**Q8.** A founder needs 2 million in funding to expand. Bank loan vs selling 25% of the shares to an investor — which statement is correct?
 
 ◯ A. The loan never has to be repaid if the business struggles; the investor must be repaid first
 
@@ -145,7 +145,7 @@
 
 ◯ C. 6.8%
 
-◯ D. 1,969 — the DOLLAR change, not a percentage
+◯ D. 1,969 million (the dollar change)
 
 
 **Q13.** On Foshan Haitian Flavouring & Food Co., Ltd.'s income statement, which line reports the result **for the whole year after all costs, interest and taxes**?
@@ -170,7 +170,7 @@
 ◯ D. 40.2%
 
 
-**Q15.** Foshan Haitian Flavouring & Food Co., Ltd.'s **selling expenses（销售费用）** for FY2025 — an operating expense, not cost of sales — were:
+**Q15.** Foshan Haitian Flavouring & Food Co., Ltd.'s **selling expenses** for FY2025 — an operating expense, not cost of sales — were:
 
 ◯ A. 1,933
 
@@ -181,7 +181,7 @@
 ◯ D. 17,260
 
 
-**Q16.** At Dec 31, 2025, Foshan Haitian Flavouring & Food Co., Ltd.'s **working capital** (total current assets − total current liabilities) was:
+**Q16.** At Dec. 31, 2025, Foshan Haitian Flavouring & Food Co., Ltd.'s **working capital** (total current assets − total current liabilities) was:
 
 ◯ A. 23,847
 
@@ -192,18 +192,18 @@
 ◯ D. 28,130
 
 
-**Q17.** Which computation correctly **verifies the balance sheet equation** for Foshan Haitian Flavouring & Food Co., Ltd. at Dec 31, 2025 (all in CNY million)?
+**Q17.** Which computation correctly **verifies the balance sheet equation** for Foshan Haitian Flavouring & Food Co., Ltd. at Dec. 31, 2025 (all in CNY million)?
 
 ◯ A. Total assets 52,184 + total liabilities 10,344 = owners' equity 62,528
 
-◯ B. Total liabilities 10,344 + owners' equity 41,840 = 52,184 = total assets 52,184
+◯ B. Total liabilities 10,344 + owners' equity 41,840 = total assets 52,184
 
 ◯ C. Total liabilities 9,479 + owners' equity 41,840 = total assets 52,184
 
 ◯ D. Total assets 52,184 − owners' equity 41,840 = total current liabilities 9,853
 
 
-**Q18.** Foshan Haitian Flavouring & Food Co., Ltd.'s **current ratio** at Dec 31, 2025 (current assets ÷ current liabilities) is:
+**Q18.** Foshan Haitian Flavouring & Food Co., Ltd.'s **current ratio** at Dec. 31, 2025 (total current assets ÷ total current liabilities) is:
 
 ◯ A. 3.65
 
@@ -214,13 +214,13 @@
 ◯ D. 3.85
 
 
-**Q19.** Foshan Haitian Flavouring & Food Co., Ltd.'s **owners' equity (net worth of the business)** at Dec 31, 2025 equals:
+**Q19.** Foshan Haitian Flavouring & Food Co., Ltd.'s **owners' equity (net worth of the business)** at Dec. 31, 2025 equals:
 
 ◯ A. 52,184
 
 ◯ B. 62,528
 
-◯ C. 50,633
+◯ C. (41,840)
 
 ◯ D. 41,840
 
@@ -236,7 +236,7 @@
 ◯ D. Financing activities; 3,663
 
 
-**Q21.** Foshan Haitian Flavouring & Food Co., Ltd.'s cash flow statement for FY2025: the **net increase/(decrease) in cash** (operating + investing + financing, plus FX effect) was:
+**Q21.** Foshan Haitian Flavouring & Food Co., Ltd.'s cash flow statement for FY2025: the **net increase/(decrease) in cash** (operating + investing + financing, plus any FX effect shown on the statement) was:
 
 ◯ A. 7,746
 
@@ -316,15 +316,15 @@ _
 _
 ```
 
-**S2. The balance sheet (10 points).** Use Foshan Haitian Flavouring & Food Co., Ltd.'s balance sheet in the Data Booklet
+**S2. The balance sheet (10 points).** Use Foshan Haitian Flavouring & Food Co., Ltd.'s balance sheet in the Data Booklet.
 
-(a) Verify the balance sheet equation **A = L + OE** at Dec 31, 2025 using the actual numbers. (3)
+(a) Verify the balance sheet equation **A = L + OE** at Dec. 31, 2025 using the actual numbers. (3)
 
-(b) Compute **working capital** (current assets − current liabilities) at both dates. (3)
+(b) Compute **working capital** (total current assets − total current liabilities) at both dates. (3)
 
-(c) Compute the **current ratio** at Dec 31, 2025. (1)
+(c) Compute the **current ratio** (total current assets ÷ total current liabilities) at Dec. 31, 2025. (1)
 
-(d) In one or two sentences: what does the working-capital position tell a **lender** about Foshan Haitian Flavouring & Food Co., Ltd.'s ability to pay its short-term bills? Use your numbers. (3)
+(d) In one or two sentences: what do your working-capital and current-ratio numbers tell a **lender** about Foshan Haitian Flavouring & Food Co., Ltd.'s ability to pay its short-term bills? Use your numbers. (3)
 
 ```answer2x
 _
@@ -357,13 +357,13 @@ _
 _
 ```
 
-**S4. Costs and break-even (10 points).** A café chain modeled on Foshan Haitian Flavouring & Food Co., Ltd. plans a new drink bar:
+**S4. Costs and break-even (10 points).** A café chain is planning a new drink bar:
 
 - Selling price **CNY 19.00** per cup; variable cost **CNY 7.60** per cup (milk, cup, syrup); fixed costs **CNY 142,500** per year (rent, base salaries, insurance).
 
-(a) Classify each cost below as **fixed or variable**, and as **direct or indirect** to the drink bar. (3)
+(a) Classify each of the six costs below as **fixed or variable**, and as **direct or indirect** to the drink bar. (3)
 
-- Milk and cups — Rent of the bar — Manager's salary (paid regardless of sales) — Syrup per cup — Head-office accounting fees — Hourly barista wages per cup served
+(i) Milk and cups (ii) Rent of the bar (iii) Manager's salary (paid regardless of sales) (iv) Syrup per cup (v) Head-office accounting fees (vi) Hourly barista wages per cup served
 
 (b) Compute the **break-even number of cups** for the year. (4)
 
@@ -386,7 +386,7 @@ _
 
 > A purchasing manager takes a personal payment from a supplier in exchange for signing a supply contract at inflated prices.
 
-(a) Name the unethical/illegal practice shown, using the correct CED term. (3)
+(a) Name the unethical/illegal practice shown, using the correct term. (3)
 
 (b) Explain in one or two sentences why the practice breaks the rules of honest financial reporting (GAAP / transparency) and say **who is harmed**. (2)
 
@@ -399,96 +399,96 @@ _
 
 <div class="page-break"></div>
 
-# DATA BOOKLET — Foshan Haitian Flavouring & Food Co., Ltd. (海天味业, SH 603288) — Data Booklet
+# DATA BOOKLET — Foshan Haitian Flavouring & Food Co., Ltd. (SH 603288) — Data Booklet
 
-*All figures as reported, in CNY million（人民币百万元）. Two most recent periods.*
+*All figures as reported, in CNY million. Two most recent periods.*
 
-*Consolidated statements (合并报表), translated from the Chinese original. Pages 86-87 (BS), 90-91 (IS), 93-95 (CF) of the FY2025 annual report.*
+*Consolidated statements, translated from the Chinese original. Pages 86-87 (BS), 90-91 (IS), 93-95 (CF) of the FY2025 annual report.*
 
-## CONSOLIDATED INCOME STATEMENT（合并利润表）
-*FY2025 (year ended Dec 31, 2025) · prior: FY2024 (year ended Dec 31, 2024)*
-
-| Item | FY2025 | FY2024 |
-|---|---|---|
-| Total operating revenue（营业总收入） | 28,873 | 26,904 |
-| Operating revenue（营业收入） | 28,873 | 26,904 |
-| Cost of sales（营业成本） | 17,260 | 16,957 |
-| Taxes and surcharges（税金及附加） | 248 | 228 |
-| Selling expenses（销售费用） | 1,933 | 1,629 |
-| Administrative expenses（管理费用） | 700 | 580 |
-| R&D expenses（研发费用） | 915 | 847 |
-| Financial expenses (interest expense 25.5)（财务费用（其中利息费用 25.5）） | (456) | (509) |
-| Investment income（投资收益） | 18 | 18 |
-| Gains from changes in fair value（公允价值变动收益） | 217 | 219 |
-| Impairment loss on assets（资产减值损失） | (3) | (100) |
-| Operating profit（营业利润） | 8,664 | 7,506 |
-| Total profit (pre-tax)（利润总额） | 8,595 | 7,513 |
-| Income tax expense（所得税费用） | 1,550 | 1,157 |
-| Net profit（净利润） | 7,046 | 6,355 |
-| Net profit attributable to shareholders of the parent（归属于母公司股东的净利润） | 7,038 | 6,344 |
-
-## CONSOLIDATED BALANCE SHEET（合并资产负债表）
-*Dec 31, 2025 · prior: Dec 31, 2024*
+## CONSOLIDATED INCOME STATEMENT
+*FY2025 (year ended Dec. 31, 2025) · prior: FY2024 (year ended Dec. 31, 2024)*
 
 | Item | FY2025 | FY2024 |
 |---|---|---|
-| Cash and cash equivalents（货币资金） | 24,604 | 22,124 |
-| Financial assets at fair value (trading)（交易性金融资产） | 10,106 | 7,618 |
-| Accounts receivable（应收账款） | 296 | 242 |
-| Inventories（存货） | 2,408 | 2,525 |
-| Other current assets（其他流动资产） | 398 | 289 |
-| Total current assets（流动资产合计） | 37,984 | 32,853 |
-| Fixed assets（固定资产） | 5,224 | 5,060 |
-| Construction in progress（在建工程） | 1,650 | 1,476 |
-| Intangible assets（无形资产） | 866 | 875 |
-| Goodwill（商誉） | 113 | 113 |
-| Other non-current assets（其他非流动资产） | 5,912 | 61 |
-| Total non-current assets（非流动资产合计） | 14,200 | 8,022 |
-| Total assets（资产总计） | 52,184 | 40,875 |
-| Short-term borrowings（短期借款） | 141 | 294 |
-| Notes payable（应付票据） | 1,267 | 586 |
-| Accounts payable（应付账款） | 1,506 | 1,360 |
-| Contract liabilities (advances from customers)（合同负债） | 4,128 | 4,335 |
-| Employee benefits payable（应付职工薪酬） | 712 | 666 |
-| Taxes payable（应交税费） | 696 | 414 |
-| Total current liabilities（流动负债合计） | 9,853 | 9,006 |
-| Lease liabilities（租赁负债） | 61 | 29 |
-| Deferred income（递延收益） | 398 | 361 |
-| Total non-current liabilities（非流动负债合计） | 491 | 473 |
-| Total liabilities（负债合计） | 10,344 | 9,479 |
-| Share capital（实收资本（股本）） | 5,852 | 5,561 |
-| Capital reserve（资本公积） | 9,398 | 152 |
-| Surplus reserve（盈余公积） | 2,944 | 2,799 |
-| Retained profits（未分配利润） | 23,553 | 22,946 |
-| Equity attributable to owners of the parent（归属于母公司所有者权益合计） | 41,330 | 30,890 |
-| Minority interests（少数股东权益） | 510 | 506 |
-| Total owners' equity（所有者权益合计） | 41,840 | 31,396 |
-| Total liabilities and owners' equity（负债和所有者权益总计） | 52,184 | 40,875 |
+| Total operating revenue | 28,873 | 26,904 |
+| Operating revenue | 28,873 | 26,904 |
+| Cost of sales | 17,260 | 16,957 |
+| Taxes and surcharges | 248 | 228 |
+| Selling expenses | 1,933 | 1,629 |
+| Administrative expenses | 700 | 580 |
+| R&D expenses | 915 | 847 |
+| Financial expenses (interest expense 25.5) | (456) | (509) |
+| Investment income | 18 | 18 |
+| Gains from changes in fair value | 217 | 219 |
+| Impairment loss on assets | (3) | (100) |
+| Operating profit | 8,664 | 7,506 |
+| Total profit (pre-tax) | 8,595 | 7,513 |
+| Income tax expense | 1,550 | 1,157 |
+| Net profit | 7,046 | 6,355 |
+| Net profit attributable to shareholders of the parent | 7,038 | 6,344 |
 
-## CONSOLIDATED STATEMENT OF CASH FLOWS（合并现金流量表）
+## CONSOLIDATED BALANCE SHEET
+*Dec. 31, 2025 · prior: Dec. 31, 2024*
+
+| Item | FY2025 | FY2024 |
+|---|---|---|
+| Cash and cash equivalents | 24,604 | 22,124 |
+| Financial assets at fair value (trading) | 10,106 | 7,618 |
+| Accounts receivable | 296 | 242 |
+| Inventories | 2,408 | 2,525 |
+| Other current assets | 398 | 289 |
+| Total current assets | 37,984 | 32,853 |
+| Fixed assets | 5,224 | 5,060 |
+| Construction in progress | 1,650 | 1,476 |
+| Intangible assets | 866 | 875 |
+| Goodwill | 113 | 113 |
+| Other non-current assets | 5,912 | 61 |
+| Total non-current assets | 14,200 | 8,022 |
+| Total assets | 52,184 | 40,875 |
+| Short-term borrowings | 141 | 294 |
+| Notes payable | 1,267 | 586 |
+| Accounts payable | 1,506 | 1,360 |
+| Contract liabilities (advances from customers) | 4,128 | 4,335 |
+| Employee benefits payable | 712 | 666 |
+| Taxes payable | 696 | 414 |
+| Total current liabilities | 9,853 | 9,006 |
+| Lease liabilities | 61 | 29 |
+| Deferred income | 398 | 361 |
+| Total non-current liabilities | 491 | 473 |
+| Total liabilities | 10,344 | 9,479 |
+| Share capital | 5,852 | 5,561 |
+| Capital reserve | 9,398 | 152 |
+| Surplus reserve | 2,944 | 2,799 |
+| Retained profits | 23,553 | 22,946 |
+| Equity attributable to owners of the parent | 41,330 | 30,890 |
+| Minority interests | 510 | 506 |
+| Total owners' equity | 41,840 | 31,396 |
+| Total liabilities and owners' equity | 52,184 | 40,875 |
+
+## CONSOLIDATED STATEMENT OF CASH FLOWS
 *FY2025 · prior: FY2024*
 
 | Item | FY2025 | FY2024 |
 |---|---|---|
-| Cash received from sales of goods and services（销售商品、提供劳务收到的现金） | 33,127 | 30,388 |
-| Subtotal: cash inflows from operating activities（经营活动现金流入小计） | 33,327 | 30,616 |
-| Cash paid for goods and services（购买商品、接受劳务支付的现金） | 18,486 | 17,098 |
-| Cash paid to and on behalf of employees（支付给职工及为职工支付的现金） | 2,059 | 1,829 |
-| Taxes paid（支付的各项税费） | 2,928 | 2,625 |
-| Subtotal: cash outflows from operating activities（经营活动现金流出小计） | 25,581 | 23,776 |
-| Net cash flow from operating activities（经营活动产生的现金流量净额） | 7,746 | 6,840 |
-| Cash paid for fixed assets, intangibles and other long-term assets (capex)（购建固定资产支付的现金） | (1,284) | (1,576) |
-| Cash paid for investments（投资支付的现金） | (27,036) | (16,985) |
-| Cash received from disposing of investments（收回投资收到的现金） | 13,834 | 14,004 |
-| Net cash flow from investing activities（投资活动产生的现金流量净额） | (13,730) | (3,772) |
-| Cash received from capital contributions (share issuance)（吸收投资收到的现金） | 9,578 | 0 |
-| Cash received from borrowings（取得借款收到的现金） | 182 | 356 |
-| Cash repaid for debts（偿还债务支付的现金） | (364) | (465) |
-| Dividends and interest paid（分配股利、利润或偿付利息支付的现金） | (6,313) | (3,690) |
-| Net cash flow from financing activities（筹资活动产生的现金流量净额） | 3,663 | (4,002) |
-| Effect of exchange rate changes on cash（汇率变动对现金的影响） | (50) | 1 |
-| Net increase in cash and cash equivalents（现金及现金等价物净增加额） | (2,370) | (934) |
-| Cash and cash equivalents at beginning of year（期初现金及现金等价物余额） | 11,916 | 12,850 |
-| Cash and cash equivalents at end of year（期末现金及现金等价物余额） | 9,546 | 11,916 |
+| Cash received from sales of goods and services | 33,127 | 30,388 |
+| Subtotal: cash inflows from operating activities | 33,327 | 30,616 |
+| Cash paid for goods and services | 18,486 | 17,098 |
+| Cash paid to and on behalf of employees | 2,059 | 1,829 |
+| Taxes paid | 2,928 | 2,625 |
+| Subtotal: cash outflows from operating activities | 25,581 | 23,776 |
+| Net cash flow from operating activities | 7,746 | 6,840 |
+| Cash paid for fixed assets, intangibles and other long-term assets (capex) | (1,284) | (1,576) |
+| Cash paid for investments | (27,036) | (16,985) |
+| Cash received from disposing of investments | 13,834 | 14,004 |
+| Net cash flow from investing activities | (13,730) | (3,772) |
+| Cash received from capital contributions (share issuance) | 9,578 | 0 |
+| Cash received from borrowings | 182 | 356 |
+| Cash repaid for debts | (364) | (465) |
+| Dividends and interest paid | (6,313) | (3,690) |
+| Net cash flow from financing activities | 3,663 | (4,002) |
+| Effect of exchange rate changes on cash | (50) | 1 |
+| Net increase in cash and cash equivalents | (2,370) | (934) |
+| Cash and cash equivalents at beginning of year | 11,916 | 12,850 |
+| Cash and cash equivalents at end of year | 9,546 | 11,916 |
 
 *Source: http://static.cninfo.com.cn/finalpage/2026-03-27/1225038237.PDF (accession cninfo finalpage 1225038237). Figures verified against the filing; balance sheet equation and cash-flow footing checked.*

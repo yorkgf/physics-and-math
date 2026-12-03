@@ -2,7 +2,7 @@
 
 **AP Business with Personal Finance · Unit 3 (CED 3.3–3.9) · 100 points · 90 minutes**
 
-**Name: ______________________　Class: __________　Date: __________**
+**Name: ______________________ Class: __________ Date: __________**
 
 ## Instructions
 
@@ -27,7 +27,7 @@
 ◯ D. Internal stakeholders — managers making plans for the next quarter
 
 
-**Q2.** McDonald's Corporation sells shares to the public, so GAAP requires it to publish financial statements every year. Which statement best describes what GAAP asks of a public company like McDonald's Corporation?
+**Q2.** McDonald's Corporation is a public company, so its financial reporting falls under GAAP. Which statement best describes what GAAP requires of a public company like McDonald's Corporation?
 
 ◯ A. Disclose only positive news; bad news can wait until the next annual report
 
@@ -93,7 +93,7 @@
 ◯ D. Both report cost of goods sold, because both produce something
 
 
-**Q8.** A founder needs 2 million to expand. Bank loan vs selling 25% of the shares to an investor — which statement is correct?
+**Q8.** A founder needs 2 million in funding to expand. Bank loan vs selling 25% of the shares to an investor — which statement is correct?
 
 ◯ A. The loan never has to be repaid if the business struggles; the investor must be repaid first
 
@@ -139,7 +139,7 @@
 
 **Q12.** McDonald's Corporation's revenue grew from 25,920 (FY2024) to 26,885 (FY2025). The **percentage growth** is closest to:
 
-◯ A. 965 — the DOLLAR change, not a percentage
+◯ A. 965 million (the dollar change)
 
 ◯ B. 3.7%
 
@@ -170,7 +170,7 @@
 ◯ D. 36.9%
 
 
-**Q15.** McDonald's Corporation's **total operating expenses** (indirect costs of running the business, below the gross-profit line) for FY2025 were:
+**Q15.** McDonald's Corporation's **total operating expenses** (indirect costs of running the business, as opposed to cost of sales) for FY2025 were:
 
 ◯ A. 26,885
 
@@ -194,7 +194,7 @@
 
 **Q17.** Which computation correctly **verifies the balance sheet equation** for McDonald's Corporation at Dec. 31, 2025 (all in US$ million)?
 
-◯ A. Total liabilities 61,306 + owners' equity (1,791) = 59,515 = total assets 59,515
+◯ A. Total liabilities 61,306 + owners' equity (1,791) = total assets 59,515
 
 ◯ B. Total liabilities 58,979 + owners' equity (1,791) = total assets 59,515
 
@@ -203,7 +203,7 @@
 ◯ D. Total assets 59,515 + total liabilities 61,306 = owners' equity 120,821
 
 
-**Q18.** McDonald's Corporation's **current ratio** at Dec. 31, 2025 (current assets ÷ current liabilities) is:
+**Q18.** McDonald's Corporation's **current ratio** at Dec. 31, 2025 (total current assets ÷ total current liabilities) is:
 
 ◯ A. 1.19
 
@@ -218,7 +218,7 @@
 
 ◯ A. 120,821
 
-◯ B. 2,174
+◯ B. 1,791
 
 ◯ C. (1,791)
 
@@ -236,7 +236,7 @@
 ◯ D. Financing activities; (7,125)
 
 
-**Q21.** McDonald's Corporation's cash flow statement for FY2025: the **net increase/(decrease) in cash** (operating + investing + financing, plus FX effect) was:
+**Q21.** McDonald's Corporation's cash flow statement for FY2025: the **net increase/(decrease) in cash** (operating + investing + financing, plus any FX effect shown on the statement) was:
 
 ◯ A. 6,729
 
@@ -315,15 +315,15 @@ _
 _
 ```
 
-**S2. The balance sheet (10 points).** Use McDonald's Corporation's balance sheet in the Data Booklet NOTE: equity is NEGATIVE for this company — the model answer explains what that means.)
+**S2. The balance sheet (10 points).** Use McDonald's Corporation's balance sheet in the Data Booklet. Note: equity is NEGATIVE for this company — the model answer explains what that means.
 
 (a) Verify the balance sheet equation **A = L + OE** at Dec. 31, 2025 using the actual numbers. (3)
 
-(b) Compute **working capital** (current assets − current liabilities) at both dates. (3)
+(b) Compute **working capital** (total current assets − total current liabilities) at both dates. (3)
 
-(c) Compute the **current ratio** at Dec. 31, 2025. (1)
+(c) Compute the **current ratio** (total current assets ÷ total current liabilities) at Dec. 31, 2025. (1)
 
-(d) In one or two sentences: what does the working-capital position tell a **lender** about McDonald's Corporation's ability to pay its short-term bills? Use your numbers. (3)
+(d) In one or two sentences: what do your working-capital and current-ratio numbers tell a **lender** about McDonald's Corporation's ability to pay its short-term bills? Use your numbers. (3)
 
 ```answer2x
 _
@@ -340,7 +340,7 @@ _
 
 (a) Report the three net cash flows for FY2025: **operating**, **investing**, **financing**. (3)
 
-(b) Show that operating + investing + financing (plus any FX effect) equals the **net increase/(decrease) in cash**, and that the beginning balance plus that change equals the ending balance. (2)
+(b) Show that operating + investing + financing (plus any FX effect shown on the statement) equals the **net increase/(decrease) in cash**, and that the beginning balance plus that change equals the ending balance. (2)
 
 (c) Net income was 8,563 but operating cash flow was 10,551. Name **two lines from the statement** that explain part of the difference, with their values. (3)
 
@@ -356,13 +356,13 @@ _
 _
 ```
 
-**S4. Costs and break-even (10 points).** A café chain modeled on McDonald's Corporation plans a new drink bar:
+**S4. Costs and break-even (10 points).** A café chain is planning a new drink bar:
 
 - Selling price **US$ 17.00** per cup; variable cost **US$ 6.80** per cup (milk, cup, syrup); fixed costs **US$ 117,300** per year (rent, base salaries, insurance).
 
-(a) Classify each cost below as **fixed or variable**, and as **direct or indirect** to the drink bar. (3)
+(a) Classify each of the six costs below as **fixed or variable**, and as **direct or indirect** to the drink bar. (3)
 
-- Milk and cups — Rent of the bar — Manager's salary (paid regardless of sales) — Syrup per cup — Head-office accounting fees — Hourly barista wages per cup served
+(i) Milk and cups (ii) Rent of the bar (iii) Manager's salary (paid regardless of sales) (iv) Syrup per cup (v) Head-office accounting fees (vi) Hourly barista wages per cup served
 
 (b) Compute the **break-even number of cups** for the year. (4)
 
@@ -385,7 +385,7 @@ _
 
 > A store cashier has been pocketing cash from weekend sales for months. The books balance because the cashier also writes fake 'discounts' into the register log.
 
-(a) Name the unethical/illegal practice shown, using the correct CED term. (3)
+(a) Name the unethical/illegal practice shown, using the correct term. (3)
 
 (b) Explain in one or two sentences why the practice breaks the rules of honest financial reporting (GAAP / transparency) and say **who is harmed**. (2)
 

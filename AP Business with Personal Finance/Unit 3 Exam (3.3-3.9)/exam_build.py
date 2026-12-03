@@ -94,14 +94,14 @@ def mc_c1(P):  # 3.3 managerial vs financial accountants
 
 
 def mc_c2(P):  # 3.3 GAAP
-    n, f = P["name"].split("(")[0].strip(), fy(P)
+    n = P["name"].split("(")[0].strip()
     return ("3.3", "GAAP disclosure requirement",
-            f"{n} sells shares to the public, so GAAP requires it to publish financial statements "
-            f"every year. Which statement best describes what GAAP asks of a public company like {n}?",
-            [f"Disclose consistently all positive AND negative financial information for each reporting period",
-             f"Disclose only positive news; bad news can wait until the next annual report",
-             f"Disclose whatever the CEO judges useful; GAAP is only for private companies",
-             f"Disclose revenue only; costs and debts are internal secrets"],
+            f"{n} is a public company, so its financial reporting falls under GAAP. Which statement best "
+            f"describes what GAAP requires of a public company like {n}?",
+            ["Disclose consistently all positive AND negative financial information for each reporting period",
+             "Disclose only positive news; bad news can wait until the next annual report",
+             "Disclose whatever the CEO judges useful; GAAP is only for private companies",
+             "Disclose revenue only; costs and debts are internal secrets"],
             "CED 3.3.A.4 / 3.9.B.2")
 
 
@@ -164,8 +164,8 @@ def mc_c7(P):  # 3.4 COGS vs cost of sales
 
 def mc_c8(P):  # 3.5 loans vs equity
     return ("3.5", "loans vs equity financing",
-            "A founder needs 2 million to expand. Bank loan vs selling 25% of the shares to an investor — "
-            "which statement is correct?",
+            "A founder needs 2 million in funding to expand. Bank loan vs selling 25% of the shares to an "
+            "investor — which statement is correct?",
             ["The loan must be repaid with interest (interest is a business expense); the investor becomes a part owner who shares future profits and losses",
              "The loan never has to be repaid if the business struggles; the investor must be repaid first",
              "Both are equity financing, because both supply cash",
@@ -250,11 +250,11 @@ def mc_d2(P):  # 3.6 revenue growth
     # In that case use the "ratio, not growth" error instead, which is always distinct.
     if pc(wrong_base) == pc(g):
         wrong_base_txt = (f"{pc(round(i['revenue'] / prior * 100, 1))} — revenue this year as a "
-                          "percentage of last year, not the growth")
+                          "percentage of last year")
     else:
         wrong_base_txt = pc(wrong_base)
     opts = [pc(g), pc(i["ni_growth_pct"]), wrong_base_txt,
-            f"{m(i['revenue'] - prior)} — the DOLLAR change, not a percentage"]
+            f"{m(i['revenue'] - prior)} million (the dollar change)"]
     stem = (f"{P['name'].split('(')[0].strip()}'s revenue grew from {m(prior)} ({fy_prior(P)}) "
             f"to {m(i['revenue'])} ({fy(P)}). The **percentage growth** is closest to:")
     return ("3.6", "percentage change (revenue growth)", stem, opts,
@@ -289,7 +289,7 @@ def mc_d5(P):  # 3.4/3.6 opex reading
     i = P["is"]
     if i.get("opex") is not None:
         stem = (f"{P['name'].split('(')[0].strip()}'s **total operating expenses** (indirect costs of running "
-                f"the business, below the gross-profit line) for {fy(P)} were:")
+                f"the business, as opposed to cost of sales) for {fy(P)} were:")
         opts = [m(i["opex"]), m(i.get("cogs")) if i.get("cogs") else m(i["revenue"] * 0.42),
                 m(i["operating_income"]), m(i["revenue"])]
         return ("3.4", "operating expenses vs COGS", stem, opts,
@@ -303,7 +303,7 @@ def mc_d5(P):  # 3.4/3.6 opex reading
         return ("3.4", "operating expenses vs COGS", stem, opts, f"operating, S&GA expenses {m(se)}")
     # A-share variant: selling expenses
     se = i["selling_expense"]
-    stem = (f"{P['name'].split('(')[0].strip()}'s **selling expenses（销售费用）** for {fy(P)} — an operating "
+    stem = (f"{P['name'].split('(')[0].strip()}'s **selling expenses** for {fy(P)} — an operating "
             f"expense, not cost of sales — were:")
     opts = [m(se), m(i.get("cogs")), m(i["operating_income"]), m(i["revenue"])]
     return ("3.4", "operating expenses vs COGS", stem, opts, f"selling expenses {m(se)}")
@@ -327,7 +327,7 @@ def mc_d7(P):  # 3.7 A = L + E
     pb = P["bs_prior"]
     stem = (f"Which computation correctly **verifies the balance sheet equation** for "
             f"{P['name'].split('(')[0].strip()} at {P['date_bs']} (all in {u(P)})?")
-    opts = [f"Total liabilities {m(L)} + owners' equity {m(E)} = {m(L + E)} = total assets {m(A)}",
+    opts = [f"Total liabilities {m(L)} + owners' equity {m(E)} = total assets {m(A)}",
             f"Total liabilities {m(pb['total_liabilities'])} + owners' equity {m(E)} = total assets {m(A)}",
             f"Total assets {m(A)} − owners' equity {m(E)} = total current liabilities {m(b['total_current_liabilities'])}",
             f"Total assets {m(A)} + total liabilities {m(L)} = owners' equity {m(A + L)}"]
@@ -335,7 +335,7 @@ def mc_d7(P):  # 3.7 A = L + E
     return ("3.7", "A = L + OE checking mechanism", stem, opts, work)
 
 
-def mc_d8(P):  # 3.7 current ratio
+def mc_d8(P):  # 3.7 working-capital sufficiency: current ratio (teacher-approved extension)
     b = P["bs"]
     cr = b["current_ratio"]
     prior = P["bs_prior"]["current_ratio"]
@@ -343,8 +343,8 @@ def mc_d8(P):  # 3.7 current ratio
     opts = [f"{cr:.2f}", f"{(1 / cr):.2f}" if cr else "—", f"{d2:.2f}",
             m(b["working_capital"])]
     stem = (f"{P['name'].split('(')[0].strip()}'s **current ratio** at {P['date_bs']} "
-            f"(current assets ÷ current liabilities) is:")
-    return ("3.7", "current ratio", stem, opts,
+            f"(total current assets ÷ total current liabilities) is:")
+    return ("3.7", "current ratio (working-capital sufficiency)", stem, opts,
             f"{m(b['total_current_assets'])} ÷ {m(b['total_current_liabilities'])} = {cr:.2f}")
 
 
@@ -377,9 +377,10 @@ def mc_d11(P):  # 3.8 net change in cash
     opts = [m(c["net_change"]), m(c["op_cf"]), m(c["op_cf"] + c["inv_cf"]),
             m(c["end_cash"])]
     stem = (f"{P['name'].split('(')[0].strip()}'s cash flow statement for {fy(P)}: the **net increase/(decrease) "
-            f"in cash** (operating + investing + financing, plus FX effect) was:")
+            f"in cash** (operating + investing + financing, plus any FX effect shown on the statement) was:")
     return ("3.8", "net change in cash = O + I + F + FX", stem, opts,
-            f"{m(c['op_cf'])} + {m(c['inv_cf'])} + {m(c['fin_cf'])} + FX {m(c['fx'])} = {m(c['net_change'])}")
+            f"{m(c['op_cf'])} + {m(c['inv_cf'])} + {m(c['fin_cf'])} + FX "
+            f"{m(c['fx']) if c['fx'] is not None else '0 (no FX line on the statement)'} = {m(c['net_change'])}")
 
 
 def mc_d12(P):  # 3.8 capex section
@@ -428,9 +429,10 @@ def sa1(P):
                 f"(b) Compute the **gross margin for {fy_prior(P)}** and state whether it rose or fell. (2)\n\n"
                 f"(c) Name the **one expense or income line below gross profit** that moved by the largest amount "
                 f"between the two years, and give its two values. (2)\n\n"
-                f"(d) In one or two sentences: why did **net income** grow "
-                f"{pc(i['ni_growth_pct'])} while revenue grew {pc(i['rev_growth_pct'])}? Support it with one line "
-                f"from the statement. (3)")
+                f"(d) In one or two sentences: why did **net income** "
+                f"{'grow' if (i['ni_growth_pct'] or 0) >= 0 else 'fall'} "
+                f"{pc(abs(i['ni_growth_pct'] or 0))} while revenue grew {pc(i['rev_growth_pct'])}? "
+                f"Support it with one line from the statement. (3)")
         # biggest mover below gross profit
         cand = []
         for k in ("opex",):
@@ -468,14 +470,15 @@ def sa2(P):
     """3.7 balance sheet equation + working capital (10)."""
     b, bp = P["bs"], P["bs_prior"]
     name = P["name"].split("(")[0].strip()
-    neg = (" NOTE: equity is NEGATIVE for this company — the model answer explains what that means.)"
+    neg = (" Note: equity is NEGATIVE for this company — the model answer explains what that means."
            if b["total_equity"] < 0 else "")
-    stem = (f"**S2. The balance sheet (10 points).** Use {name}'s balance sheet in the Data Booklet{neg}\n\n"
+    stem = (f"**S2. The balance sheet (10 points).** Use {name}'s balance sheet in the Data Booklet.{neg}\n\n"
             f"(a) Verify the balance sheet equation **A = L + OE** at {P['date_bs']} using the actual numbers. (3)\n\n"
-            f"(b) Compute **working capital** (current assets − current liabilities) at both dates. (3)\n\n"
-            f"(c) Compute the **current ratio** at {P['date_bs']}. (1)\n\n"
-            f"(d) In one or two sentences: what does the working-capital position tell a **lender** about "
-            f"{name}'s ability to pay its short-term bills? Use your numbers. (3)")
+            f"(b) Compute **working capital** (total current assets − total current liabilities) at both dates. (3)\n\n"
+            f"(c) Compute the **current ratio** (total current assets ÷ total current liabilities) at "
+            f"{P['date_bs']}. (1)\n\n"
+            f"(d) In one or two sentences: what do your working-capital and current-ratio numbers tell a "
+            f"**lender** about {name}'s ability to pay its short-term bills? Use your numbers. (3)")
     work = (f"(a) {m(b['total_liabilities'])} + {m(b['total_equity'])} = {m(b['total_liabilities'] + b['total_equity'])} "
             f"= total assets {m(b['total_assets'])} ✓\n"
             f"(b) {m(b['total_current_assets'])} − {m(b['total_current_liabilities'])} = {m(b['working_capital'])}; "
@@ -509,7 +512,7 @@ def sa3(P):
         work = (f"(a) O {m(c['op_cf'])}; I {m(c['inv_cf'])}; F {m(c['fin_cf'])}\n"
                 f"(b) {m(c['op_cf'])} + {m(c['inv_cf'])} + {m(c['fin_cf'])} + FX {m(c['fx'])} = {m(c['net_change'])} ✓\n"
                 f"(c) model answers: VAT collected on top of revenue; collecting last year's receivables; "
-                f"advance payments/contract liabilities (合同负债) collected before delivery\n"
+                f"advance payments/contract liabilities collected before delivery\n"
                 f"(d) negative investing CF = the company is still buying/building long-term assets (expanding); "
                 f"for Haitian also heavy purchases of financial investments")
         return {"id": "S3", "topic": "3.8", "stem": stem, "work": work, "rules": 7,
@@ -518,8 +521,9 @@ def sa3(P):
                           "(d) 2 = 1 claim + 1 reason."}
     stem = (f"**S3. The cash flow statement (10 points).** Use {name}'s cash flow statement in the Data Booklet.\n\n"
             f"(a) Report the three net cash flows for {fy(P)}: **operating**, **investing**, **financing**. (3)\n\n"
-            f"(b) Show that operating + investing + financing (plus any FX effect) equals the **net increase/"
-            f"(decrease) in cash**, and that the beginning balance plus that change equals the ending balance. (2)\n\n"
+            f"(b) Show that operating + investing + financing (plus any FX effect shown on the statement) "
+            f"equals the **net increase/(decrease) in cash**, and that the beginning balance plus that change "
+            f"equals the ending balance. (2)\n\n"
             f"(c) Net income was {m(c['cf_net_income'])} but operating cash flow was {m(c['op_cf'])}. Name **two "
             f"lines from the statement** that explain part of the difference, with their values. (3)\n\n"
             f"(d) In one sentence: why can a profitable company still run out of cash? (2)")
@@ -544,13 +548,13 @@ def sa4(P, idx):
     be = 9000 + 500 * idx      # target break-even units
     fc = round(be * (P0 - vc), 0)   # fixed costs implied
     fc10 = round(fc * 1.10, 0)
-    stem = (f"**S4. Costs and break-even (10 points).** A café chain modeled on {P['name'].split('(')[0].strip()} "
-            f"plans a new drink bar:\n\n"
+    stem = (f"**S4. Costs and break-even (10 points).** A café chain is planning a new drink bar:\n\n"
             f"- Selling price **{cur(P)} {P0:.2f}** per cup; variable cost **{cur(P)} {vc:.2f}** per cup "
             f"(milk, cup, syrup); fixed costs **{cur(P)} {m(fc)}** per year (rent, base salaries, insurance).\n\n"
-            f"(a) Classify each cost below as **fixed or variable**, and as **direct or indirect** to the drink bar. "
-            f"(3)\n\n- Milk and cups — Rent of the bar — Manager's salary (paid regardless of sales) — "
-            f"Syrup per cup — Head-office accounting fees — Hourly barista wages per cup served\n\n"
+            f"(a) Classify each of the six costs below as **fixed or variable**, and as **direct or indirect** "
+            f"to the drink bar. (3)\n\n"
+            f"(i) Milk and cups (ii) Rent of the bar (iii) Manager's salary (paid regardless of sales) "
+            f"(iv) Syrup per cup (v) Head-office accounting fees (vi) Hourly barista wages per cup served\n\n"
             f"(b) Compute the **break-even number of cups** for the year. (4)\n\n"
             f"(c) The landlord raises rent by 10% (fixed costs become {cur(P)} {m(fc10)}). Compute the new "
             f"break-even. (2)\n\n"
@@ -562,7 +566,7 @@ def sa4(P, idx):
             f"= {be:,.0f} cups\n(c) {m(fc10)} ÷ {cm:.2f} = {fc10 / cm:,.0f} cups\n"
             f"(d) break-even shows the sales the bar must reach before interest and principal can be repaid")
     return {"id": "S4", "topic": "3.4+3.5", "stem": stem, "work": work, "rules": 8,
-            "rubric": "(a) 3 = 0.5 per correct cell (6 costs × 2 classifications, scaled); "
+            "rubric": "(a) 3 = 0.25 per correct cell (6 costs × fixed/variable + direct/indirect = 12 cells); "
                       f"(b) 4 = 1 formula + 1 contribution + 1 division + 1 answer {be:,}; "
                       f"(c) 2 = 1 method + 1 answer {fc10 / cm:,.0f}; (d) 1."}
 
@@ -609,7 +613,7 @@ def sa5(P, idx):
     sc = scenarios[idx % len(scenarios)]
     stem = (f"**S5. Ethics and financial reporting (10 points).** Read the scenario.\n\n"
             f"> {sc['body']}\n\n"
-            f"(a) Name the unethical/illegal practice shown, using the correct CED term. (3)\n\n"
+            f"(a) Name the unethical/illegal practice shown, using the correct term. (3)\n\n"
             f"(b) Explain in one or two sentences why the practice breaks the rules of honest financial "
             f"reporting (GAAP / transparency) and say **who is harmed**. (2)\n\n"
             f"(c) Distinguish this practice from its nearest neighbour (e.g., fraud vs embezzlement). (2)\n\n"
@@ -658,7 +662,7 @@ def clean_stmt_rows(rows, ncols=2):
 
 def booklet_md(pack, raw=None):
     """Markdown for the data booklet (two years, as reported)."""
-    cur_u = "CNY million（人民币百万元）" if pack.get("currency") == "CNY" else "US$ million"
+    cur_u = "CNY million" if pack.get("currency") == "CNY" else "US$ million"
     title = f"{pack['name']} — Data Booklet"
     lines = [f"# DATA BOOKLET — {title}", "",
              f"*All figures as reported, in {cur_u}. Two most recent periods.*", ""]
@@ -667,11 +671,11 @@ def booklet_md(pack, raw=None):
     if pack.get("currency") == "CNY":
         books = pack["booklet"]
         specs = [
-            ("CONSOLIDATED INCOME STATEMENT（合并利润表）", books["is"],
+            ("CONSOLIDATED INCOME STATEMENT", books["is"],
              pack["date_is"] + " · prior: " + pack["date_is_prior"]),
-            ("CONSOLIDATED BALANCE SHEET（合并资产负债表）", books["bs"],
+            ("CONSOLIDATED BALANCE SHEET", books["bs"],
              pack["date_bs"] + " · prior: " + pack["date_bs_prior"]),
-            ("CONSOLIDATED STATEMENT OF CASH FLOWS（合并现金流量表）", books["cf"], "FY2025 · prior: FY2024"),
+            ("CONSOLIDATED STATEMENT OF CASH FLOWS", books["cf"], "FY2025 · prior: FY2024"),
         ]
         for title_s, rows, dates in specs:
             lines += [f"## {title_s}", f"*{dates}*", "",
@@ -732,13 +736,16 @@ def _as_pct(t):
 
 
 def _as_num(t):
-    s = t.replace(",", "").strip("()")
-    if s.startswith("—") or not s:
+    s = t.replace(",", "").strip()
+    neg = s.startswith("(") and s.endswith(")")
+    s = s.strip("()").replace("—", "")
+    if not s:
         return None
     try:
-        return float(s)
+        v = float(s)
     except ValueError:
         return None
+    return -v if neg else v
 
 
 def distinctify(opts):
@@ -812,7 +819,7 @@ def build_version(vletter, key, short, packs, raws, seed_base):
     L.append("")
     L.append("**AP Business with Personal Finance · Unit 3 (CED 3.3–3.9) · 100 points · 90 minutes**")
     L.append("")
-    L.append("**Name: ______________________　Class: __________　Date: __________**")
+    L.append("**Name: ______________________ Class: __________ Date: __________**")
     L.append("")
     L.append("## Instructions")
     L.append("")
@@ -864,7 +871,7 @@ def build_version(vletter, key, short, packs, raws, seed_base):
     K.append("")
     K.append("## Section A answers")
     K.append("")
-    K.append("| Q | Answer | Topic | 考点 | Working |")
+    K.append("| Q | Answer | Topic | Focus | Working |")
     K.append("|---|---|---|---|---|")
     for q in mc:
         K.append(f"| Q{q['no']} | **{q['ans']}** | {q['topic']} | {q['concept']} | {q['work']} |")
