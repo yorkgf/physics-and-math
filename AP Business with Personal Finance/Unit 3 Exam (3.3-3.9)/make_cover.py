@@ -10,7 +10,10 @@
 沿用期中考试封面原样。坐标取自 Cover.original.pdf 的字形框，字体用度量兼容
 Times New Roman 的 Liberation Serif。
 
-    python3 make_cover.py            # -> Cover — Quiz 3.pdf
+    python3 make_cover.py            # -> Cover — Quiz 3.pdf（通用封面）
+
+build_quiz3_exam.py 也会调用 build_cover(version="A")，生成标题为
+“AP Business & Finance (A)”的分版本封面；B–G 同理。
 """
 from __future__ import annotations
 
@@ -97,19 +100,27 @@ html,body { margin:0; padding:0; }
 """
 
 
-def main() -> int:
+def build_cover(version: str | None = None, out: Path = OUT) -> Path:
+    """生成两页封面；version 为 A–G 时，在英文首页标题末尾标注版本。"""
+    if version is not None and version not in "ABCDEFG":
+        raise ValueError("version 必须是 A–G 中的单个字母，或 None")
     if not MID.exists():
-        print(f"缺少期中封面: {MID}")
-        return 1
+        raise FileNotFoundError(f"缺少期中封面: {MID}")
     if not LOGO.exists():
-        print(f"缺少校徽锁版图: {LOGO}")
-        return 1
+        raise FileNotFoundError(f"缺少校徽锁版图: {LOGO}")
 
     tmpdir = Path(tempfile.mkdtemp(prefix="cover_"))
     (tmpdir / "cover_logo.jpg").write_bytes(LOGO.read_bytes())
     html = tmpdir / "cover_p1.html"
     p1 = tmpdir / "cover_p1.pdf"
-    html.write_text(PAGE1_HTML, encoding="utf-8")
+    page1_html = PAGE1_HTML
+    if version:
+        page1_html = page1_html.replace(
+            "AP Business &amp; Finance</div>",
+            f"AP Business &amp; Finance ({version})</div>",
+            1,
+        )
+    html.write_text(page1_html, encoding="utf-8")
     subprocess.run(
         ["uv", "run", "--with", "weasyprint", "weasyprint", str(html), str(p1)],
         check=True,
@@ -120,9 +131,18 @@ def main() -> int:
     w = PdfWriter()
     w.add_page(new.pages[0])   # 重排后的英文封面
     w.add_page(mid.pages[1])   # 中文考生须知 + 诚信考试承诺书（原样复用）
-    with open(OUT, "wb") as f:
+    with open(out, "wb") as f:
         w.write(f)
-    print(f"已生成: {OUT.name}（2 页）")
+    print(f"已生成: {out.name}（2 页{'' if version is None else f'，Version {version}'}）")
+    return out
+
+
+def main() -> int:
+    try:
+        build_cover()
+    except FileNotFoundError as exc:
+        print(exc)
+        return 1
     return 0
 
 

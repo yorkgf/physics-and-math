@@ -4,17 +4,34 @@ unit: 3
 topics: "3.3–3.9"
 exam-date: 2026-12-18
 minutes: 90
-copies: 21
-rotation: "A–G × 3"
+question-copies: 21
+data-booklet-copies: 40
+question-rotation: "A–G × 3"
+data-booklet-rotation: "A–G × 5 + A–E"
 built: 2026-12-07
 ---
 
-# Quiz 3 — 2026-12-18（21 份，A–G 轮转 3 遍）
+# Quiz 3 — 2026-12-18（试题 21 份 + 财务报表附表 40 份）
 
-**打印合订本：[[Quiz 3 — 21 Copies (A–G ×3)]]**（336 页 / 双面 168 张纸）
+**打印合订本：[[Quiz 3 — Print Pack (Questions ×21 + Data Booklets ×40)]]**
+（412 页 / 双面 206 张纸）
 
-题源为 [[Unit 3 Final Exam (Version A — Apple)]] 至 [[Unit 3 Final Exam (Version G — Haitian)]] 的 7 套平行卷，
-按 **A B C D E F G** 循环 3 遍，共 21 本。每本封面沿用期中考试的式样（考前须知 + 中文考生常规要求与诚信考试承诺书）。
+题源为 [[Unit 3 Final Exam (Version A — Apple)]] 至 [[Unit 3 Final Exam (Version G — Haitian)]] 的 7 套平行卷。
+由于部分学生机考，打印合订本分为前后两部分：**试题只印 21 份，财务报表附表单独印 40 份**。
+试题部分不再附带财务报表，避免重复打印。
+
+| 部分 | 内容与顺序 | 每份页数 | 份数 | 小计 |
+|---|---|---:|---:|---:|
+| 试题 | 封面 2 页 + 题目 10 页；A–G 循环 3 遍 | 12 | 21 | 252 页 |
+| 财务报表附表 | DATA BOOKLET 3 页 + 空白 1 页；A–G 循环 5 遍后追加 A–E | 4 | 40 | 160 页 |
+| **合计** | 试题在前，附表在后 | — | — | **412 页 / 206 张纸** |
+
+试题 A–G 各 3 份；附表 A–E 各 6 份、F–G 各 5 份。
+每份试题封面沿用期中考试的式样（考前须知 + 中文考生常规要求与诚信考试承诺书），
+英文封面标题标注对应版本：**AP Business & Finance (A)** 至 **(G)**。
+每份附表首页大标题标注 **DATA BOOKLET — QUIZ 3 VERSION A–G**，并注明对应公司；
+页脚也保留版本号，便于机考学生核对手中附表与机考试卷是否一致。
+附表每份补足 4 页，确保双面打印时下一份从纸张正面开始。
 
 ## 试卷结构（每本 100 分）
 
@@ -40,11 +57,11 @@ built: 2026-12-07
 | 考试时间 | 120 mins | **90 mins** |
 | 考试日期 | Nov. 10, 2026 | **Dec. 18, 2026** |
 | 计算器 | 不允许（部分 section） | **全卷允许**（安静、非可编程计算器） |
-| 卷别 | A/B/C × 若干 | **A–G × 3 = 21 本** |
+| 卷别 | A/B/C × 若干 | **试题 A–G ×3 = 21 份；附表 A–G 循环 = 40 份** |
 | MC / SA 配比 | 45% / 55% | **30 题 60% / 4 题 40%** |
 | 3.9 Ethics | 有简答题 S5 | **仅选择题（Q23–Q29）** |
 | 简答题答题区 | 每道大题末尾集中空行 | **每个小题 (a)–(d) 后 4 行带下划线的答题线** |
-| DATA BOOKLET | 混排在卷内 | **单独成册放在最后，可撕下** |
+| DATA BOOKLET | 混排在卷内 | **独立打印 40 份，纸考与机考学生均可使用** |
 
 ## 每本装订顺序（16 页 / 双面 8 张纸）
 
@@ -68,7 +85,7 @@ DATA BOOKLET 在所有版本中都落在小册第 13 页（正文第 11 页，�
 
 ## 文件
 
-- 合订本：[[Quiz 3 — 21 Copies (A–G ×3)]]
+- 打印合订本：[[Quiz 3 — Print Pack (Questions ×21 + Data Booklets ×40)]]（试题 21 份 + 附表 40 份）
 - 单卷：[[Quiz 3 (Version A — Apple)]] · [[Quiz 3 (Version B — Delta)]] · [[Quiz 3 (Version C — Walmart)]] · [[Quiz 3 (Version D — Nike)]] · [[Quiz 3 (Version E — McDonald's)]] · [[Quiz 3 (Version F — Yili)]] · [[Quiz 3 (Version G — Haitian)]]
 - 教师用：[[Quiz 3 — Answer Key (All Versions)]]（23 页，7 版答案 + Section B 范文与评分细则）
 
@@ -78,7 +95,7 @@ DATA BOOKLET 在所有版本中都落在小册第 13 页（正文第 11 页，�
 cd "AP Business with Personal Finance/Unit 3 Exam (3.3-3.9)"
 python3 exam_build.py        # 重新生成 7 套卷源（30 MC + 4 SA）+ 答案册
 python3 make_cover.py        # 生成 Quiz 3 封面（日期 12/18、90 mins、允许计算器）
-python3 build_quiz3_exam.py  # 生成 7 本单卷 + 21 本合订本 + 答案册
+python3 build_quiz3_exam.py  # 生成 7 本完整单卷 + 打印合订本（试题 21 份、附表 40 份）+ 答案册
 ```
 
 页脚为 `AP Business with Personal Finance · Quiz 3 · Version X · Page n / N`，
