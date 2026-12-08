@@ -163,15 +163,20 @@ def build_doc(
 
 
 def weasyprint_cmd() -> list[str]:
-    cmd = ["uv", "run", "--with", "weasyprint", "weasyprint"]
     local = shutil.which("weasyprint")
     if local:
         try:
             subprocess.run([local, "--version"], capture_output=True, check=True, timeout=60)
-            cmd = [local]
+            return [local]
         except (subprocess.CalledProcessError, OSError):
             pass  # 本地这个是坏的（模块缺失），改用 uv
-    return cmd
+    # 依赖已在本地缓存：--offline 优先，避免断网/网络超时把整批渲染打断
+    try:
+        subprocess.run(["uv", "run", "--offline", "--with", "weasyprint", "weasyprint",
+                        "--version"], capture_output=True, check=True, timeout=60)
+        return ["uv", "run", "--offline", "--with", "weasyprint", "weasyprint"]
+    except (subprocess.CalledProcessError, OSError, subprocess.TimeoutExpired):
+        return ["uv", "run", "--with", "weasyprint", "weasyprint"]
 
 
 def render_pdf(

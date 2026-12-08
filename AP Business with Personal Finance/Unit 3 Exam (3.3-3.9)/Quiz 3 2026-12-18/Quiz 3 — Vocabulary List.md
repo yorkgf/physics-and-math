@@ -1,0 +1,200 @@
+---
+type: vocabulary-list
+exam: "Quiz 3"
+unit: 3
+topics: "3.3–3.9"
+---
+
+# Quiz 3 — Vocabulary List
+
+## Formulas
+
+| Term | Formula |
+|---|---|
+| Gross profit 毛利 | revenue − cost of sales |
+| Gross margin 毛利率 | gross profit ÷ revenue |
+| Net profit margin 净利率 | net income ÷ revenue |
+| Dollar change 变动额 | current year − prior year |
+| Percentage growth 增长率 | (current − prior) ÷ prior × 100% |
+| Working capital 营运资本 | total current assets − total current liabilities |
+| Current ratio 流动比率 | total current assets ÷ total current liabilities |
+| Balance sheet equation 会计恒等式 | A = L + OE |
+| Equity / Net worth 净资产 | total assets − total liabilities |
+| Break-even units 盈亏平衡销量 | fixed costs ÷ (selling price − variable cost per unit) |
+| Annual rate of return 年回报率 | (dividend + capital gain) ÷ purchase price |
+| Cash flow check 现金流勾稽 | O + I + F + FX = net change in cash |
+| Cash balance check 现金余额勾稽 | beginning cash + net change = ending cash |
+
+## 3.3 Accounting & Financial Management
+
+| Term | 中文 | 解释 |
+|---|---|---|
+| financial accountant | 财务会计 | 为外部使用者编制报告 |
+| managerial accountant | 管理会计 | 为内部管理者提供决策信息 |
+| internal stakeholders | 内部利益相关者 | 管理者、员工等公司内部的人 |
+| external stakeholders | 外部利益相关者 | 股东、投资者、贷款人、供应商 |
+| shareholders | 股东 | 公司的所有者 |
+| investors | 投资者 | 提供资金、期望回报的人 |
+| lenders | 贷款人 | 借钱给公司、收利息的人 |
+| accounting department | 会计部门 | 记录与报告 |
+| finance department | 财务部门 | 分析数据、推荐策略 |
+| GAAP | 通用会计准则 | 一致、完整披露所有财务信息 |
+| disclosure | 披露 | 公开报告财务信息 |
+| asset | 资产 | 企业拥有的有价值的东西 |
+| liability | 负债 | 企业欠别人的钱 |
+| equity | 权益 | 资产减去负债 |
+| owner's equity | 所有者权益 | 企业净资产 |
+| net worth | 净资产 | A − L |
+| retained earnings | 留存收益 | 历年累积未分配利润 |
+| accounts payable | 应付账款 | 欠供应商的钱 |
+| deferred revenue | 递延收入 | 已收款未交货 |
+| accounts receivable | 应收账款 | 客户欠公司的钱 |
+| inventories | 存货 | 待售商品 |
+| property, plant and equipment | 厂房设备 | 长期固定资产 |
+| cash and cash equivalents | 现金及等价物 | 流动性最强的资产 |
+
+## 3.4 Business Expenses
+
+| Term | 中文 | 解释 |
+|---|---|---|
+| fixed expense | 固定成本 | 产量变化时总额不变 |
+| variable expense | 变动成本 | 随产量变化 |
+| one-time start-up expenditure | 一次性启动支出 | 只发生一次 |
+| initial expense | 初始费用 | 开业初期发生 |
+| ongoing operating cost | 持续经营成本 | 重复发生 |
+| direct cost | 直接成本 | 可直接归入某产品 |
+| indirect cost | 间接成本 | 不能直接归入某产品 |
+| cost of goods sold (COGS) | 销货成本 | 已售产品的直接成本 |
+| cost of sales | 销售成本 | 服务企业的直接人工成本 |
+| operating expenses (opex) | 营业费用 | 毛利之下的费用 |
+| selling, general & administrative | 销售管理费用 | SG&A |
+| research & development | 研发费用 | R&D |
+| break-even point | 盈亏平衡点 | 总收入 = 总成本 |
+| selling price per unit | 单位售价 | 每件售价 |
+| variable cost per unit | 单位变动成本 | 每件变动成本 |
+| contribution per unit | 单位边际贡献 | 售价 − 单位变动成本 |
+
+## 3.5 Financial Capital
+
+| Term | 中文 | 解释 |
+|---|---|---|
+| financial capital | 金融资本 | 企业所需资金 |
+| debt financing | 债务融资 | 借钱，还本付息 |
+| bank loan | 银行贷款 | 债务融资的一种 |
+| equity financing | 股权融资 | 卖股份换资金 |
+| shares | 股份 | 所有权份额 |
+| stock | 股票 | 股份的凭证 |
+| investor | 投资人 | 买股票成为部分所有者 |
+| lender | 贷款人 | 借钱给公司的人 |
+| corporate bond | 公司债券 | 公司借款凭证 |
+| interest | 利息 | 借款成本 |
+| dividend | 股利 | 分给股东的利润 |
+| primary market | 一级市场 | 首次发行新证券 |
+| secondary market | 二级市场 | 已发行证券转售 |
+| purchase price | 买入价 | 投资成本 |
+| capital gain | 资本利得 | 售价 − 买入价 |
+| annual rate of return | 年回报率 | (股利 + 资本利得) ÷ 买入价 |
+
+## 3.6 The Income Statement
+
+| Term | 中文 | 解释 |
+|---|---|---|
+| income statement | 收益表 | 一段时间的收入与利润 |
+| revenue | 营业收入 | 卖东西赚的钱 |
+| net sales | 净销售额 | 收入 |
+| cost of sales | 销售成本 | 直接成本 |
+| gross profit | 毛利 | revenue − cost of sales |
+| gross margin | 毛利率 | gross profit ÷ revenue |
+| operating expenses | 营业费用 | 毛利之下的费用 |
+| operating income | 营业利润 | 毛利 − 营业费用 |
+| operating margin | 营业利润率 | operating income ÷ revenue |
+| other income/(expense) | 其他收入/支出 | 非主营损益 |
+| income before taxes | 税前利润 | 缴税前利润 |
+| provision for income taxes | 所得税费用 | 应交所得税 |
+| net income | 净利润 | 最终利润 |
+| net profit margin | 净利率 | net income ÷ revenue |
+| income statement ladder | 收益表阶梯 | revenue → gross profit → operating income → net income |
+| percentage growth | 增长率 | (本年 − 上年) ÷ 上年 |
+| dollar change | 变动额 | 本年 − 上年 |
+
+## 3.7 Balance Sheet & Net Worth
+
+| Term | 中文 | 解释 |
+|---|---|---|
+| balance sheet | 资产负债表 | 某一时点的财务状况 |
+| current assets | 流动资产 | 一年内可变现 |
+| non-current assets | 非流动资产 | 长期资产 |
+| total assets | 资产总额 | 全部资产 |
+| current liabilities | 流动负债 | 一年内要还 |
+| non-current liabilities | 非流动负债 | 一年后要还 |
+| total liabilities | 负债总额 | 全部负债 |
+| shareholders' equity | 股东权益 | A − L |
+| working capital | 营运资本 | 流动资产 − 流动负债 |
+| current ratio | 流动比率 | 流动资产 ÷ 流动负债 |
+| short-term bills | 短期账单 | 一年内要付的款 |
+
+## 3.8 The Cash Flow Statement
+
+| Term | 中文 | 解释 |
+|---|---|---|
+| cash flow statement | 现金流量表 | 现金流入流出 |
+| operating activities | 经营活动 | 日常经营现金 |
+| investing activities | 投资活动 | 买卖资产现金 |
+| financing activities | 筹资活动 | 借还钱、股利现金 |
+| capital expenditures (capex) | 资本支出 | 购买固定资产 |
+| net increase/(decrease) in cash | 现金净变动 | O + I + F + FX |
+| beginning cash balance | 期初现金 | 年初现金 |
+| ending cash balance | 期末现金 | 期初 + 净变动 |
+| FX effect | 汇率影响 | 汇率调节项 |
+| cash generated by operations | 经营现金 | 可能与净利润不同 |
+| dividends paid | 支付股利 | 筹资流出 |
+| repayments of debt | 偿还借款 | 筹资流出 |
+| proceeds from debt | 借款收入 | 筹资流入 |
+| repurchase of stock | 回购股票 | 筹资流出 |
+| profitable but out of cash | 盈利但缺现金 | 利润 ≠ 现金 |
+
+## 3.9 Ethics & Financial Reporting
+
+| Term | 中文 | 解释 |
+|---|---|---|
+| fraud | 欺诈 | 谎报或伪造财务数据 |
+| embezzlement | 挪用公款 | 偷走经手的钱 |
+| bribery | 行贿受贿 | 给好处影响决策 |
+| misuse of funds | 滥用资金 | 公款私用 |
+| tax evasion | 逃税 | 谎报收入少缴税，违法 |
+| tax avoidance | 避税 | 合法少缴税 |
+| lack of transparency | 缺乏透明度 | 隐瞒重要信息 |
+| falsifying financial statements | 伪造财务报表 | 在报表中造假 |
+| audit | 审计 | 独立第三方年度审查 |
+| independent accounting firm | 独立会计师事务所 | 审计上市公司 |
+| internal controls | 内部控制 | 防止错误与舞弊的流程 |
+| code of conduct | 行为准则 | 公司行为规范 |
+| professional ethics code | 专业道德守则 | 诚实、正直、透明、客观、保密 |
+| separation of duties | 职责分离 | 记账、收钱、盘点分开 |
+| cash-handling processes | 现金处理流程 | 收银、对账、盘点 |
+| stock price | 股价 | 粉饰动机之一 |
+| loan terms | 贷款条件 | 粉饰动机之一 |
+| taxes | 税 | 粉饰动机之一 |
+| honest reporting | 诚实报告 | GAAP 要求 |
+| financial reporting | 财务报告 | 对外披露财务信息 |
+
+## Comparison
+
+| 对比 | 区分 |
+|---|---|
+| financial vs managerial accountant | 外部 vs 内部 |
+| accounting vs finance | 记录报告 vs 分析建议 |
+| asset vs liability vs equity | 拥有 vs 欠别人 vs 净资产 |
+| fixed vs variable cost | 总额不变 vs 随产量变化 |
+| direct vs indirect cost | 能直接归属 vs 不能 |
+| COGS vs cost of sales | 制造/零售 vs 服务企业 |
+| loan vs shares | 还本付息 vs 成为所有者 |
+| bond vs stock | 贷款人 vs 所有者 |
+| primary vs secondary market | 首发 vs 转售 |
+| gross vs net margin | 毛利 vs 净利 |
+| working capital vs current ratio | 差额 vs 比率 |
+| operating vs investing vs financing | 经营 vs 资产 vs 融资 |
+| capex vs dividend | 投资流出 vs 筹资流出 |
+| audit vs internal controls | 外部 vs 内部 |
+| fraud vs embezzlement vs bribery | 造假 vs 偷钱 vs 给好处 |
+| tax evasion vs tax avoidance | 违法 vs 合法 |

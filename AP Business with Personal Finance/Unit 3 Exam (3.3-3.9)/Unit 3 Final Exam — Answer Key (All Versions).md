@@ -34,7 +34,12 @@
 | Q22 | **B** | 3.8 | investing activities = capex | capex (9,041) is an investing outflow |
 | Q23 | **B** | 3.9 | fraud vs embezzlement vs lack of transparency | CED 3.9.A.1 |
 | Q24 | **A** | 3.9 | audit vs internal controls | CED 3.9.B.2 / 3.9.B.4 |
-| Q25 | **A** | 3.5 | annual rate of return | (2.50 + 5.46) ÷ 84.00 = 9.48% → 9.5% |
+| Q25 | **A** | 3.9 | access to business cash creates opportunity | CED 3.9.A.2 |
+| Q26 | **D** | 3.9 | incentives to misstate financial position | CED 3.9.A.3 |
+| Q27 | **D** | 3.9 | unethical practices are illegal in most countries | CED 3.9.B.1 |
+| Q28 | **B** | 3.9 | professional ethics codes | CED 3.9.B.3 |
+| Q29 | **C** | 3.9 | tax evasion vs tax avoidance | CED 3.9.A.1 / 3.9.B.1 |
+| Q30 | **A** | 3.5 | annual rate of return | (2.50 + 5.46) ÷ 84.00 = 9.48% → 9.5% |
 
 ## Section B model answers & rubrics
 
@@ -80,17 +85,6 @@
 
 **Rubric:** (a) 3 = 0.25 per correct cell (6 costs × fixed/variable + direct/indirect = 12 cells); (b) 4 = 1 formula + 1 contribution + 1 division + 1 answer 9,500; (c) 2 = 1 method + 1 answer 10,450; (d) 1.
 
-### S5 (3.9)
-
-**Model answer / key numbers:**
-
-> (a) EMBEZZLEMENT — stealing money entrusted to you (with records falsified to hide it)
-> (b) the company's owners and lenders are deprived of assets; the financial statements no longer report the true cash position, which violates GAAP's full and honest disclosure
-> (c) The falsified register entries edge toward fraud; the core act is embezzlement — theft by someone entrusted with funds. Fraud = misrepresenting data; embezzlement = stealing.
-> (d) cash-handling processes: separation of duties (one person logs, another counts), daily till reconciliation, surprise counts; backed by the code of conduct
-
-**Rubric:** (a) 3 = correct CED term (fraud / embezzlement / bribery / misuse of funds / lack of transparency); (b) 2 = 1 GAAP/transparency point + 1 harmed party; (c) 2 = correct contrast; (d) 3 = 1 named control + 1 internal/external + 1 why it works.
-
 ## Coverage check
 
 | Topic | MC items | SA |
@@ -101,8 +95,8 @@
 | 3.6 | 4 | S1 |
 | 3.7 | 4 | S2 |
 | 3.8 | 3 | S3 |
-| 3.9 | 2 | S5 |
-| **Total** | **25 × 2 = 50** | **5 × 10 = 50** |
+| 3.9 | 7 | — |
+| **Total** | **30 × 2 = 60** | **4 × 10 = 40** |
 
 
 ---
@@ -139,7 +133,12 @@
 | Q22 | **C** | 3.8 | investing activities = capex | capex (4,499) is an investing outflow |
 | Q23 | **C** | 3.9 | fraud vs embezzlement vs lack of transparency | CED 3.9.A.1 |
 | Q24 | **C** | 3.9 | audit vs internal controls | CED 3.9.B.2 / 3.9.B.4 |
-| Q25 | **C** | 3.5 | annual rate of return | (3.00 + 6.16) ÷ 88.00 = 10.41% → 10.4% |
+| Q25 | **C** | 3.9 | access to business cash creates opportunity | CED 3.9.A.2 |
+| Q26 | **A** | 3.9 | incentives to misstate financial position | CED 3.9.A.3 |
+| Q27 | **A** | 3.9 | unethical practices are illegal in most countries | CED 3.9.B.1 |
+| Q28 | **D** | 3.9 | professional ethics codes | CED 3.9.B.3 |
+| Q29 | **B** | 3.9 | tax evasion vs tax avoidance | CED 3.9.A.1 / 3.9.B.1 |
+| Q30 | **D** | 3.5 | annual rate of return | (3.00 + 6.16) ÷ 88.00 = 10.41% → 10.4% |
 
 ## Section B model answers & rubrics
 
@@ -185,17 +184,6 @@
 
 **Rubric:** (a) 3 = 0.25 per correct cell (6 costs × fixed/variable + direct/indirect = 12 cells); (b) 4 = 1 formula + 1 contribution + 1 division + 1 answer 10,000; (c) 2 = 1 method + 1 answer 11,000; (d) 1.
 
-### S5 (3.9)
-
-**Model answer / key numbers:**
-
-> (a) lack of transparency → FRAUD (misleading disclosure)
-> (b) GAAP and financial-market regulations exist so investors get accurate information; hiding debt misleads lenders and shareholders and inflates the apparent net worth
-> (c) No cash was stolen — this is misrepresentation by omission and statement, i.e. fraud/lack of transparency, not embezzlement (theft).
-> (d) independent audit confirming the balance sheet against debt confirmations from banks; disclosure committee; code of conduct with whistleblower channel
-
-**Rubric:** (a) 3 = correct CED term (fraud / embezzlement / bribery / misuse of funds / lack of transparency); (b) 2 = 1 GAAP/transparency point + 1 harmed party; (c) 2 = correct contrast; (d) 3 = 1 named control + 1 internal/external + 1 why it works.
-
 ## Coverage check
 
 | Topic | MC items | SA |
@@ -206,8 +194,8 @@
 | 3.6 | 4 | S1 |
 | 3.7 | 4 | S2 |
 | 3.8 | 3 | S3 |
-| 3.9 | 2 | S5 |
-| **Total** | **25 × 2 = 50** | **5 × 10 = 50** |
+| 3.9 | 7 | — |
+| **Total** | **30 × 2 = 60** | **4 × 10 = 40** |
 
 
 ---
@@ -244,7 +232,12 @@
 | Q22 | **B** | 3.8 | investing activities = capex | capex (26,642) is an investing outflow |
 | Q23 | **D** | 3.9 | fraud vs embezzlement vs lack of transparency | CED 3.9.A.1 |
 | Q24 | **B** | 3.9 | audit vs internal controls | CED 3.9.B.2 / 3.9.B.4 |
-| Q25 | **C** | 3.5 | annual rate of return | (3.50 + 6.90) ÷ 92.00 = 11.30% → 11.3% |
+| Q25 | **C** | 3.9 | access to business cash creates opportunity | CED 3.9.A.2 |
+| Q26 | **B** | 3.9 | incentives to misstate financial position | CED 3.9.A.3 |
+| Q27 | **C** | 3.9 | unethical practices are illegal in most countries | CED 3.9.B.1 |
+| Q28 | **A** | 3.9 | professional ethics codes | CED 3.9.B.3 |
+| Q29 | **A** | 3.9 | tax evasion vs tax avoidance | CED 3.9.A.1 / 3.9.B.1 |
+| Q30 | **A** | 3.5 | annual rate of return | (3.50 + 6.90) ÷ 92.00 = 11.30% → 11.3% |
 
 ## Section B model answers & rubrics
 
@@ -290,17 +283,6 @@
 
 **Rubric:** (a) 3 = 0.25 per correct cell (6 costs × fixed/variable + direct/indirect = 12 cells); (b) 4 = 1 formula + 1 contribution + 1 division + 1 answer 10,500; (c) 2 = 1 method + 1 answer 11,550; (d) 1.
 
-### S5 (3.9)
-
-**Model answer / key numbers:**
-
-> (a) BRIBERY (and misuse of the company's funds through overpayment)
-> (b) it corrupts the company's spending decisions; the inflated costs flow into COGS/operating expenses and misstate profit, breaking GAAP's honest reporting
-> (c) No one altered the statements directly — the dishonesty is in the procurement decision. It is bribery (offering/taking value to influence a decision), not fraud on the statements.
-> (d) codes of conduct + procurement controls: competitive bids, approval limits, audit of supplier contracts
-
-**Rubric:** (a) 3 = correct CED term (fraud / embezzlement / bribery / misuse of funds / lack of transparency); (b) 2 = 1 GAAP/transparency point + 1 harmed party; (c) 2 = correct contrast; (d) 3 = 1 named control + 1 internal/external + 1 why it works.
-
 ## Coverage check
 
 | Topic | MC items | SA |
@@ -311,8 +293,8 @@
 | 3.6 | 4 | S1 |
 | 3.7 | 4 | S2 |
 | 3.8 | 3 | S3 |
-| 3.9 | 2 | S5 |
-| **Total** | **25 × 2 = 50** | **5 × 10 = 50** |
+| 3.9 | 7 | — |
+| **Total** | **30 × 2 = 60** | **4 × 10 = 40** |
 
 
 ---
@@ -349,7 +331,12 @@
 | Q22 | **A** | 3.8 | investing activities = capex | capex (684) is an investing outflow |
 | Q23 | **B** | 3.9 | fraud vs embezzlement vs lack of transparency | CED 3.9.A.1 |
 | Q24 | **C** | 3.9 | audit vs internal controls | CED 3.9.B.2 / 3.9.B.4 |
-| Q25 | **B** | 3.5 | annual rate of return | (4.00 + 7.68) ÷ 96.00 = 12.17% → 12.2% |
+| Q25 | **B** | 3.9 | access to business cash creates opportunity | CED 3.9.A.2 |
+| Q26 | **C** | 3.9 | incentives to misstate financial position | CED 3.9.A.3 |
+| Q27 | **C** | 3.9 | unethical practices are illegal in most countries | CED 3.9.B.1 |
+| Q28 | **C** | 3.9 | professional ethics codes | CED 3.9.B.3 |
+| Q29 | **C** | 3.9 | tax evasion vs tax avoidance | CED 3.9.A.1 / 3.9.B.1 |
+| Q30 | **A** | 3.5 | annual rate of return | (4.00 + 7.68) ÷ 96.00 = 12.17% → 12.2% |
 
 ## Section B model answers & rubrics
 
@@ -395,17 +382,6 @@
 
 **Rubric:** (a) 3 = 0.25 per correct cell (6 costs × fixed/variable + direct/indirect = 12 cells); (b) 4 = 1 formula + 1 contribution + 1 division + 1 answer 11,000; (c) 2 = 1 method + 1 answer 12,100; (d) 1.
 
-### S5 (3.9)
-
-**Model answer / key numbers:**
-
-> (a) falsifying financial statements — FRAUD
-> (b) GAAP requires consistent disclosure of all positive and negative information each period; recording unearned revenue misrepresents performance and misleads shareholders, investors and lenders who rely on the statements
-> (c) Embezzlement is STEALING funds you have access to; nothing is stolen here — records are lied about. Fraud = deception; embezzlement = theft.
-> (d) an independent external audit (required annually for public companies) — auditors test revenue against shipping documents; plus the company's code of conduct
-
-**Rubric:** (a) 3 = correct CED term (fraud / embezzlement / bribery / misuse of funds / lack of transparency); (b) 2 = 1 GAAP/transparency point + 1 harmed party; (c) 2 = correct contrast; (d) 3 = 1 named control + 1 internal/external + 1 why it works.
-
 ## Coverage check
 
 | Topic | MC items | SA |
@@ -416,8 +392,8 @@
 | 3.6 | 4 | S1 |
 | 3.7 | 4 | S2 |
 | 3.8 | 3 | S3 |
-| 3.9 | 2 | S5 |
-| **Total** | **25 × 2 = 50** | **5 × 10 = 50** |
+| 3.9 | 7 | — |
+| **Total** | **30 × 2 = 60** | **4 × 10 = 40** |
 
 
 ---
@@ -454,7 +430,12 @@
 | Q22 | **B** | 3.8 | investing activities = capex | capex (3,365) is an investing outflow |
 | Q23 | **D** | 3.9 | fraud vs embezzlement vs lack of transparency | CED 3.9.A.1 |
 | Q24 | **C** | 3.9 | audit vs internal controls | CED 3.9.B.2 / 3.9.B.4 |
-| Q25 | **C** | 3.5 | annual rate of return | (4.50 + 8.50) ÷ 100.00 = 13.00% → 13.0% |
+| Q25 | **C** | 3.9 | access to business cash creates opportunity | CED 3.9.A.2 |
+| Q26 | **D** | 3.9 | incentives to misstate financial position | CED 3.9.A.3 |
+| Q27 | **D** | 3.9 | unethical practices are illegal in most countries | CED 3.9.B.1 |
+| Q28 | **C** | 3.9 | professional ethics codes | CED 3.9.B.3 |
+| Q29 | **D** | 3.9 | tax evasion vs tax avoidance | CED 3.9.A.1 / 3.9.B.1 |
+| Q30 | **C** | 3.5 | annual rate of return | (4.50 + 8.50) ÷ 100.00 = 13.00% → 13.0% |
 
 ## Section B model answers & rubrics
 
@@ -501,17 +482,6 @@
 
 **Rubric:** (a) 3 = 0.25 per correct cell (6 costs × fixed/variable + direct/indirect = 12 cells); (b) 4 = 1 formula + 1 contribution + 1 division + 1 answer 11,500; (c) 2 = 1 method + 1 answer 12,650; (d) 1.
 
-### S5 (3.9)
-
-**Model answer / key numbers:**
-
-> (a) EMBEZZLEMENT — stealing money entrusted to you (with records falsified to hide it)
-> (b) the company's owners and lenders are deprived of assets; the financial statements no longer report the true cash position, which violates GAAP's full and honest disclosure
-> (c) The falsified register entries edge toward fraud; the core act is embezzlement — theft by someone entrusted with funds. Fraud = misrepresenting data; embezzlement = stealing.
-> (d) cash-handling processes: separation of duties (one person logs, another counts), daily till reconciliation, surprise counts; backed by the code of conduct
-
-**Rubric:** (a) 3 = correct CED term (fraud / embezzlement / bribery / misuse of funds / lack of transparency); (b) 2 = 1 GAAP/transparency point + 1 harmed party; (c) 2 = correct contrast; (d) 3 = 1 named control + 1 internal/external + 1 why it works.
-
 ## Coverage check
 
 | Topic | MC items | SA |
@@ -522,8 +492,8 @@
 | 3.6 | 4 | S1 |
 | 3.7 | 4 | S2 |
 | 3.8 | 3 | S3 |
-| 3.9 | 2 | S5 |
-| **Total** | **25 × 2 = 50** | **5 × 10 = 50** |
+| 3.9 | 7 | — |
+| **Total** | **30 × 2 = 60** | **4 × 10 = 40** |
 
 
 ---
@@ -560,7 +530,12 @@
 | Q22 | **B** | 3.8 | investing activities = capex | capex (3,037) is an investing outflow |
 | Q23 | **C** | 3.9 | fraud vs embezzlement vs lack of transparency | CED 3.9.A.1 |
 | Q24 | **B** | 3.9 | audit vs internal controls | CED 3.9.B.2 / 3.9.B.4 |
-| Q25 | **C** | 3.5 | annual rate of return | (5.00 + 9.36) ÷ 104.00 = 13.81% → 13.8% |
+| Q25 | **C** | 3.9 | access to business cash creates opportunity | CED 3.9.A.2 |
+| Q26 | **C** | 3.9 | incentives to misstate financial position | CED 3.9.A.3 |
+| Q27 | **B** | 3.9 | unethical practices are illegal in most countries | CED 3.9.B.1 |
+| Q28 | **A** | 3.9 | professional ethics codes | CED 3.9.B.3 |
+| Q29 | **B** | 3.9 | tax evasion vs tax avoidance | CED 3.9.A.1 / 3.9.B.1 |
+| Q30 | **B** | 3.5 | annual rate of return | (5.00 + 9.36) ÷ 104.00 = 13.81% → 13.8% |
 
 ## Section B model answers & rubrics
 
@@ -606,17 +581,6 @@
 
 **Rubric:** (a) 3 = 0.25 per correct cell (6 costs × fixed/variable + direct/indirect = 12 cells); (b) 4 = 1 formula + 1 contribution + 1 division + 1 answer 12,000; (c) 2 = 1 method + 1 answer 13,200; (d) 1.
 
-### S5 (3.9)
-
-**Model answer / key numbers:**
-
-> (a) lack of transparency → FRAUD (misleading disclosure)
-> (b) GAAP and financial-market regulations exist so investors get accurate information; hiding debt misleads lenders and shareholders and inflates the apparent net worth
-> (c) No cash was stolen — this is misrepresentation by omission and statement, i.e. fraud/lack of transparency, not embezzlement (theft).
-> (d) independent audit confirming the balance sheet against debt confirmations from banks; disclosure committee; code of conduct with whistleblower channel
-
-**Rubric:** (a) 3 = correct CED term (fraud / embezzlement / bribery / misuse of funds / lack of transparency); (b) 2 = 1 GAAP/transparency point + 1 harmed party; (c) 2 = correct contrast; (d) 3 = 1 named control + 1 internal/external + 1 why it works.
-
 ## Coverage check
 
 | Topic | MC items | SA |
@@ -627,8 +591,8 @@
 | 3.6 | 4 | S1 |
 | 3.7 | 4 | S2 |
 | 3.8 | 3 | S3 |
-| 3.9 | 2 | S5 |
-| **Total** | **25 × 2 = 50** | **5 × 10 = 50** |
+| 3.9 | 7 | — |
+| **Total** | **30 × 2 = 60** | **4 × 10 = 40** |
 
 
 ---
@@ -665,7 +629,12 @@
 | Q22 | **C** | 3.8 | investing activities = capex | capex (1,284) is an investing outflow |
 | Q23 | **D** | 3.9 | fraud vs embezzlement vs lack of transparency | CED 3.9.A.1 |
 | Q24 | **B** | 3.9 | audit vs internal controls | CED 3.9.B.2 / 3.9.B.4 |
-| Q25 | **D** | 3.5 | annual rate of return | (5.50 + 10.26) ÷ 108.00 = 14.59% → 14.6% |
+| Q25 | **D** | 3.9 | access to business cash creates opportunity | CED 3.9.A.2 |
+| Q26 | **B** | 3.9 | incentives to misstate financial position | CED 3.9.A.3 |
+| Q27 | **A** | 3.9 | unethical practices are illegal in most countries | CED 3.9.B.1 |
+| Q28 | **B** | 3.9 | professional ethics codes | CED 3.9.B.3 |
+| Q29 | **D** | 3.9 | tax evasion vs tax avoidance | CED 3.9.A.1 / 3.9.B.1 |
+| Q30 | **C** | 3.5 | annual rate of return | (5.50 + 10.26) ÷ 108.00 = 14.59% → 14.6% |
 
 ## Section B model answers & rubrics
 
@@ -711,17 +680,6 @@
 
 **Rubric:** (a) 3 = 0.25 per correct cell (6 costs × fixed/variable + direct/indirect = 12 cells); (b) 4 = 1 formula + 1 contribution + 1 division + 1 answer 12,500; (c) 2 = 1 method + 1 answer 13,750; (d) 1.
 
-### S5 (3.9)
-
-**Model answer / key numbers:**
-
-> (a) BRIBERY (and misuse of the company's funds through overpayment)
-> (b) it corrupts the company's spending decisions; the inflated costs flow into COGS/operating expenses and misstate profit, breaking GAAP's honest reporting
-> (c) No one altered the statements directly — the dishonesty is in the procurement decision. It is bribery (offering/taking value to influence a decision), not fraud on the statements.
-> (d) codes of conduct + procurement controls: competitive bids, approval limits, audit of supplier contracts
-
-**Rubric:** (a) 3 = correct CED term (fraud / embezzlement / bribery / misuse of funds / lack of transparency); (b) 2 = 1 GAAP/transparency point + 1 harmed party; (c) 2 = correct contrast; (d) 3 = 1 named control + 1 internal/external + 1 why it works.
-
 ## Coverage check
 
 | Topic | MC items | SA |
@@ -732,8 +690,8 @@
 | 3.6 | 4 | S1 |
 | 3.7 | 4 | S2 |
 | 3.8 | 3 | S3 |
-| 3.9 | 2 | S5 |
-| **Total** | **25 × 2 = 50** | **5 × 10 = 50** |
+| 3.9 | 7 | — |
+| **Total** | **30 × 2 = 60** | **4 × 10 = 40** |
 
 
 ---

@@ -7,14 +7,14 @@
 ## Instructions
 
 - **Time:** 90 minutes total — about **15 minutes** to read the Data Booklet (last pages) and this page, **75 minutes** to answer.
-- **Section A — Multiple choice, 25 questions × 2 points = 50 points.** Choose the ONE best answer and fill the circle ◯ before that option completely (◯ → ●). More than one circle filled in for a question = 0 for that question.
-- **Section B — Short answer, 5 questions × 10 points = 50 points.** Write in the spaces provided. **Show your calculations** — a correct number with no working earns half credit; a concept named with no evidence earns no credit.
+- **Section A — Multiple choice, 30 questions × 2 points = 60 points.** Choose the ONE best answer and fill the circle ◯ before that option completely (◯ → ●). More than one circle filled in for a question = 0 for that question.
+- **Section B — Short answer, 4 questions × 10 points = 40 points.** Write in the spaces provided. **Show your calculations** — a correct number with no working earns half credit; a concept named with no evidence earns no credit.
 - All statement data is real, taken from the company's annual filing; the Data Booklet is the only data source you need. All amounts are in **US$ millions** unless a question says otherwise.
 - You may use a silent, non-programmable calculator. No phones or other devices.
 
 <div class="page-break"></div>
 
-# SECTION A — MULTIPLE CHOICE (25 × 2 = 50 points)
+# SECTION A — MULTIPLE CHOICE (30 × 2 = 60 points)
 
 **Q1.** Who is the PRIMARY audience of the reports a **financial accountant** prepares?
 
@@ -280,20 +280,75 @@
 ◯ D. Internal controls are set by the SEC; audits are set by the marketing department
 
 
-**Q25.** An investor bought one share of Delta Air Lines, Inc. stock a year ago at **US$ 88.00**, collected a **US$ 3.00** dividend, and sells today at **US$ 94.16**. The **annual rate of return** — (dividend + capital gain) ÷ purchase price — is:
+**Q25.** A shop keeps all weekend cash sales in an unlocked drawer that several employees can open, and the drawer is counted only at month-end. Which statement best applies the CED?
 
-◯ A. 9.7%
+◯ A. Access to cash only matters for public companies, because only they report to shareholders
 
-◯ B. 3.4%
+◯ B. Cash-handling processes are only needed by businesses that accept credit cards
 
-◯ C. 10.4%
+◯ C. Unmonitored access to the business's cash gives people an opportunity to embezzle, misuse funds or falsify records for personal gain
 
-◯ D. 6.5%
+◯ D. As long as a cash drawer exists, no employee can be tempted to act unethically
+
+
+**Q26.** Why might a business or its financial managers portray the company's financial situation to stakeholders and to the government as better or worse than it really is?
+
+◯ A. To influence stock prices, secure better terms on loans, or avoid taxes
+
+◯ B. Because professional ethics codes require managers to be as optimistic as possible
+
+◯ C. Because GAAP applies only to private companies, not public ones
+
+◯ D. Because external auditors ask companies to hide losses from investors
+
+
+**Q27.** Which statement about misuse of funds, tax evasion, embezzlement, bribery and fraud is correct?
+
+◯ A. They are illegal in most countries, but the laws and punishments vary from country to country
+
+◯ B. Only fraud is illegal; the other practices are merely unprofessional
+
+◯ C. They are legal everywhere as long as the company's board approves them
+
+◯ D. They violate GAAP, but no country has laws against them
+
+
+**Q28.** Professional organizations for accountants and financial managers maintain professional ethics codes for their members. Which set of values do those codes emphasize?
+
+◯ A. Secrecy, loyalty to the CEO, and aggressive tax planning
+
+◯ B. Competition, advertising, and customer satisfaction
+
+◯ C. Profitability, growth, market share, and speed of reporting
+
+◯ D. Honesty, integrity, transparency, objectivity, and confidentiality
+
+
+**Q29.** A business deliberately underreports its cash sales on its tax return so that it pays less tax than it legally owes. How should this be described?
+
+◯ A. Tax avoidance — using legal tax rules to reduce the tax owed
+
+◯ B. Tax evasion — deliberately lying about income to reduce the tax owed, which is illegal
+
+◯ C. Lack of transparency — an ethical issue only, with no legal consequences
+
+◯ D. Embezzlement — stealing money entrusted to the owner
+
+
+**Q30.** An investor bought one share of Delta Air Lines, Inc. stock a year ago at **US$ 88.00**, collected a **US$ 3.00** dividend, and sells today at **US$ 94.16**. The **annual rate of return** — (dividend + capital gain) ÷ purchase price — is:
+
+◯ A. 6.5%
+
+◯ B. 9.7%
+
+◯ C. 3.4%
+
+◯ D. 10.4%
 
 
 <div class="page-break"></div>
 
-# SECTION B — SHORT ANSWER (5 × 10 = 50 points)
+# SECTION B — SHORT ANSWER (4 × 10 = 40 points)
 
 **S1. The income statement (10 points).** Use Delta Air Lines, Inc.'s income statement in the Data Booklet.
 
@@ -379,21 +434,6 @@ _
 _
 _
 _
-```
-
-**S5. Ethics and financial reporting (10 points).** Read the scenario.
-
-> To keep the year-end report clean, management parks a large loan in an affiliate company's books so it never appears on the company's own balance sheet, and tells investors the debt is lower than it is.
-
-(a) Name the unethical/illegal practice shown, using the correct term. (3)
-
-(b) Explain in one or two sentences why the practice breaks the rules of honest financial reporting (GAAP / transparency) and say **who is harmed**. (2)
-
-(c) Distinguish this practice from its nearest neighbour (e.g., fraud vs embezzlement). (2)
-
-(d) Name **one specific control** that would prevent or detect it, and say whether it is an internal mechanism or an external requirement. (3)
-
-```answer2x
 ```
 
 <div class="page-break"></div>

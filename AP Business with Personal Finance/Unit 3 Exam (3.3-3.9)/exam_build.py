@@ -8,8 +8,8 @@ Each version is anchored on one company's REAL consolidated statements
     E McDonald's FY2025 · F Yili FY2025 (A-share, EN) · G Haitian FY2025 (A-share, EN)
 
 Structure of every paper (100 points, 90 min / 75 min answering):
-    Section A — 25 multiple-choice × 2 = 50
-    Section B — 5 short-answer × 10 = 50
+    Section A — 30 multiple-choice × 2 = 60
+    Section B — 4 short-answer × 10 = 40
 Every numeric MC option and SA model answer is COMPUTED from the company's
 pack (exam_data/packs.json), never hand-typed, and every pack is footing-
 verified (A = L + E; O + I + F + FX = Δcash; beg + Δ = end; IS ladder).
@@ -214,6 +214,61 @@ def mc_c12(P):  # 3.9 audit vs internal controls
             "CED 3.9.B.2 / 3.9.B.4")
 
 
+def mc_c13(P):  # 3.9.A.2 opportunity: access to large sums of cash
+    return ("3.9", "access to business cash creates opportunity",
+            "A shop keeps all weekend cash sales in an unlocked drawer that several employees can open, and "
+            "the drawer is counted only at month-end. Which statement best applies the CED?",
+            ["Unmonitored access to the business's cash gives people an opportunity to embezzle, misuse funds "
+             "or falsify records for personal gain",
+             "Cash-handling processes are only needed by businesses that accept credit cards",
+             "As long as a cash drawer exists, no employee can be tempted to act unethically",
+             "Access to cash only matters for public companies, because only they report to shareholders"],
+            "CED 3.9.A.2")
+
+
+def mc_c14(P):  # 3.9.A.3 incentives to misstate the financial position
+    return ("3.9", "incentives to misstate financial position",
+            "Why might a business or its financial managers portray the company's financial situation to "
+            "stakeholders and to the government as better or worse than it really is?",
+            ["To influence stock prices, secure better terms on loans, or avoid taxes",
+             "Because GAAP applies only to private companies, not public ones",
+             "Because professional ethics codes require managers to be as optimistic as possible",
+             "Because external auditors ask companies to hide losses from investors"],
+            "CED 3.9.A.3")
+
+
+def mc_c15(P):  # 3.9.B.1 laws and punishments vary by country
+    return ("3.9", "unethical practices are illegal in most countries",
+            "Which statement about misuse of funds, tax evasion, embezzlement, bribery and fraud is correct?",
+            ["They are illegal in most countries, but the laws and punishments vary from country to country",
+             "They are legal everywhere as long as the company's board approves them",
+             "Only fraud is illegal; the other practices are merely unprofessional",
+             "They violate GAAP, but no country has laws against them"],
+            "CED 3.9.B.1")
+
+
+def mc_c16(P):  # 3.9.B.3 professional ethics codes
+    return ("3.9", "professional ethics codes",
+            "Professional organizations for accountants and financial managers maintain professional ethics "
+            "codes for their members. Which set of values do those codes emphasize?",
+            ["Honesty, integrity, transparency, objectivity, and confidentiality",
+             "Profitability, growth, market share, and speed of reporting",
+             "Secrecy, loyalty to the CEO, and aggressive tax planning",
+             "Competition, advertising, and customer satisfaction"],
+            "CED 3.9.B.3")
+
+
+def mc_c17(P):  # 3.9.A.1 tax evasion vs tax avoidance
+    return ("3.9", "tax evasion vs tax avoidance",
+            "A business deliberately underreports its cash sales on its tax return so that it pays less tax "
+            "than it legally owes. How should this be described?",
+            ["Tax evasion — deliberately lying about income to reduce the tax owed, which is illegal",
+             "Tax avoidance — using legal tax rules to reduce the tax owed",
+             "Embezzlement — stealing money entrusted to the owner",
+             "Lack of transparency — an ethical issue only, with no legal consequences"],
+            "CED 3.9.A.1 / 3.9.B.1")
+
+
 # ---- data items ------------------------------------------------------------
 
 
@@ -412,7 +467,9 @@ def mc_d13(P, idx):  # 3.5 annual rate of return (seeded scenario)
 
 MC_BUILDERS = [mc_c1, mc_c2, mc_c3, mc_c4, mc_c5, mc_c6, mc_c7, mc_c8, mc_c9, mc_c10,
                mc_d1, mc_d2, mc_d3, mc_d4, mc_d5, mc_d6, mc_d7, mc_d8, mc_d9, mc_d10,
-               mc_d11, mc_d12, mc_c11, mc_c12, None]  # None → mc_d13 (needs idx)
+               mc_d11, mc_d12,
+               mc_c11, mc_c12, mc_c13, mc_c14, mc_c15, mc_c16, mc_c17,   # 3.9 × 7（仅选择题）
+               None]  # None → mc_d13 (needs idx)
 
 
 # ---------------------------------------------------------------- SA items
@@ -810,8 +867,7 @@ def build_version(vletter, key, short, packs, raws, seed_base):
         mc.append({"no": len(mc) + 1, "topic": topic, "concept": concept,
                    "stem": stem, "opts": texts, "ans": ans, "work": work})
 
-    sas = [sa1(pack), sa2(pack),
-           sa3(pack), sa4(pack, idx), sa5(pack, idx)]
+    sas = [sa1(pack), sa2(pack), sa3(pack), sa4(pack, idx)]
 
     # ---------------- student paper
     L = []
@@ -825,10 +881,10 @@ def build_version(vletter, key, short, packs, raws, seed_base):
     L.append("")
     L.append(f"- **Time:** 90 minutes total — about **15 minutes** to read the Data Booklet (last pages) and "
              f"this page, **75 minutes** to answer.")
-    L.append("- **Section A — Multiple choice, 25 questions × 2 points = 50 points.** Choose the ONE best "
+    L.append("- **Section A — Multiple choice, 30 questions × 2 points = 60 points.** Choose the ONE best "
              "answer and fill the circle ◯ before that option completely (◯ → ●). More than one circle "
              "filled in for a question = 0 for that question.")
-    L.append("- **Section B — Short answer, 5 questions × 10 points = 50 points.** Write in the spaces "
+    L.append("- **Section B — Short answer, 4 questions × 10 points = 40 points.** Write in the spaces "
              "provided. **Show your calculations** — a correct number with no working earns half credit; a "
              "concept named with no evidence earns no credit.")
     L.append("- All statement data is real, taken from the company's annual filing; the Data Booklet is the "
@@ -837,7 +893,7 @@ def build_version(vletter, key, short, packs, raws, seed_base):
     L.append("")
     L.append('<div class="page-break"></div>')
     L.append("")
-    L.append("# SECTION A — MULTIPLE CHOICE (25 × 2 = 50 points)")
+    L.append("# SECTION A — MULTIPLE CHOICE (30 × 2 = 60 points)")
     L.append("")
     for q in mc:
         L.append(f"**Q{q['no']}.** {q['stem']}")
@@ -848,7 +904,7 @@ def build_version(vletter, key, short, packs, raws, seed_base):
         L.append("")
     L.append('<div class="page-break"></div>')
     L.append("")
-    L.append("# SECTION B — SHORT ANSWER (5 × 10 = 50 points)")
+    L.append("# SECTION B — SHORT ANSWER (4 × 10 = 40 points)")
     L.append("")
     for s in sas:
         L.append(s["stem"])
@@ -894,11 +950,11 @@ def build_version(vletter, key, short, packs, raws, seed_base):
     cnt = Counter(q["topic"] for q in mc)
     K.append("| Topic | MC items | SA |")
     K.append("|---|---|---|")
-    sa_topics = {"S1": "3.6", "S2": "3.7", "S3": "3.8", "S4": "3.4+3.5", "S5": "3.9"}
+    sa_topics = {"S1": "3.6", "S2": "3.7", "S3": "3.8", "S4": "3.4+3.5"}
     for t in ["3.3", "3.4", "3.5", "3.6", "3.7", "3.8", "3.9"]:
         sa_hit = ", ".join(k for k, v in sa_topics.items() if t in v)
         K.append(f"| {t} | {cnt.get(t, 0)} | {sa_hit or '—'} |")
-    K.append("| **Total** | **25 × 2 = 50** | **5 × 10 = 50** |")
+    K.append("| **Total** | **30 × 2 = 60** | **4 × 10 = 40** |")
     K.append("")
     teacher_md = "\n".join(K)
     return student_md, teacher_md, mc, sas
@@ -924,8 +980,8 @@ def main(argv: list[str]) -> int:
         (OUT / f"Unit 3 Final Exam (Version {vletter} — {short}).md").write_text(stu, encoding="utf-8")
         all_keys[vletter] = tea
         # verify totals
-        assert len(mc) == 25, f"{vletter}: {len(mc)} MC items"
-        assert sum(1 for q in mc if q["ans"] in LETTERS) == 25
+        assert len(mc) == 30, f"{vletter}: {len(mc)} MC items"
+        assert sum(1 for q in mc if q["ans"] in LETTERS) == 30
         rubric_total = 0
         print(f"✓ Version {vletter} ({key}) built — MC answers: "
               + "".join(q["ans"] for q in mc))
