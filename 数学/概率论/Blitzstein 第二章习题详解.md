@@ -698,6 +698,64 @@ $$
 > [!important] Simpson 式反转
 > 这是"explaining away"的典型案例——两项证据各自支持 $G$，合并后却通过共同的 innocent 解释大幅降低 $G$ 的概率。与 Simpson's paradox 的精神类似：条件后边际效应与联合效应方向可以相反。
 
+### 形式推导
+
+**引理（似然比判据）**：对任意事件 $F$（设 $0<P(G)<1$、$0<P(F)<1$），
+
+$$
+P(G\mid F)\ \triangleright\ P(G)\quad\Longleftrightarrow\quad P(F\mid G)\ \triangleright\ P(F\mid G^c),
+$$
+
+其中 $\triangleright$ 表示 $>$ 或 $<$。证明只需比较后验赔率与先验赔率：
+
+$$
+\frac{P(G\mid F)}{P(G^c\mid F)}
+=\frac{P(G)}{P(G^c)}\cdot\frac{P(F\mid G)}{P(F\mid G^c)} .
+$$
+
+于是本题的三条要求**等价于**三个不等式。记
+
+$$
+x:=P(E_1\mid G),\quad y:=P(E_2\mid G),\quad u:=P(E_1\mid G^c),\quad v:=P(E_2\mid G^c),
+$$
+
+$$
+a:=P(E_1\cap E_2\mid G),\quad z:=P(E_1\cap E_2\mid G^c),
+$$
+
+则
+
+$$
+\boxed{\ x>u,\qquad y>v,\qquad a<z\ }
+$$
+
+**推论 1（两分支都条件独立时不可能）**：若 $E_1\perp E_2\mid G$ 且 $E_1\perp E_2\mid G^c$，则 $a=xy$、$z=uv$；而 $x>u>0,\ y>v>0\Rightarrow xy>uv$，即 $a>z$，与第三条矛盾。
+
+所以这种"反转"**必须**伴随条件依赖：在 $G$ 内 $E_1,E_2$ 负相关（一条路线二选一），在 $G^c$ 内正相关（同一活动留下两处痕迹）。用似然比写：$\lambda_1=x/u>1$、$\lambda_2=y/v>1$、$\lambda_{12}=z/a<1$；若无条件独立本应有 $\lambda_{12}=\lambda_1\lambda_2>1$，这里联合证据的似然比被"共同的无罪解释"压到 $1$ 以下。
+
+**推论 2（可构造的充要条件）**：给定四个边际 $x,y,u,v$，存在使上述三条同时成立的联合结构 $\Longleftrightarrow$
+
+$$
+x>u,\qquad y>v,\qquad \max(0,x+y-1)<\min(u,v).
+$$
+
+充分性构造：$G$ 内令 $E_1,E_2$ 互斥（$a=0$），$G^c$ 内令 $P(E_1\cap E_2\mid G^c)=z$ 取 $\big[\max(0,u+v-1),\min(u,v)\big]$ 中任一正值。必要性来自 Fréchet 界 $\max(0,x+y-1)\le a\le\min(x,y)$ 与 $\max(0,u+v-1)\le z\le\min(u,v)$：要 $a<z$ 就必须 $\max(0,x+y-1)<\min(u,v)$。
+
+**四格计数形式**：把每个分支拆成四格 $(E_1E_2,\ E_1\bar E_2,\ \bar E_1E_2,\ \bar E_1\bar E_2)$，记 $G$ 内为 $a,b,c,d$、$G^c$ 内为 $a',b',c',d'$，条件变成
+
+$$
+a<a',\qquad a+b>a'+b',\qquad a+c>a'+c'.
+$$
+
+令 $\delta=a'-a>0$，则 $b-b'>\delta$、$c-c'>\delta$；再由两分支各自归一化得 $d'-d=(b-b')+(c-c')-\delta>\delta$。结构上必然是：**"两条都成立"与"两条都不成立"这两格在无罪解释下更重，而"只有一条成立"的两格在有罪解释下更重**——这正是上表结构（$a=1/10<a'=3/10$；$b-b'=0.3>\delta=0.2$；$d'-d=0.4>\delta=0.2$）。
+
+> [!note]
+> **验证**（Python `Fraction`）：取 $x=y=\tfrac12$，$u=v=\tfrac25$，$a=\tfrac1{10}$，$z=\tfrac3{10}$：
+> $xy=\tfrac14>\tfrac1{10}=a$（$G$ 内负相关），$uv=\tfrac4{25}<\tfrac3{10}=z$（$G^c$ 内正相关）；
+> $P(G\mid E_1)=P(G\mid E_2)=\tfrac59>\tfrac12$，$P(G\mid E_1\cap E_2)=\tfrac14<\tfrac12$；
+> 判据检验 $\max(0,x+y-1)=0<\min(u,v)=\tfrac25$ ✓。
+> 另以 $2\times10^5$ 组随机 $(x,u,y,v)$（$u<x,\ v<y$）检验推论 1：在两分支都条件独立时 $xy<uv$ 从未出现。
+
 ---
 
 ## 24. 并集的"逆势"条件概率
