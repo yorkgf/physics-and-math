@@ -36,6 +36,6 @@ MIT 18.310 / 18.200 *Principles of Discrete Applied Mathematics*，本集对应 
 ## 相关笔记
 
 - [[MIT 组合数学公开课（容斥原理与双射法则）]] —— 第 17 集
-- [[Blitzstein 第一章习题详解（计数）]] —— Exercise 1–14
-- [[Blitzstein 第一章习题详解（容斥原理）]] —— Exercise 49–55
+- [[Blitzstein 第一章习题详解#Counting]] —— Exercise 1–14
+- [[Blitzstein 第一章习题详解#Inclusion-exclusion]] —— Exercise 49–55
 - [[随机事件与概率]]
