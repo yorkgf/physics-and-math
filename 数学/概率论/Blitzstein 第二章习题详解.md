@@ -7,7 +7,7 @@ tags: [概率论, Blitzstein, 习题详解, 第二章]
 范围: "Chapter 2, Section 2.11 Exercises，印刷页 84–101（PDF 阅读器页 101–118），习题 1–74"
 status: 可用
 created: 2026-12-13
-updated: 2026-12-14
+updated: 2026-12-15
 ---
 
 # Blitzstein 第二章习题详解
@@ -808,24 +808,110 @@ $$
 
 **解**：
 
-**(a)** 记 $E$ 为"凶手具有该罕见血型且 A 匹配"。$P(E\mid A\text{ guilty})=1$（A 匹配；若 A 是凶手，凶手= A → 必匹配）。$P(E\mid B\text{ guilty})=0.1$（B 匹配的概率）。故
+### 建立概率模型
+
+三个**相互独立**的随机量：
+
+| 随机量 | 取值 | 概率 |
+|---|---|---|
+| 凶手 $G$ | $A$ 或 $B$ | 各 $\frac12$ |
+| $A$ 的血型 | $X$ 或非 $X$ | $P(A_X)=\frac1{10}$ |
+| $B$ 的血型 | $X$ 或非 $X$ | $P(B_X)=\frac1{10}$ |
+
+记 $G_A$、$G_B$ 为「$A$ 是凶手」「$B$ 是凶手」。**证据事件**
 
 $$
-P(A\text{ guilty}\mid E)=\frac{\frac12\cdot1}{\frac12\cdot1+\frac12\cdot0.1}
-=\frac{1}{1.1}=\frac{10}{11}\approx0.9091.
+E=\{\text{凶手血型为 }X\}\cap\{A\text{ 的血型为 }X\}
+=(G_A\cap A_X)\cup(G_B\cap B_X\cap A_X).
 $$
 
-**(b)** 用全概率，按谁是有罪者分解：
+- 若 $A$ 是凶手，凶手血型就是 $A$ 的血型，故 $E\iff A_X$；
+- 若 $B$ 是凶手，需要 $B$ 是 $X$ **且** $A$ 也是 $X$。
+
+> [!important] 全概率公式（LOTP，Law of Total Probability）
+> 若事件 $B_1,\dots,B_n$ 是样本空间的一个分割（两两互斥且并为全集，各 $P(B_i)>0$），则对任意事件 $A$：
+> $$P(A)=\sum_{i=1}^{n}P(A\mid B_i)\,P(B_i).$$
+> **条件版本**：对任意 $P(E)>0$，把上式用在条件概率测度 $P(\cdot\mid E)$ 上，得
+> $$P(A\mid E)=\sum_{i=1}^{n}P(A\mid E,B_i)\,P(B_i\mid E).$$
+> 直觉：把 $A$ 的概率按「$B_i$ 发生的各种情形」拆开，每种情形内 $A$ 的条件概率乘以该情形的概率，再求和。本题两问都用它，分割都是「谁是凶手」。
+
+### (a) 全概率算分母，贝叶斯求后验
+
+**第一步：LOTP 求 $P(E)$**，以凶手身份为分割：
 
 $$
 \begin{aligned}
-P(B\text{ 匹配}\mid E)
-&=P(B\text{ 匹配}\mid E,A\text{ guilty})\,P(A\text{ guilty}\mid E)\\
-&\quad+P(B\text{ 匹配}\mid E,B\text{ guilty})\,P(B\text{ guilty}\mid E)\\
-&=0.1\cdot\frac{10}{11}+1\cdot\frac{1}{11}
-=\frac{1}{11}+\frac{1}{11}=\frac{2}{11}\approx0.1818.
+P(E)&=P(E\mid G_A)\,P(G_A)+P(E\mid G_B)\,P(G_B)\\
+&=\underbrace{\frac1{10}}_{A_X}\cdot\frac12+\underbrace{\frac1{10}\cdot\frac1{10}}_{A_X\cap B_X}\cdot\frac12\\
+&=\frac1{20}+\frac1{200}=\frac{11}{200}.
 \end{aligned}
 $$
+
+**第二步：分子。** $A$ 有罪且 $E$ 发生 $\iff G_A\cap A_X$：
+
+$$P(G_A\cap E)=\frac12\cdot\frac1{10}=\frac1{20}=\frac{10}{200}.$$
+
+**第三步：相除（贝叶斯）。**
+
+$$
+\boxed{P(G_A\mid E)=\frac{10/200}{11/200}=\frac{10}{11}\approx0.909.}
+$$
+
+> [!note] 似然比视角
+> $P(E\mid G_A):P(E\mid G_B)=\frac1{10}:\frac1{100}=10:1$。先验 $1:1$，后验 $10:1$。**证据把 A 的嫌疑提高了 10 倍**——倍数正是 $\frac1{0.1}$，即罕见血型在人群中的稀有程度。
+>
+> 另一种等价写法：先把「A 匹配」当作已知条件，再记 $E'$ = 「凶手血型为 $X$」，则 $P(E'\mid G_A,\,A_X)=1$，$P(E'\mid G_B,\,A_X)=\frac1{10}$，分子分母同时约去 $P(A_X)=\frac1{10}$，结果相同。
+
+### (b) 条件全概率
+
+要求 $P(B_X\mid E)$。以凶手身份为分割，用**条件版 LOTP**：
+
+$$
+P(B_X\mid E)=P(B_X\mid E,G_A)\,P(G_A\mid E)+P(B_X\mid E,G_B)\,P(G_B\mid E).
+$$
+
+两个条件概率：
+
+- $P(B_X\mid E,G_A)=\frac1{10}$：若 $A$ 是凶手，$B$ 的血型与证据无关，仍按人群频率。
+- $P(B_X\mid E,G_B)=1$：若 $B$ 是凶手，$E$ 已断言「凶手血型为 $X$」，故 $B$ 必为 $X$。
+
+代入 (a) 的后验：
+
+$$
+\begin{aligned}
+P(B_X\mid E)&=\frac1{10}\cdot\underbrace{\frac{10}{11}}_{P(G_A\mid E)}+1\cdot\underbrace{\frac1{11}}_{P(G_B\mid E)}\\
+&=\frac1{11}+\frac1{11}
+=\boxed{\frac{2}{11}\approx0.182}.
+\end{aligned}
+$$
+
+### 八原子全枚举验证
+
+| 凶手 | $A_X$ | $B_X$ | 概率 | $E$？ | $B$ 匹配？ |
+|---|---|---|---|---|---|
+| $A$ | ✓ | ✓ | $\frac12\cdot\frac1{10}\cdot\frac1{10}=\frac1{200}$ | ✓ | ✓ |
+| $A$ | ✓ | ✗ | $\frac12\cdot\frac1{10}\cdot\frac9{10}=\frac9{200}$ | ✓ | ✗ |
+| $A$ | ✗ | ✓ | $\frac12\cdot\frac9{10}\cdot\frac1{10}=\frac9{200}$ | ✗ | — |
+| $A$ | ✗ | ✗ | $\frac12\cdot\frac9{10}\cdot\frac9{10}=\frac{81}{200}$ | ✗ | — |
+| $B$ | ✓ | ✓ | $\frac1{200}$ | ✓ | ✓ |
+| $B$ | ✓ | ✗ | $\frac9{200}$ | ✗ | — |
+| $B$ | ✗ | ✓ | $\frac9{200}$ | ✗ | — |
+| $B$ | ✗ | ✗ | $\frac{81}{200}$ | ✗ | — |
+
+$E$ 的原子：$\frac1{200}+\frac9{200}+\frac1{200}=\frac{11}{200}$ ✓；$P(G_A\mid E)=\frac{10/200}{11/200}=\frac{10}{11}$ ✓；$P(B_X\mid E)=\frac{1/200+1/200}{11/200}=\frac{2}{11}$ ✓。
+
+两行「$B$ 匹配」各贡献 $\frac1{200}$，恰好相等——这正是 (b) 中两个 $\frac1{11}$ 相加的来源。
+
+### 直觉与易错点
+
+> [!warning] 易错点 1：$P(B_X\mid E)\neq\frac1{10}$
+> 「$B$ 的血型和证据无关」是错的。证据改变了 $B$ 是凶手的后验（$\frac12\to\frac1{11}$），而 $B$ 是凶手时 $B$ **必然**是 $X$。虽然 $P(G_B\mid E)$ 很小，但该情形下的条件概率是 $1$（最大值），足以把平均从 $0.1$ 拉到 $0.18$。
+
+> [!warning] 易错点 2：$P(B_X\mid E)\neq P(G_B\mid E)$
+> 两者分别为 $\frac2{11}$ 与 $\frac1{11}$。前者 = 「$B$ 碰巧也是 $X$ 但无辜」（$\frac1{11}$）+「$B$ 是凶手」（$\frac1{11}$）。
+
+> [!tip] (a)(b) 的统一结构
+> 两问都以「谁是凶手」为分割做全概率。(a) 把 $E$ 放在条件位置的分母（LOTP 算 $P(E)$），(b) 把 $E$ 放在分子分母（条件 LOTP）。把 (a) 算出的后验 $P(G_i\mid E)$ 直接代入 (b)，就是**序贯贝叶斯**：先更新「谁是凶手」，再在新信念下问 $B$ 的血型。
 
 **答案**：(a) $\displaystyle\frac{10}{11}$；(b) $\displaystyle\frac{2}{11}$。
 
