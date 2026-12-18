@@ -40,7 +40,7 @@ Upon completion of this course, students will be able to:
 
 ### **First Semester (August 31, 2026 – January 15, 2027)**
 
-> **Goal:** Complete Units 1–2, Unit 3 Part 2 (Topics 3.3–3.9), and begin Unit 4, with time for final review and exams before winter break. Topics 3.1–3.2 are **deferred to March** (taught immediately before Unit 5) — the CED permits teaching topics out of the printed unit sequence as long as all topics are covered.
+> **Goal:** Complete Units 1–2 and Unit 3 (Topics 3.1–3.9), and begin Unit 4, with time for final review and exams before winter break. Topics 3.1–3.2 have **already been taught**, so all of Unit 3 is complete.
 
 ---
 
@@ -111,11 +111,11 @@ Upon completion of this course, students will be able to:
 ---
 
 ### **UNIT 3: Personal Saving, Borrowing, and Business Finance**
-**Timeline:** Part 2 (3.3–3.9): Weeks 11–16 (November 23 – December 31, 2026) · Part 1 (3.1–3.2): deferred to Week 21 (March 15–19, 2027, immediately before Unit 5)
-**Class Periods:** ~26 periods for 3.3–3.9 (CED: 2+4+4+5+5+3+3) + Unit 3 Assessment; 3.1–3.2 ≈ 6 periods in March
+**Timeline:** Part 2 (3.3–3.9): Weeks 11–16 (November 23 – December 31, 2026) · Part 1 (3.1–3.2): **completed** (already taught)
+**Class Periods:** ~26 periods for 3.3–3.9 (CED: 2+4+4+5+5+3+3) + Unit 3 Assessment; 3.1–3.2 already taught
 **AP Exam Weight:** 25–35%
 
-> 📌 **Sequencing note (2026–2027):** Unit 3 is taught **Part 2 first** — the business finance strand (3.3–3.9) runs Nov 23 – Dec 31, so the finance/accounting block closes before winter break and Unit 4 opens in January. The personal saving/borrowing strand (**3.1–3.2**) is deferred to **March, immediately before Unit 5**, where it feeds the Financial Advisor Project directly. The CED explicitly permits teaching topics out of the printed unit sequence provided all topics are covered.
+> 📌 **Sequencing note (2026–2027):** The business finance strand (3.3–3.9) runs Nov 23 – Dec 31, so the finance/accounting block closes before winter break and Unit 4 opens in January. The personal saving/borrowing strand (**3.1–3.2**) has **already been taught**, so all of Unit 3 is complete and Week 21 (March 15–19) is free for Financial Advisor Project work / review.
 
 > 📌 **Within Part 2 the statements run as one block (set 2026-11-18):** **3.3 → 3.6 → 3.7 → 3.8 → 3.4 → 3.5 → 3.9**. The three statements (income → balance sheet → cash flow) are taught back-to-back right after the accounting foundations, so that block is complete before the December monthly exam; **3.4 Business Expenses** and **3.5 Financial Capital** then answer the follow-up question "where do the numbers on those statements come from", and **3.9** closes the unit on ethics. Cases follow their topic, not the calendar.
 
@@ -131,17 +131,18 @@ Upon completion of this course, students will be able to:
 | 16 | Dec 28–31 | **3.5** (completed, 1); **3.9** Ethics and Financial Reporting (3) | Yardley | GAAP disclosure, financial fraud case, **Unit 3 Assessment — 3.3–3.9 complete** |
 | | Jan 1 | **🎄 New Year Holiday** | | |
 
-#### Part 1 (deferred to March, before Unit 5): Personal Saving and Borrowing
+#### Part 1 (completed): Personal Saving and Borrowing
 
-| Week | Dates | Topics | Business Case | Activities & Deliverables |
-|------|-------|--------|---------------|---------------------------|
-| 21 | Mar 15–19 | 3.1 Saving for Future Purchases; 3.2 Borrowing, Credit, and Debt | - | Budgeting exercises, savings goal setting, credit comparison, debt management strategies |
+| Topics | Activities & Deliverables |
+|--------|---------------------------|
+| 3.1 Saving for Future Purchases; 3.2 Borrowing, Credit, and Debt | Budgeting exercises, savings goal setting, credit comparison, debt management strategies |
+
+> **Note:** 3.1–3.2 are already taught and no longer occupy Week 21 (March 15–19). That week is freed for Financial Advisor Project work / review.
 
 #### Business Canvas Project – Unit 3 Deliverables
-- Identify startup costs and funding sources
-- Develop projected income statement
-- Create funding proposal
-- 200-word investor pitch
+- **Startup costs** — [[Business Canvas Project - Assignment 3.4 (Unit 3 Task 1 - Startup Costs)|Assignment 3.4]]
+- **Funding sources + funding proposal + 200-word investor pitch** — [[Business Canvas Project - Assignment 3.5 (Unit 3 Tasks 2-3 - Financial Capital and Pitch)|Assignment 3.5]]
+- **Revenue projection + projected income statement** — [[Business Canvas Project - Assignment 3.6 (Unit 3 Task 4 - Revenue Projection and Income Statement)|Assignment 3.6]]
 
 ---
 
@@ -175,7 +176,7 @@ Upon completion of this course, students will be able to:
 
 ### **Second Semester (March 1 – May 14, 2027)**
 
-> **Goal:** Complete all course instruction by late March (including the deferred Topics 3.1–3.2); practice and review through mid-April; mock exams and AP Exam
+> **Goal:** Complete all course instruction by late March; practice and review through mid-April; mock exams and AP Exam
 
 ---
 
@@ -196,16 +197,16 @@ Upon completion of this course, students will be able to:
 
 ---
 
-### **UNIT 3 Part 1 (deferred): Personal Saving and Borrowing**
-**Timeline:** Week 21 (March 15–19, 2027) — taught immediately before Unit 5
-**Class Periods:** ~5–6 periods
+### **UNIT 3 Part 1 (completed): Personal Saving and Borrowing**
+**Timeline:** Completed — already taught
+**Class Periods:** ~5–6 periods (taught)
 **AP Exam Weight:** (part of Unit 3's 25–35%)
 
-| Week | Dates | Topics | Activities & Deliverables |
-|------|-------|-------|---------------------------|
-| 21 | Mar 15–19 | 3.1 Saving for Future Purchases; 3.2 Borrowing, Credit, and Debt | Budgeting exercises, savings goal setting, credit comparison, debt management strategies |
+| Topics | Activities & Deliverables |
+|--------|---------------------------|
+| 3.1 Saving for Future Purchases; 3.2 Borrowing, Credit, and Debt | Budgeting exercises, savings goal setting, credit comparison, debt management strategies |
 
-> **Why here:** 3.1–3.2 supply the personal finance standards (Saving 12-1–12-9 · Credit 12-1–12-13) that the Financial Advisor Project draws on directly — teaching them immediately before Unit 5 keeps that content fresh for both the unit and the project.
+> **Note:** 3.1–3.2 are already taught and no longer occupy Week 21 (March 15–19), which is freed for Financial Advisor Project work / review. These topics supply the personal finance standards (Saving 12-1–12-9 · Credit 12-1–12-13) used in the Financial Advisor Project.
 
 ---
 
@@ -234,7 +235,7 @@ Upon completion of this course, students will be able to:
 
 #### Financial Advisor Project
 - **Project Timeline:** March 24 – April 9 (≈2.5 weeks)
-- **Dedicated Class Time:** ~9–10 periods (shortened by the deferred 3.1–3.2 insertion — protect workshop days in Weeks 23–24)
+- **Dedicated Class Time:** ~9–10 periods (Week 21, Mar 15–19, is now free for project work — protect workshop days in Weeks 23–24)
 - **Deliverable:** Prepare and communicate financial advice for a fictional household
   - Budget management strategies
   - Education funding recommendations
@@ -352,7 +353,7 @@ Upon completion of this course, students will be able to:
 | **Oct 16** | **Unit 1 completed** |
 | Oct 8–9 | Monthly Exam |
 | **Nov 20** | **Unit 2 completed** (2.7 + Unit 2 Assessment) |
-| **Nov 23** | **Unit 3 begins — Part 2 first (3.3–3.9); 3.1–3.2 deferred to March** |
+| **Nov 23** | **Unit 3 begins — business finance strand (3.3–3.9); 3.1–3.2 already taught** |
 | Nov 6–11 | Midterm Exam Week — 考试 **Nov 9–11**（MCQ 45 min/45 分 + Business Canvas FRQ 45 min/35 分 + Patagonia 案例 FRQ 30 min/20 分；覆盖 1.1–2.4） |
 | Nov 12 | Autumn Outing |
 | Dec 14–18 | Monthly Exam Week |
@@ -362,7 +363,7 @@ Upon completion of this course, students will be able to:
 | Jan 16 | Winter Break begins |
 | Mar 1 | Second semester begins |
 | **Mar 12** | **Unit 4 completed, Final Business Canvas Project due** |
-| **Mar 19** | **3.1–3.2 completed** (deferred Unit 3 Part 1) |
+| **Mar 19** | **Week 21 free** (3.1–3.2 already taught) — Financial Advisor Project / review buffer |
 | **Mar 24** | **Unit 5 completed (all instruction done)** |
 | Mar 24–26 | Spring Outing |
 | Mar 29 – Apr 2 | Monthly Exam Week (Practice & Review) |
@@ -431,7 +432,7 @@ This syllabus meets all College Board curricular requirements including:
 - AANE (College Board) — 3.8
 - Yardley (College Board) — 3.9 Ethics and Financial Reporting
 
-### Unit 3 Part 1: Personal Saving and Borrowing (3.1–3.2, deferred to March)
+### Unit 3 Part 1: Personal Saving and Borrowing (3.1–3.2, completed)
 - No College Board business case — personal finance standards focus (Saving 12-1–12-9 · Credit 12-1–12-13); feeds the Financial Advisor Project
 
 ### Unit 4: Management and Strategy
