@@ -982,7 +982,7 @@ A complete vocabulary reference for Units 1–5. Terms are organized by topic an
 | 7 | Operating expenses | Costs required to run the business that are not directly tied to production, such as rent, salaries, and marketing |
 | 8 | Cash flow | The net amount of cash moving in and out of a business during a specific period |
 | 9 | Customer acquisition cost (CAC) | The total cost of marketing and sales efforts divided by the number of new customers acquired |
-| 10 | Customer lifetime value (CLV) | The total revenue a business expects to earn from a single customer over the entire duration of their relationship |
+| 10 | Customer lifetime value (LTV) | The total revenue a business expects to earn from a single customer over the entire duration of their relationship |
 | 11 | Customer retention rate | The percentage of customers who continue doing business with the company over a given period |
 | 12 | Benchmark | A reference point used to compare data to a standard, based on internal historical data or external industry standards |
 | 13 | Market share | The percentage of total sales in an industry captured by a specific business |
@@ -1008,7 +1008,7 @@ A complete vocabulary reference for Units 1–5. Terms are organized by topic an
 |---|---|---|---|
 | 1 | Revenue | Profit | Revenue = total money earned from sales. Profit = what remains after subtracting costs. A business can have high revenue but no profit (or a loss). |
 | 2 | Gross profit margin | Operating profit margin | Gross profit margin = (Revenue − COGS) ÷ Revenue. Operating profit margin = (Revenue − COGS − Operating Expenses) ÷ Revenue. Operating margin is always lower because it includes more costs. |
-| 3 | CAC | CLV | CAC = what it costs to GET a customer. CLV = what a customer is WORTH over their lifetime. A healthy business has CLV > CAC (ideally 3:1 or higher). |
+| 3 | CAC | LTV | CAC = what it costs to GET a customer. LTV = what a customer is WORTH over their lifetime. A healthy business has LTV > CAC (ideally 3:1 or higher). |
 | 4 | Internal benchmark | External benchmark | Internal = compared to your own past performance. External = compared to industry or competitor standards. Both are needed for a complete picture. |
 | 5 | Cash flow | Cash burn rate | Cash flow = net cash in minus cash out (can be positive or negative). Cash burn rate = how fast you're spending cash (always expressed as a positive monthly figure). A negative cash flow means a positive burn rate. |
 | 6 | KPI | Data point | A KPI is a data point selected because it directly measures progress toward goals. Not all data points are KPIs — only those tied to mission, profitability, or viability. |
@@ -1021,7 +1021,7 @@ A complete vocabulary reference for Units 1–5. Terms are organized by topic an
 | Gross Profit Margin | Gross Profit ÷ Revenue × 100% |
 | Operating Profit | Gross Profit − Operating Expenses |
 | Operating Profit Margin | Operating Profit ÷ Revenue × 100% |
-| CLV:CAC Ratio | Customer Lifetime Value ÷ Customer Acquisition Cost |
+| LTV:CAC Ratio | Customer Lifetime Value ÷ Customer Acquisition Cost |
 | Cash Runway | Cash on Hand ÷ Monthly Burn Rate |
 | Customer Retention Rate | (Customers End − New Customers) ÷ Customers Start × 100% |
 | Market Share | Business Revenue ÷ Total Market Revenue × 100% |
