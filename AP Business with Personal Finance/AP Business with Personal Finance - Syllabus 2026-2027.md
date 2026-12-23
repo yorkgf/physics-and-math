@@ -155,7 +155,7 @@ Upon completion of this course, students will be able to:
 
 | Week | Dates | Topics | Business Case | Activities & Deliverables |
 |------|-------|--------|---------------|---------------------------|
-| 17 | Jan 4–8 | 4.1 Management and Leadership | Canva | Leadership styles analysis; first-semester review |
+| 17 | Jan 4–8 | 4.1 Management and Leadership | Canva | Leadership styles analysis; first-semester review; **Business Canvas 4.1 skills assessment** |
 | 18 | Jan 11–15 | **📝 Final Exam Week** | | |
 
 ---
@@ -186,13 +186,14 @@ Upon completion of this course, students will be able to:
 
 | Week | Dates | Topics | Business Case | Activities & Deliverables |
 |------|-------|--------|---------------|---------------------------|
-| 19 | Mar 1–5 | 4.2 Evaluating Performance Using KPIs | BREAUX Capital | KPI development for your business |
-| 20 | Mar 8–12 | 4.3 Strategy and Decision Making; 4.4 Strategic Frameworks: Porter's Five Forces and SWOT Analysis | ExpressionMed; Square Meal Feeds | SWOT and Porter's Five Forces application, **Unit 4 Assessment** |
+| 19 | Mar 1–5 | 4.2 Evaluating Performance Using KPIs | BREAUX Capital | KPI development for your business; **Business Canvas 4.2 KPI & benchmark** |
+| 20 | Mar 8–12 | 4.3 Strategy and Decision Making; 4.4 Strategic Frameworks: Porter's Five Forces and SWOT Analysis | ExpressionMed; Square Meal Feeds | Business Canvas 4.3 PACED decision, 4.4 Five Forces + SWOT; **Unit 4 Assessment** |
 
 #### Business Canvas Project – Unit 4 Deliverables
-- Apply SWOT analysis to your business
-- Use Porter's Five Forces for industry assessment
-- Develop performance metrics
+- **Skills assessment** — [[Business Canvas Project - Assignment 4.1 (Unit 4 Task 1 - Skills Assessment)|Assignment 4.1]]
+- **KPIs and benchmarks** — [[Business Canvas Project - Assignment 4.2 (Unit 4 Task 2 - KPIs and Benchmarks)|Assignment 4.2]]
+- **PACED strategic decision** — [[Business Canvas Project - Assignment 4.3 (Unit 4 Task 3 - PACED Strategic Decision)|Assignment 4.3]]
+- **Porter's Five Forces + SWOT analysis** — [[Business Canvas Project - Assignment 4.4 (Unit 4 Task 4 - Five Forces and SWOT)|Assignment 4.4]]
 - **Final Business Canvas Project due March 12**
 
 ---

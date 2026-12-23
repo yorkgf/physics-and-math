@@ -20,6 +20,8 @@ last_updated: 2026-12-03
 > **风格：** 仿 Section I 的 set-based 题（一段材料带 3–4 题）+ 独立题；含数据表/算账题。**答案与解析在卷末**——发给学生前删掉 `# Answer Key` 之后的部分（或直接用 Student 版）。
 > **学生版：** [[Unit 3 MCQ Bank (100 Questions) (Student)]] —— 纯题目、无答案区，可直接印发。
 
+> **MCQ Practice（60 题）评分结果:** [[MCQ Practice — Unit 3 MCQ Bank (60 questions) - Grading Results]]
+
 ## 题目分布 / Coverage Map
 
 | Topic | Title | 题数 |
@@ -1453,4 +1455,3 @@ Which statement correctly calculates and interprets the business's net profit ma
 **Q99 — B.** Many businesses develop internal mechanisms to prevent unethical behavior, and a written code of conduct plus a two-signature cash-handling process are two of them. Option A confuses these with professional ethics codes, which professional organizations maintain for their members, and C confuses internal controls with the audit requirement for publicly held corporations.
 
 **Q100 — D.** Falsified entries make reported results look better than reality, and the size of the overstatement is measured by reversing them: $310,000 − $120,000 − $45,000 = $145,000, before any change in income taxes. Options B and C correct only one of the two entries, and A moves the repair expenses in the wrong direction.
-
